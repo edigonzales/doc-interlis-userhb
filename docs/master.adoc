@@ -1,0 +1,17 @@
+:lang: de
+:imagesdir: images
+:example-caption!:
+:table-caption: Tabelle
+:figure-caption: Abbildung
+:note-caption: Hinweis
+:xrefstyle: full
+:chapter-refsig: Kapitel
+:section-refsig: Kapitel
+
+= INTERLIS Benutzerhandbuch
+
+include::userhb_1_lekture_zwischen_dichtung_und_wahrheit.adoc[]
+
+include::userhb_2_uberblick_am_beispiel_ilistal.adoc[]
+
+

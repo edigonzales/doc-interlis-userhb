@@ -1,0 +1,202 @@
+=== Erste Gehversuche
+
+==== Der nationale Tourismusverband hat Vorarbeit geleistet
+
+Der nationale Tourismusverband bietet mit seinem Programmpaket NatTourSys einen Überblick zu den verschiedenen Billetten der Bergbahnen an. Die Billette werden durch die einzelnen Bahngesellschaften herausgegeben. Der Tourist interessiert sich aber vor allem dafür, auf welchen Bergbahnen welche Billette gültig sind. Bevor sie in ihr eigenes Projekt einsteigen, wollen sich die Ilistaler zunächst eine Übersicht verschaffen.
+
+Eines ist klar: Im Zusammenhang mit dem Programmpaket muss man über Bergbahnen, Bahngesellschaften und Billette sprechen.
+
+Was meint man wirklich, wenn man von Billetten spricht? Wirklich das einzelne Billett, das verkauft wird? In dieser Anwendung sicher nicht. Man möchte die einzelnen Arten von Billetten beschreiben. Besser sprechen wir darum gleich von Billettarten. Die verschiedenen Gegenstände haben offensichtlich weitergehende Eigenschaften: Bei den Billettarten kann man z.B. von einem Preis und von einer Gültigkeitsdauer sprechen.
+
+* **Bergbahn** – Eine Bergbahn transportiert Passagiere zwischen ihrer Talund ihrer Bergstation. Ein Beispiel für eine Bergbahn ist die Standseilbahn Ilisdorf – Ilishorn. Es gibt aber auch Zahnrad-, Luftseilund Gondelbahnen sowie Skiund Sessellifte. Auch der neuartige Schneebus kann als Bergbahn angesehen werden. Jede Bergbahn besitzt einen Namen.
+
+* **Billettart** – Eine Billettart ist eine bestimmte Art eines Billetts. Beispiele für Billettarten sind der Sportpass zu 195 Talern, der sieben Tage lang auf allen Bahnen in der ganzen Region Ilistal gültig ist, oder der am Ausstellungstag gültige «Dino-Pass» für den Ponylift zu 10 Talern.
+
+* **Bahngesellschaft** – Eine Bahngesellschaft betreibt Bergbahnen. Sie besitzt einen Namen und manchmal auch eine Kurzbezeichnung. Ein Beispiel sind die Ilishornbahnen mit der Abkürzung IhB. Jede Bahngesellschaft erhält einen bestimmten Anteil an den Verkäufen jener Billette, die auf ihren Bahnen gültig sind. Eine Bahngesellschaft kann die Tochteroder Muttergesellschaft einer anderen sein.
+
+[.keypoint]
+****
+Der **Objektkatalog** einer Anwendung listet die Gegenstände auf, die dabei wesentlich sind, und beschreibt sie in Worten möglichst gut.
+****
+
+Beschreibt man nun alle Eigenschaften der Gegenstände in Worten, wird bald einmal die Übersicht relativ schwierig. «Ein Bild sagt mehr als tausend Worte» kommt einem in den Sinn. Ein Objektdiagramm – das wär’s! Aber eigentlich wollen wir ja gar nicht die einzelnen Objekte beschreiben. Wir möchten vor allem aufzeigen, welche gleichartigen Gegenstände es gibt und welche Eigenschaften sie haben.
+
+Mit einem solchen Diagramm sieht man das Wichtigste ganz gut:
+
+.Ein erster Ansatz eines Datenmodells.
+[#fig2]
+image::userhb_fig2.png[]
+
+Bergbahn, Billettart und Bahngesellschaft sind Objektklassen (Kästchen). Zwischen ihnen bestehen Beziehungen (Verbindungslinien). Die Gesamtheit der Definitionen für die Klassen und ihre Beziehungen bildet das Datenmodell. Ihre bildliche Darstellung erfolgt mit Klassendiagrammen.
+
+Mit Objektklassen verwandte Begriffe sind: Entitätsmenge, Tabelle, Typ, ...
+
+Mit Beziehungen verwandte Begriffe sind: Assoziation, Verweis, Verknüpfung, (gegenseitige) Zeiger, ...
+
+Mit Datenmodell verwandte Begriffe sind: (konzeptuelles) Schema, Datenbeschreibung, ...
+
+.Das Datenmodell wurde um eine Beziehung Bergbahn – Billettart erweitert.
+[#fig3]
+image::userhb_fig3.png[]
+
+.Revidiertes Datenmodell. Der Knick in der Verbindungslinie zwischen Bahngesellschaft und Billettart hat nichts zu bedeuten.
+[#fig4]
+image::userhb_fig4.png[]
+
+Objektklassen werden mit Substantiven bezeichnet. Es wird die Einzahl verwendet, weil man ausdrücken möchte, dass jedes einzelne Objekt (z.B. also jede einzelne Bergbahn) die mit der Klasse beschriebenen Eigenschaften hat.
+
+Jede einzelne Bergbahn, jede Bahngesellschaft, jede Billettart wird durch ein konkretes Objekt beschrieben. Die Objekte sind die Daten, deren Struktur und Zusammenhänge durch das Modell beschrieben werden.
+
+Mit Objekt verwandte Begriffe sind: Exemplar, Instanz, Ausprägung, Datensatz, Zeile, Tupel, Eintrag, ...
+
+Jede Bergbahn wird von einer Bahngesellschaft betrieben. Diese bietet bestimmte Billettarten an. Ohne zusätzliche Informationen müssen sie jeweils für alle ihre Bergbahnen gültig sein. Damit wird man kaum zufrieden sein, da grössere Gesellschaften durchaus Billettarten herausgeben, die nur für einen Teil ihrer Bahnen gelten. Als nahe liegende Idee führt man eine weitere Beziehung zwischen Bergbahn und Billettart ein. Es wird also bei jeder Billettart aufgezählt, für welche Bergbahnen sie gilt:
+
+Häufig sind aber mehrere Billettarten (z.B. Tageskarte, Wochenkarte, etc.) im gleichen Bereich gültig. Mit dem bis jetzt formulierten Modell müssten die Zuordnungen für jede Billettart einzeln erstellt werden. Das ist eher mühsam und fehleranfällig. Darum hat wohl auch der nationale Tourismusverband ein etwas verfeinertes Modell gewählt:
+
+Es lohnt sich, zunächst zu überlegen, welche Objektklassen für die Problemstellung nötig sind und wie sie zueinander in Beziehung stehen. Dabei sind die Eigenschaften der Objekte noch relativ unbedeutend. Wichtiger ist, dass geeignete Begriffe gesucht werden.
+
+.Eine Bergbahn wird von genau einer (1) Bahngesellschaft betrieben. Umgekehrt kann aber eine Bahngesellschaft beliebig viele (*) Bergbahnen betreiben.
+[#fig5]
+image::userhb_fig5.png[]
+
+==== Wie viele Bahnen betreibt eine Bahngesellschaft?
+
+Mehrere Bergbahnen können einer Bahngesellschaft zugeordnet werden.
+Einer Bahngesellschaft können umgekehrt mehrere Bergbahnen zugeordnet werden. Mehrere?
+Wie viele genau?
+
+Die Kardinalität hält fest, wie viele Objekte der andern Art einem Objekt der einen Art zugeordnet sind.
+
+In der Grafik wird die minimale und maximale Zahl der zulässigen anderen Objekte am Ende der Beziehungslinie bei der Klasse der anderen Objekte angemerkt. Ist die Zahl nach oben nicht beschränkt ist, schreibt man einen Stern (*) oder lässt die Angabe weg.
+
+==== Bergbahnen, Bahngesellschaften und Abonnements haben Eigenschaften
+
+Selbstverständlich ist es für die geplante Anwendung nötig, dass eine Bergbahn, eine Bahngesellschaft, usw. detaillierter beschrieben wird. Eine Gesellschaft wird einen Namen und (bei Bahnen typisch) eine Kurzbezeichnung haben (z.B. Ilishornbahnen, IhB).
+
+Abbildung 6:
+Die Objektklasse Bahngesellschaft mit Namen und Kurzbezeichnung.
+
+Name und Kurzbezeichnung bezeichnen Attribute der Objektklasse Bahngesellschaft.
+
+Mit Attribut verwandte Begriffe sind: Kolonne, Feld, Eigenschaft, ...
+
+Bei diesen beiden Attributen ist es bereits durch die Bezeichnung recht offensichtlich, von welcher Art sie sind: Texte. Beim Preis einer Billettart werden weitere Angaben schon etwas
+wichtiger: Franken, Euro, Dollar, Ahländer Taler? Bei der Gültigkeitsdauer würde es vor allem dann anspruchsvoller, wenn sie nicht einfach mit einer Anzahl von Tagen beschrieben werden kann. Will man bei einer Bahn die Länge angeben, ist es natürlich auch von Belang, ob sie in Meter oder Kilometer beschrieben wird. Für die bearbeitenden Programme ist es wichtig zu wissen, wie lang die vorgesehenen Textattribute werden dürfen oder in welchem Bereich die vorgesehenen Zahlen liegen dürfen.
+
+Der Typ eines Attributs beschreibt, welche Werte das Attribut annehmen kann und welche Bedeutung sie haben.
+
+Ein mit Typ verwandter Begriff ist Wertebereich.
+
+Objektklasse Bahngesellschaft
+
+Name:
+Text
+
+Länge: Höchstens hundert Zeichen
+
+Kurzbezeichnung:
+Text
+
+Länge: Höchstens zehn Zeichen
+
+Abbildung 7:
+Die Objektklasse «Bahngesellschaft» besitzt einen Namen und eine Kurzbezeichnung.
+Der Typ der Eigenschaft «Name» ist ein Text mit maximal hundert Zeichen. Für die Eigenschaft «Kurzbezeichnung» sind dagegen höchstens zehn Zeichen zugelassen.
+
+Man kann sich aber auch gut andere Attributtypen vorstellen:
+
+Objektklasse Billettart
+
+Name:
+Text mit höchstens hundert Zeichen
+
+Preis:
+Zahl
+
+Genauigkeit: Zwei Stellen nach dem Komma Zulässiger Bereich: Zwischen 0 und 5000
+Einheit: Ahländer Taler
+
+Abbildung 8:
+Die Objektklasse Billettart mit ihren Eigenschaften und deren Typen.
+
+Anders als eine Billettart oder eine Bergbahngesellschaft ist die Talstation einer Bergbahn ein Gegenstand, der real an einem bestimmten Ort existiert. Orte werden sinnvollerweise mittels Koordinaten innerhalb eines bestimmten Koordinatensystems, z.B. des Landessystems, beschrieben.
+
+Objektklasse Bergbahn
+
+Name:
+Text mit höchstens hundert Zeichen
+
+Lage der Talstation:
+Punkt
+Koordinatensystem: Ahländer Landeskoordinaten
+
+Lage der Bergstation:
+Punkt
+Koordinatensystem: Ahländer Landeskoordinaten
+
+Abbildung 9:
+Die Objektklasse Bergbahn mit ihren Eigenschaften und deren Typen.
+
+Für jede Eigenschaft wird somit ein passender Attributtyp festgelegt. Im Fall einer Skipiste ist der Schwierigkeitsgrad eine Aufzählung. Der Verlauf der Skipiste ist dagegen eine gerichtete Linie in Ahländer Landeskoordinaten. Details zu verschiedenen Typen werden in Kapitel 6 besprochen.
+
+.Die Ilishornbahnen betreiben mehrere Bahnen.
+[#fig11]
+image::images/userhb_fig11.png[]
+
+Objektklasse Skipiste
+
+Verlauf:
+Gerichtete Linie
+Koordinatensystem: Ahländer Landeskoordinaten
+
+Schwierigkeitsgrad:
+Aufzählung Mögliche Werte: blau, rot, schwarz
+
+Abbildung 10:
+Die Objektklasse Skipiste mit ihren Eigenschaften und deren Typen.
+
+==== Modelle? Ilistal will Daten!
+
+Nach all diesen doch eher theoretischen Dingen drängen die Ilistaler nun auf Taten. Eine Anfrage beim nationalen Tourismusverband ergab, dass dieser ein einfaches Programm zur Datenerfassung gemäss seinen Anforderungen zur Verfügung stellt. Mit diesem können die Daten im INTERLIS-Format exportiert und dann dem nationalen Tourismusverband geschickt werden. Der Informatiker wendete zwar ein, dass damit höchstens ein erster Test gemacht werden könne und man die Daten nachher im Programmpaket der Ilishornbahnen oder in demjenigen des Bauamtes halten sollte. Diesen Test wollte man aber schon machen.
+Schliesslich sollte damit ja nicht soviel Arbeit verbunden sein. Denn so umfangreich sind die Ilishornbahnen auch wieder nicht, und die Anzahl Billettarten hält sich auch in Grenzen.
+
+Hopp-Hopp-Aktionen machen nur dann einen Sinn, wenn sie wirklich nicht mit viel Arbeit verbunden sind.
+
+Zu den Ilishornbahnen gehören folgende Bergbahnen:
+
+* Standseilbahn Ilisdorf – Ilishorn;
+
+* Gondelbahn Ilisbad – Ilisegg;
+
+* Skilift Ilisegg – Ilishorn;
+
+* Sessellift Ilistäli – Ilisegg;
+
+* Ponylifte in Ilisdorf und Ilisbad.
+
+Die Ilishornbahnen bieten dafür folgende Billettarten an:
+
+* Einzelbillette für die Standseilbahn (Preis für eine einfache Fahrt: 10 Taler; für eine Retourfahrt: 18 Taler);
+
+* Einzelbillette für die Gondelbahn (Preis für eine einfache Fahrt: 8 Taler; für eine Retourfahrt: 14 Taler);
+
+* den Wanderer-Pass für die Standseilbahn und die Gondelbahn (Preis für einen Tag 15 Taler; für sieben Tage 55 Taler);
+
+* den Sportpass für alle Bahnen (Preis für einen Tag: 40 Taler, für zwei Tage: 70 Taler, für sieben Tage: 195 Taler; für ein ganzes Jahr: 635 Taler);
+
+* die «Dino-Tageskarte» (10 Taler) und den «Wochenpass Ilosaurus Maximus» (45 Taler) für die Ponylifte.
+
+==== Ilistal sendet
+
+Für den Test konnte mit dem Programm eine Datei erstellt werden, die alle Daten enthält.
+
+Die einfachste Transferart ist der Volltransfer, bei dem alle Daten vollständig übermittelt werden.
+
+Ein kurzer Blick in die Datei zeigte zwar viel Unverständliches, aber immerhin fand man die Texte «Ilishornbahnen», gleich daneben «IhB», und auch der Abonnementspreis war leicht zu finden.
+
+Gleich noch ein Test: Der Jahrespreis für den Sportpass wird von 635 auf 600 Taler gesenkt und mit der Funktion Nachlieferung eine neue Datei erstellt. Der Anfang sieht zwar noch gleich aus. Die Texte «Ilishornbahnen» und «IhB» fehlen. Aber hier, fast am Schluss – das könnte der neue Preis sein!
+
+Dank der inkrementellen Nachlieferung müssen nach einer Änderung nicht alle Daten, sondern nur die geänderten Objekte übermittelt werden.
+
+Beide Dateien wurden dann wie vereinbart dem Tourismusverband geschickt. Dieser konnte sie offenbar problemlos lesen. Einwand des Informatikers: Das ist ja auch nicht verwunderlich. Solange wir genau die Daten erfassen, die der Verband will, und dies erst noch mit einem Programm, das der Verband zur Verfügung stellt, kann man das ja schon erwarten.
+Aber wir Ilistaler wollen doch mehr! Und wir möchten doch wenn immer möglich unsere bisherigen Programmpakete einsetzen.
