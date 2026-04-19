@@ -27,37 +27,46 @@ Mit einem solchen Diagramm sieht man das Wichtigste ganz gut:
 [#fig2]
 image::userhb_fig2.png[]
 
-Bergbahn, Billettart und Bahngesellschaft sind Objektklassen (Kästchen). Zwischen ihnen bestehen Beziehungen (Verbindungslinien). Die Gesamtheit der Definitionen für die Klassen und ihre Beziehungen bildet das Datenmodell. Ihre bildliche Darstellung erfolgt mit Klassendiagrammen.
+[.keypoint]
+****
+Bergbahn, Billettart und Bahngesellschaft sind **Objektklassen** (Kästchen). Zwischen ihnen bestehen **Beziehungen** (Verbindungslinien). Die Gesamtheit der Definitionen für die Klassen und ihre Beziehungen bildet das **Datenmodell**. Ihre bildliche Darstellung erfolgt mit **Klassendiagrammen**.
 
+[.small]
 Mit Objektklassen verwandte Begriffe sind: Entitätsmenge, Tabelle, Typ, ...
 
+[.small]
 Mit Beziehungen verwandte Begriffe sind: Assoziation, Verweis, Verknüpfung, (gegenseitige) Zeiger, ...
 
+[.small]
 Mit Datenmodell verwandte Begriffe sind: (konzeptuelles) Schema, Datenbeschreibung, ...
+****
+
+Objektklassen werden mit Substantiven bezeichnet. Es wird die Einzahl verwendet, weil man ausdrücken möchte, dass jedes einzelne Objekt (z.B. also jede einzelne Bergbahn) die mit der Klasse beschriebenen Eigenschaften hat.
+
+[.keypoint]
+****
+Jede einzelne Bergbahn, jede Bahngesellschaft, jede Billettart wird durch ein konkretes **Objekt** beschrieben. Die Objekte sind die **Daten**, deren Struktur und Zusammenhänge durch das Modell beschrieben werden.
+
+[.small]
+Mit Objekt verwandte Begriffe sind: Exemplar, Instanz, Ausprägung, Datensatz, Zeile, Tupel, Eintrag, ...
+****
+
+Jede Bergbahn wird von einer Bahngesellschaft betrieben. Diese bietet bestimmte Billettarten an. Ohne zusätzliche Informationen müssen sie jeweils für alle ihre Bergbahnen gültig sein. Damit wird man kaum zufrieden sein, da grössere Gesellschaften durchaus Billettarten herausgeben, die nur für einen Teil ihrer Bahnen gelten. Als nahe liegende Idee führt man eine weitere Beziehung zwischen Bergbahn und Billettart ein. Es wird also bei jeder Billettart aufgezählt, für welche Bergbahnen sie gilt:
 
 .Das Datenmodell wurde um eine Beziehung Bergbahn – Billettart erweitert.
 [#fig3]
 image::userhb_fig3.png[]
 
+Häufig sind aber mehrere Billettarten (z.B. Tageskarte, Wochenkarte, etc.) im gleichen Bereich gültig. Mit dem bis jetzt formulierten Modell müssten die Zuordnungen für jede Billettart einzeln erstellt werden. Das ist eher mühsam und fehleranfällig. Darum hat wohl auch der nationale Tourismusverband ein etwas verfeinertes Modell gewählt:
+
 .Revidiertes Datenmodell. Der Knick in der Verbindungslinie zwischen Bahngesellschaft und Billettart hat nichts zu bedeuten.
 [#fig4]
 image::userhb_fig4.png[]
 
-Objektklassen werden mit Substantiven bezeichnet. Es wird die Einzahl verwendet, weil man ausdrücken möchte, dass jedes einzelne Objekt (z.B. also jede einzelne Bergbahn) die mit der Klasse beschriebenen Eigenschaften hat.
-
-Jede einzelne Bergbahn, jede Bahngesellschaft, jede Billettart wird durch ein konkretes Objekt beschrieben. Die Objekte sind die Daten, deren Struktur und Zusammenhänge durch das Modell beschrieben werden.
-
-Mit Objekt verwandte Begriffe sind: Exemplar, Instanz, Ausprägung, Datensatz, Zeile, Tupel, Eintrag, ...
-
-Jede Bergbahn wird von einer Bahngesellschaft betrieben. Diese bietet bestimmte Billettarten an. Ohne zusätzliche Informationen müssen sie jeweils für alle ihre Bergbahnen gültig sein. Damit wird man kaum zufrieden sein, da grössere Gesellschaften durchaus Billettarten herausgeben, die nur für einen Teil ihrer Bahnen gelten. Als nahe liegende Idee führt man eine weitere Beziehung zwischen Bergbahn und Billettart ein. Es wird also bei jeder Billettart aufgezählt, für welche Bergbahnen sie gilt:
-
-Häufig sind aber mehrere Billettarten (z.B. Tageskarte, Wochenkarte, etc.) im gleichen Bereich gültig. Mit dem bis jetzt formulierten Modell müssten die Zuordnungen für jede Billettart einzeln erstellt werden. Das ist eher mühsam und fehleranfällig. Darum hat wohl auch der nationale Tourismusverband ein etwas verfeinertes Modell gewählt:
-
+[TIP]
+====
 Es lohnt sich, zunächst zu überlegen, welche Objektklassen für die Problemstellung nötig sind und wie sie zueinander in Beziehung stehen. Dabei sind die Eigenschaften der Objekte noch relativ unbedeutend. Wichtiger ist, dass geeignete Begriffe gesucht werden.
-
-.Eine Bergbahn wird von genau einer (1) Bahngesellschaft betrieben. Umgekehrt kann aber eine Bahngesellschaft beliebig viele (*) Bergbahnen betreiben.
-[#fig5]
-image::userhb_fig5.png[]
+====
 
 ==== Wie viele Bahnen betreibt eine Bahngesellschaft?
 
@@ -65,9 +74,16 @@ Mehrere Bergbahnen können einer Bahngesellschaft zugeordnet werden.
 Einer Bahngesellschaft können umgekehrt mehrere Bergbahnen zugeordnet werden. Mehrere?
 Wie viele genau?
 
-Die Kardinalität hält fest, wie viele Objekte der andern Art einem Objekt der einen Art zugeordnet sind.
+[.keypoint]
+****
+Die **Kardinalität** hält fest, wie viele Objekte der andern Art einem Objekt der einen Art zugeordnet sind.
+****
 
 In der Grafik wird die minimale und maximale Zahl der zulässigen anderen Objekte am Ende der Beziehungslinie bei der Klasse der anderen Objekte angemerkt. Ist die Zahl nach oben nicht beschränkt ist, schreibt man einen Stern (*) oder lässt die Angabe weg.
+
+.Eine Bergbahn wird von genau einer (1) Bahngesellschaft betrieben. Umgekehrt kann aber eine Bahngesellschaft beliebig viele (*) Bergbahnen betreiben.
+[#fig5]
+image::userhb_fig5.png[]
 
 ==== Bergbahnen, Bahngesellschaften und Abonnements haben Eigenschaften
 
