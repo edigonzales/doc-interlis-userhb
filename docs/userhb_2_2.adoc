@@ -89,130 +89,97 @@ image::userhb_fig5.png[]
 
 Selbstverständlich ist es für die geplante Anwendung nötig, dass eine Bergbahn, eine Bahngesellschaft, usw. detaillierter beschrieben wird. Eine Gesellschaft wird einen Namen und (bei Bahnen typisch) eine Kurzbezeichnung haben (z.B. Ilishornbahnen, IhB).
 
-Abbildung 6:
-Die Objektklasse Bahngesellschaft mit Namen und Kurzbezeichnung.
+.Die Objektklasse Bahngesellschaft mit Namen und Kurzbezeichnung.
+[#fig6]
+image::userhb_fig6.png[]
 
+[.keypoint]
+****
 Name und Kurzbezeichnung bezeichnen Attribute der Objektklasse Bahngesellschaft.
 
+[.small]
 Mit Attribut verwandte Begriffe sind: Kolonne, Feld, Eigenschaft, ...
+****
 
 Bei diesen beiden Attributen ist es bereits durch die Bezeichnung recht offensichtlich, von welcher Art sie sind: Texte. Beim Preis einer Billettart werden weitere Angaben schon etwas
 wichtiger: Franken, Euro, Dollar, Ahländer Taler? Bei der Gültigkeitsdauer würde es vor allem dann anspruchsvoller, wenn sie nicht einfach mit einer Anzahl von Tagen beschrieben werden kann. Will man bei einer Bahn die Länge angeben, ist es natürlich auch von Belang, ob sie in Meter oder Kilometer beschrieben wird. Für die bearbeitenden Programme ist es wichtig zu wissen, wie lang die vorgesehenen Textattribute werden dürfen oder in welchem Bereich die vorgesehenen Zahlen liegen dürfen.
 
+[.keypoint]
+****
 Der Typ eines Attributs beschreibt, welche Werte das Attribut annehmen kann und welche Bedeutung sie haben.
 
+[.small]
 Ein mit Typ verwandter Begriff ist Wertebereich.
+****
 
-Objektklasse Bahngesellschaft
-
-Name:
-Text
-
-Länge: Höchstens hundert Zeichen
-
-Kurzbezeichnung:
-Text
-
-Länge: Höchstens zehn Zeichen
-
-Abbildung 7:
-Die Objektklasse «Bahngesellschaft» besitzt einen Namen und eine Kurzbezeichnung.
-Der Typ der Eigenschaft «Name» ist ein Text mit maximal hundert Zeichen. Für die Eigenschaft «Kurzbezeichnung» sind dagegen höchstens zehn Zeichen zugelassen.
+.Die Objektklasse «Bahngesellschaft» besitzt einen Namen und eine Kurzbezeichnung. Der Typ der Eigenschaft «Name» ist ein Text mit maximal hundert Zeichen. Für die Eigenschaft «Kurzbezeichnung» sind dagegen höchstens zehn Zeichen zugelassen.
+[#fig7]
+image::userhb_fig7.png[]
 
 Man kann sich aber auch gut andere Attributtypen vorstellen:
 
-Objektklasse Billettart
-
-Name:
-Text mit höchstens hundert Zeichen
-
-Preis:
-Zahl
-
-Genauigkeit: Zwei Stellen nach dem Komma Zulässiger Bereich: Zwischen 0 und 5000
-Einheit: Ahländer Taler
-
-Abbildung 8:
-Die Objektklasse Billettart mit ihren Eigenschaften und deren Typen.
+.Die Objektklasse Billettart mit ihren Eigenschaften und deren Typen.
+[#fig8]
+image::userhb_fig8.png[]
 
 Anders als eine Billettart oder eine Bergbahngesellschaft ist die Talstation einer Bergbahn ein Gegenstand, der real an einem bestimmten Ort existiert. Orte werden sinnvollerweise mittels Koordinaten innerhalb eines bestimmten Koordinatensystems, z.B. des Landessystems, beschrieben.
 
-Objektklasse Bergbahn
-
-Name:
-Text mit höchstens hundert Zeichen
-
-Lage der Talstation:
-Punkt
-Koordinatensystem: Ahländer Landeskoordinaten
-
-Lage der Bergstation:
-Punkt
-Koordinatensystem: Ahländer Landeskoordinaten
-
-Abbildung 9:
-Die Objektklasse Bergbahn mit ihren Eigenschaften und deren Typen.
+.Die Objektklasse Bergbahn mit ihren Eigenschaften und deren Typen.
+[#fig9]
+image::userhb_fig9.png[]
 
 Für jede Eigenschaft wird somit ein passender Attributtyp festgelegt. Im Fall einer Skipiste ist der Schwierigkeitsgrad eine Aufzählung. Der Verlauf der Skipiste ist dagegen eine gerichtete Linie in Ahländer Landeskoordinaten. Details zu verschiedenen Typen werden in Kapitel 6 besprochen.
 
-.Die Ilishornbahnen betreiben mehrere Bahnen.
-[#fig11]
-image::images/userhb_fig11.png[]
-
-Objektklasse Skipiste
-
-Verlauf:
-Gerichtete Linie
-Koordinatensystem: Ahländer Landeskoordinaten
-
-Schwierigkeitsgrad:
-Aufzählung Mögliche Werte: blau, rot, schwarz
-
-Abbildung 10:
-Die Objektklasse Skipiste mit ihren Eigenschaften und deren Typen.
+.Die Objektklasse Skipiste mit ihren Eigenschaften und deren Typen.
+[#fig10]
+image::userhb_fig10.png[]
 
 ==== Modelle? Ilistal will Daten!
 
 Nach all diesen doch eher theoretischen Dingen drängen die Ilistaler nun auf Taten. Eine Anfrage beim nationalen Tourismusverband ergab, dass dieser ein einfaches Programm zur Datenerfassung gemäss seinen Anforderungen zur Verfügung stellt. Mit diesem können die Daten im INTERLIS-Format exportiert und dann dem nationalen Tourismusverband geschickt werden. Der Informatiker wendete zwar ein, dass damit höchstens ein erster Test gemacht werden könne und man die Daten nachher im Programmpaket der Ilishornbahnen oder in demjenigen des Bauamtes halten sollte. Diesen Test wollte man aber schon machen.
 Schliesslich sollte damit ja nicht soviel Arbeit verbunden sein. Denn so umfangreich sind die Ilishornbahnen auch wieder nicht, und die Anzahl Billettarten hält sich auch in Grenzen.
 
+[TIP]
+====
 Hopp-Hopp-Aktionen machen nur dann einen Sinn, wenn sie wirklich nicht mit viel Arbeit verbunden sind.
+====
 
 Zu den Ilishornbahnen gehören folgende Bergbahnen:
 
 * Standseilbahn Ilisdorf – Ilishorn;
-
 * Gondelbahn Ilisbad – Ilisegg;
-
 * Skilift Ilisegg – Ilishorn;
-
 * Sessellift Ilistäli – Ilisegg;
-
 * Ponylifte in Ilisdorf und Ilisbad.
+
+.Die Ilishornbahnen betreiben mehrere Bahnen.
+[#fig11]
+image::userhb_fig11.png[]
 
 Die Ilishornbahnen bieten dafür folgende Billettarten an:
 
 * Einzelbillette für die Standseilbahn (Preis für eine einfache Fahrt: 10 Taler; für eine Retourfahrt: 18 Taler);
-
 * Einzelbillette für die Gondelbahn (Preis für eine einfache Fahrt: 8 Taler; für eine Retourfahrt: 14 Taler);
-
 * den Wanderer-Pass für die Standseilbahn und die Gondelbahn (Preis für einen Tag 15 Taler; für sieben Tage 55 Taler);
-
 * den Sportpass für alle Bahnen (Preis für einen Tag: 40 Taler, für zwei Tage: 70 Taler, für sieben Tage: 195 Taler; für ein ganzes Jahr: 635 Taler);
-
 * die «Dino-Tageskarte» (10 Taler) und den «Wochenpass Ilosaurus Maximus» (45 Taler) für die Ponylifte.
 
 ==== Ilistal sendet
 
 Für den Test konnte mit dem Programm eine Datei erstellt werden, die alle Daten enthält.
 
-Die einfachste Transferart ist der Volltransfer, bei dem alle Daten vollständig übermittelt werden.
+[.keypoint]
+****
+Die einfachste Transferart ist der **Volltransfer**, bei dem alle Daten vollständig übermittelt werden.
+****
 
 Ein kurzer Blick in die Datei zeigte zwar viel Unverständliches, aber immerhin fand man die Texte «Ilishornbahnen», gleich daneben «IhB», und auch der Abonnementspreis war leicht zu finden.
 
 Gleich noch ein Test: Der Jahrespreis für den Sportpass wird von 635 auf 600 Taler gesenkt und mit der Funktion Nachlieferung eine neue Datei erstellt. Der Anfang sieht zwar noch gleich aus. Die Texte «Ilishornbahnen» und «IhB» fehlen. Aber hier, fast am Schluss – das könnte der neue Preis sein!
 
-Dank der inkrementellen Nachlieferung müssen nach einer Änderung nicht alle Daten, sondern nur die geänderten Objekte übermittelt werden.
+[.keypoint]
+****
+Dank der **inkrementellen Nachlieferung** müssen nach einer Änderung nicht alle Daten, sondern nur die geänderten Objekte übermittelt werden.
+****
 
-Beide Dateien wurden dann wie vereinbart dem Tourismusverband geschickt. Dieser konnte sie offenbar problemlos lesen. Einwand des Informatikers: Das ist ja auch nicht verwunderlich. Solange wir genau die Daten erfassen, die der Verband will, und dies erst noch mit einem Programm, das der Verband zur Verfügung stellt, kann man das ja schon erwarten.
-Aber wir Ilistaler wollen doch mehr! Und wir möchten doch wenn immer möglich unsere bisherigen Programmpakete einsetzen.
+Beide Dateien wurden dann wie vereinbart dem Tourismusverband geschickt. Dieser konnte sie offenbar problemlos lesen. Einwand des Informatikers: Das ist ja auch nicht verwunderlich. Solange wir genau die Daten erfassen, die der Verband will, und dies erst noch mit einem Programm, das der Verband zur Verfügung stellt, kann man das ja schon erwarten. Aber wir Ilistaler wollen doch mehr! Und wir möchten doch wenn immer möglich unsere bisherigen Programmpakete einsetzen.

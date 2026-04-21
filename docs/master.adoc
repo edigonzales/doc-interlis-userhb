@@ -20,4 +20,8 @@ include::userhb_1_lekture_zwischen_dichtung_und_wahrheit.adoc[]
 
 include::userhb_2_uberblick_am_beispiel_ilistal.adoc[]
 
+include::userhb_3_moglichkeiten_zur_beschreibung_von_daten.adoc[]
+
+include::userhb_4_das_beispiel_ilistal_konkret.adoc[]
+
 

@@ -1,0 +1,11 @@
+== Möglichkeiten zur Beschreibung von Daten
+
+include::userhb_3_1.adoc[]
+
+include::userhb_3_2.adoc[]
+
+include::userhb_3_3.adoc[]
+
+include::userhb_3_4.adoc[]
+
+include::userhb_3_5.adoc[]

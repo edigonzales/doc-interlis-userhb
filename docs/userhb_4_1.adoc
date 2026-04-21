@@ -1,0 +1,5 @@
+=== Das Datenmodell im Überblick
+
+.Das Datenmodell in der UML-Darstellung. Der Übersichtlichkeit halber sind Themen, Strukturen, Wertebereiche und Attribute nicht abgebildet. Hierzu wird auf Kapitel 6 verwiesen, das auf Einzelheiten näher eingeht.
+[#fig21]
+image::userhb_fig21.png[]
