@@ -24,4 +24,6 @@ include::userhb_3_moglichkeiten_zur_beschreibung_von_daten.adoc[]
 
 include::userhb_4_das_beispiel_ilistal_konkret.adoc[]
 
+include::userhb_5_erben_wird_mode.adoc[]
 
+include::userhb_6_das_datenmodell_unter_der_lupe.adoc[]
