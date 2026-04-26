@@ -10,7 +10,10 @@ Bei der Modellierung auf konzeptueller Stufe möchte man sich aber eigentlich ni
 
 Da sich die Preise zwischen 10 und 635 Talern bewegen, könnte man also schreiben:
 
+[source, interlis]
+----
 Preis: 10 .. 635;
+----
 
 Damit würde man aber auch festlegen, dass ein Preis nie kleiner als 10 Taler und nie grösser als 635 Taler sein kann. Das möchte man natürlich nicht. Als untere Schranke ist 0 plausibel.
 Aber die obere Schranke? Mehr als 10'000 Taler werden es ja kaum sein. Also 10'000? Wo eine Schranke auf Grund der Anwendung nicht genau festgelegt werden kann, macht es jedenfalls keinen Sinn, den Wert so zu wählen, dass eine kürzere Speicherform (z.B. short integer mit Werten zwischen –32768 und 32767) gerade nicht mehr ausreicht.
@@ -18,12 +21,11 @@ Aber die obere Schranke? Mehr als 10'000 Taler werden es ja kaum sein. Also 10'0
 Dabei ist es natürlich auch wichtig zu überlegen, wie viele Nachkommastellen nötig sind.
 Wenn die Preise auch Groschen aufweisen können, werden die Schranken eben mit jeweils zwei Nachkommastellen festgelegt. Bei einem Attribut, das z.B. ein Investitionsbudget darstellt, möchte man sich nur mit Millionen abgeben; wo es nur um Grössenordnungen geht, reichen zwei Ziffern. Diese können sich aber auf Tausend, eine Million oder gar eine Milliarde beziehen.
 
-[source]
+[source, interlis]
 ----
 Preis: 0.00 .. 9999.99;
 Budget: 0.00E6 .. 999.99E6;
 Bruttosozialprodukt: 0.0E0 .. 9.9E20;
-
 ----
 
 Die Anzahl der Stellen bezeichnet die Genauigkeit: «4.3 Millionen» (4.3E6 = 4.3 · 106) ist eine weniger genaue Angabe als «4300000».
@@ -32,29 +34,31 @@ Die Anzahl der Stellen bezeichnet die Genauigkeit: «4.3 Millionen» (4.3E6 = 4.
 
 Sind das jetzt Taler, Franken, Euro oder Dollar? Die Einheit ist – nicht nur beim Geld – von entscheidender Bedeutung. Darum ist es empfehlenswert, die Einheit nicht nur als Kommentar oder als Teil des Attributnamens anzugeben, sondern als Bestandteil des Typs:
 
+[source, interlis]
+----
 UNIT
 Taler EXTENDS MONEY;
 
-[source]
-----
 CLASS Billettart =
-Preis: 0 .. 9999 [Taler];
+  Preis: 0 .. 9999 [Taler];
 END Billettart;
-
 ----
 
-Taler (oder Schweizerfranken, Euro, Dollar, etc.) werden als Einheit definiert und können dann bei der Definition eines numerischen Typs benutzt werden. Die meisten gängigen Einheiten (darunter auch CHF, EUR, USD) müssen jedoch nicht selbst definiert werden, sondern stehen über das spezielle Einheiten-Modell (units.ili, vgl. Abschnitt 3.3) zur Verfügung.
+Taler (oder Schweizerfranken, Euro, Dollar, etc.) werden als Einheit definiert und können dann bei der Definition eines numerischen Typs benutzt werden. Die meisten gängigen Einheiten (darunter auch CHF, EUR, USD) müssen jedoch nicht selbst definiert werden, sondern stehen über das spezielle Einheiten-Modell (units.ili, vgl. <<_standardisierte_datenmodelle>>) zur Verfügung.
 
-Im Interesse der Klarheit wird empfohlen, immer Einheiten anzugeben. Das INTERLISEinheitenmodell umfasst neben zahlreichen physikalischen Einheiten auch solche für verbreitete Währungen und für Anzahl, Prozente und Promille.
+[TIP]
+====
+Im Interesse der Klarheit wird empfohlen, immer Einheiten anzugeben. Das INTERLIS-Einheitenmodell umfasst neben zahlreichen physikalischen Einheiten auch solche für verbreitete Währungen und für Anzahl, Prozente und Promille.
+====
 
 ==== Numerische Typen erben
 
 Da die Ilishornbahnen nie Billette abgeben werden, die mehr als tausend Taler kosten, könnte man auf die Idee kommen, dies in einer eigenen Klasse zu definieren:
 
-[source]
+[source, interlis]
 ----
 CLASS Billettart (EXTENDED) =
-Preis (EXTENDED): 0 .. 1000 [Taler];
+  Preis (EXTENDED): 0 .. 1000 [Taler];
 END Billettart;
 
 ----
@@ -68,10 +72,10 @@ Eine Preisangabe 0 .. 1000 ist also eine zulässige Einschränkung des national 
 
 Die Ilistaler wollen auch die Möglichkeit haben, Billette auszugeben, deren Preis nicht zwingend ein voller Talerbetrag ist. Man möchte folgende Definition schreiben:
 
-[source]
+[source, interlis]
 ----
 CLASS Billettart (EXTENDED) =
-Preis (EXTENDED): 0.00 .. 1000.00 [Taler];
+  Preis (EXTENDED): 0.00 .. 1000.00 [Taler];
 END Billettart;
 
 ----
@@ -89,18 +93,26 @@ Und noch etwas: Die Einheiten der Erweiterung müssen immer mit derjenigen der B
 
 Kann der nationale Verband festlegen, welcher Preis für ein Billett zulässig ist? Sind die Schranken noch völlig unbekannt, kann – im Rahmen abstrakter Attribute – auf ihre Angabe verzichtet werden. Es ist aber möglich, dennoch bereits eine Einheit festzulegen.
 
+[source, interlis]
+----
 Preis (ABSTRACT): NUMERIC [Ahland.Taler];
+----
 
 Vielleicht ist sogar die Einheit noch unklar. Man weiss erst, dass es sich z.B. um eine Währung handelt.
 
+[source, interlis]
+----
 Preis (ABSTRACT): NUMERIC [MONEY];
+----
 
 Damit ist immerhin der Charakter der Einheit festgelegt. In einer Erweiterung können damit nur noch Einheiten definiert werden, die Konkretisierungen der abstrakten Einheit MONEY sind (zu abstrakten Eigenschaften siehe auch Abschnitt 5.4).
 
-[source]
+[source, interlis]
 ----
-Preis (EXTENDED): 0 .. 10000 [CHF]; !! erlaubt Preis (EXTENDED): 0 ..  2000 [USD]; !! erlaubt Preis (EXTENDED): 0 ..  1000 [m];   !! verboten, da Meter eine Konkre-
-!! tisierung von LENGTH und nicht
-!! von MONEY ist.
+Preis (EXTENDED): 0 .. 10000 [CHF]; !! erlaubt 
+Preis (EXTENDED): 0 ..  2000 [USD]; !! erlaubt
+Preis (EXTENDED): 0 ..  1000 [m];   !! verboten, da Meter eine Konkre-
+                                    !! tisierung von LENGTH und nicht
+                                    !! von MONEY ist.
 
 ----

@@ -2,31 +2,29 @@
 
 Wartezeiten an den Bergbahnen und die Fahrzeiten der Bergbahnen werden beide in Minuten festgehalten.
 
-[source]
+[source, interlis]
 ----
 CLASS Bergbahn =
-Fahrzeit: 0 .. 200 [min];
+  Fahrzeit: 0 .. 200 [min];
 END Bergbahn;
 
 CLASS Bergbahnstatus =
-Wartezeit: 0 .. 200 [min];
+  Wartezeit: 0 .. 200 [min];
 END Bergbahnstatus;
-
 ----
 
 Beide Eigenschaften können Werte aus demselben Bereich annehmen. Mit einem ausdrücklich definierten Wertebereich (DOMAIN) lässt sich diese Gemeinsamkeit betonen:
 
-[source]
+[source, interlis]
 ----
 DOMAIN
-ZeitdauerInMinuten = 0 .. 200 [min];
+  ZeitdauerInMinuten = 0 .. 200 [min];
 
 CLASS Bergbahn =
-Fahrzeit: ZeitdauerInMinuten;
+  Fahrzeit: ZeitdauerInMinuten;
 END Bergbahn;
 
 CLASS Bergbahnstatus =
-Wartezeit: ZeitdauerInMinuten;
+  Wartezeit: ZeitdauerInMinuten;
 END Bergbahnstatus;
-
 ----
