@@ -178,4 +178,4 @@ END TarifbereichInGegend;
 
 ----
 
-Die Beziehung zwischen diesem speziellen Tarifbereich und den Bergbahnen in der zugehörigen Gegend kann mit Sichten (vgl. Abschnitt 6.17) automatisch etabliert werden.
+Die Beziehung zwischen diesem speziellen Tarifbereich und den Bergbahnen in der zugehörigen Gegend kann mit Sichten (vgl. <<_tarifbereiche_interessieren_nicht_sichten>>) automatisch etabliert werden.

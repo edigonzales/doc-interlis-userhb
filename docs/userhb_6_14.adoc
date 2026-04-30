@@ -166,7 +166,7 @@ CLASS Bahngesellschaft =
 END Bahngesellschaft;
 ----
 
-Wie aber erreicht man, dass die Kurzbezeichnungen der verschiedenen Bahnen nicht kollidieren? Sowohl die Blaubergbahnen wie die Buntbergbahnen möchten doch primär einmal BBB heissen. In INTERLIS 2 können Konsistenzbedingungen nicht nur für Objektklassen bzw. lokale Strukturelemente, sondern auch für Sichten (vgl. Abschnitt 6.17) formuliert werden. Mit einer bestimmten Sicht können aus Strukturelementen quasi eigenständige Objekte gemacht werden. Für diese kann dann wieder eine Eindeutigkeitsbedingung formuliert werden.
+Wie aber erreicht man, dass die Kurzbezeichnungen der verschiedenen Bahnen nicht kollidieren? Sowohl die Blaubergbahnen wie die Buntbergbahnen möchten doch primär einmal BBB heissen. In INTERLIS 2 können Konsistenzbedingungen nicht nur für Objektklassen bzw. lokale Strukturelemente, sondern auch für Sichten (vgl. <<_tarifbereiche_interessieren_nicht_sichten>>) formuliert werden. Mit einer bestimmten Sicht können aus Strukturelementen quasi eigenständige Objekte gemacht werden. Für diese kann dann wieder eine Eindeutigkeitsbedingung formuliert werden.
 
 ==== Existenzerfordernis
 

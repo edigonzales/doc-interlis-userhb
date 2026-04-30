@@ -2,7 +2,7 @@
 
 Nachfolgend sind das nationale Grundlagenmodell, das Modell des nationalen Tourismusverbandes sowie das Ilistaler Tourismus-Modell vollständig abgedruckt. Die Modelle sind ausgiebig kommentiert. Zudem verweisen Kästchen auf die Abschnitte im Text, in welchem ausführlicher auf ein Thema eingegangen wird.
 
-Es wird empfohlen, das Beispiel-Datenmodell nur grob zu überfliegen und dann Kapitel 5 bis 8 zu lesen, wo verschiedene Aspekte dieses Datenmodells im Detail besprochen werden.
+Es wird empfohlen, das Beispiel-Datenmodell nur grob zu überfliegen und dann <<_erben_wird_mode>> bis <<_die_ilistaler_daten_unterwegs>> zu lesen, wo verschiedene Aspekte dieses Datenmodells im Detail besprochen werden.
 
 ==== Ahland.ili – Das nationale Grundlagenmodell
 
@@ -84,14 +84,14 @@ TYPE MODEL Ahland AT "http://www.interlis.ch/models/ahland"
 END Ahland.
 ----
 
-<1> Einheiten, siehe Kapitel 6.1.2
-<2> Koord.-Systeme, siehe Kapitel 6.7.3
-<3> Wertebereiche, siehe Kapitel 6.6
-<4> Koordinaten, siehe Kapitel 6.7
-<5> 3D-Koordinaten, siehe Kapitel 6.7.5
-<6> Zeitdauer, siehe Kapitel 6.12
-<7> Vererbung, siehe Kapitel 5
-<8> Zeitpunkte, siehe Kapitel 6.12.5
+<1> Einheiten, siehe <<_einheiten>>
+<2> Koord.-Systeme, siehe <<_angaben_zum_koordinatensystem_metadaten>>
+<3> Wertebereiche, siehe <<_wartezeiten_und_fahrzeiten_wertebereiche>>
+<4> Koordinaten, siehe <<_wo_liegt_das_ilistal_koordinatentypen>>
+<5> 3D-Koordinaten, siehe <<_dreidimensionale_koordinaten>>
+<6> Zeitdauer, siehe <<_wie_ticken_die_ilistaler_modellierung_von_zeit>>
+<7> Vererbung, siehe <<_erben_wird_mode>>
+<8> Zeitpunkte, siehe <<_zeitpunkte>>
 
 ==== Adressen.ili – Das Modell für Gebäudeadressen
 
@@ -291,20 +291,20 @@ CONTRACTED MODEL NatTour AT "http://www.interlis.ch/models/ahland"
 END NatTour.
 ----
 
-<1> Vorhandene Modelle nutzen, siehe Kapitel 6.16
-<2> Mehrsprachige Objekteigenschaften, siehe Kapitel 6.11
-<3> Zeichenketten, siehe Kapitel 6.4
-<4> Sprachabhängige Bezeichnungen als Strukturelemente, siehe Kapitel 6.11.2
-<5> Eindeutigkeitsbedingungen, siehe Kapitel 6.14.3
-<6> Koordinaten, siehe Kapitel 6.7
-<7> Arten, siehe Kapitel 6.2
-<8> Stärke der Beziehung, siehe Kapitel 6.13.2
-<9> Rollennahmen, siehe Kapitel 6.13.1
-<10> Zeitdauer, siehe Kapitel 6.12
-<11> Abstrakte Klassen, siehe Kapitel 5.3
-<12> Numerische Datentypen, siehe Kapitel 6.1
-<13> Beziehungsklassen, siehe Kapitel 6.13.3
-<14> Mehrgliedrige Beziehungsklassen, siehe Kapitel 6.13.4
+<1> Vorhandene Modelle nutzen, siehe <<_alles_gute_kommt_von_oben_vorhandene_modelle_nutzen>>
+<2> Mehrsprachige Objekteigenschaften, siehe <<_wie_wird_im_ilistal_gesprochen_mehrsprachigkeit>>
+<3> Zeichenketten, siehe <<_ilistaler_halten_sich_kurz_zeichenketten_und_ihre_erbregeln>>
+<4> Sprachabhängige Bezeichnungen als Strukturelemente, siehe <<_sprachabhängige_bezeichnungen_als_strukturelemente>>
+<5> Eindeutigkeitsbedingungen, siehe <<_eindeutigkeitsbedingungen>>
+<6> Koordinaten, siehe <<_wo_liegt_das_ilistal_koordinatentypen>>
+<7> Arten, siehe <<_arten_von_bergbahnen_modellierung_von_arten_von_objekten>>
+<8> Stärke der Beziehung, siehe <<_stärke_einer_beziehung>>
+<9> Rollennahmen, siehe <<_rollen>>
+<10> Zeitdauer, siehe <<_wie_ticken_die_ilistaler_modellierung_von_zeit>>
+<11> Abstrakte Klassen, siehe <<_gibt_es_das_denn_überhaupt_abstrakte_klassen>>
+<12> Numerische Datentypen, siehe <<_taler_und_groschen_numerische_datentypen>>
+<13> Beziehungsklassen, siehe <<_beziehungen_mit_attributen>>
+<14> Mehrgliedrige Beziehungsklassen, siehe <<_mehrgliedrige_beziehungen>>
 
 
 ==== IlisTour.ili – Das Ilistaler Tourismus-Modell
@@ -516,20 +516,20 @@ CONTRACTED MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 END IlisTour.
 ----
 
-<1> Kontrakte, siehe Kapitel 7.2
-<2> Geometrietypen, siehe Kapitel 6.9
-<3> Funktionen, siehe Kapitel 7.2
-<4> Aufzählungen erweitern, siehe Kapitel 6.3.2
-<5> Internet-Adressen, siehe Kapitel 6.4
-<6> Aus organisatorischen Gründen erben, siehe Kapitel 5.6
-<7> Konsistenzbedingungen, siehe Kapitel 6.14
-<8> Sichten, siehe Kapitel 6.17
-<9> Ableitbare Beziehungen, siehe Kapitel 6.13.7
-<10> Internet-Adressen, siehe Kapitel 6.4
-<11> Komposition, siehe Kapitel 6.13.2
-<12> Strukturen, siehe Kapitel 6.10
-<13> Zyklische Aufzählungen, siehe Kapitel 6.3.1
-<14> Fakultative und obligatorische Attribute, siehe Kapitel 6.5
-<15> Aufzählungen, siehe 6.3.1
-<16> Linien, siehe Kapitel 6.9
-<17> Gebietseinteilung, siehe Kapitel 6.9.4
+<1> Kontrakte, siehe <<_der_eurokurs_schwankt_von_tag_zu_tag_parameter_und_funktionen>>
+<2> Geometrietypen, siehe <<_ist_eine_piste_eine_linie_oder_eine_fläche_geometrietypen>>
+<3> Funktionen, siehe <<_der_eurokurs_schwankt_von_tag_zu_tag_parameter_und_funktionen>>
+<4> Aufzählungen erweitern, siehe <<_unteraufzählungen>>
+<5> Internet-Adressen, siehe <<_ilistaler_halten_sich_kurz_zeichenketten_und_ihre_erbregeln>>
+<6> Aus organisatorischen Gründen erben, siehe <<_vererbung_im_grossen>>
+<7> Konsistenzbedingungen, siehe <<_einzigartige_ilishornbahnen_konsistenzbedingungen>>
+<8> Sichten, siehe <<_tarifbereiche_interessieren_nicht_sichten>>
+<9> Ableitbare Beziehungen, siehe <<_ableitbare_beziehungen>>
+<10> Internet-Adressen, siehe <<_ilistaler_halten_sich_kurz_zeichenketten_und_ihre_erbregeln>>
+<11> Komposition, siehe <<_stärke_einer_beziehung>>
+<12> Strukturen, siehe <<_wie_bläst_der_wind_strukturen>>
+<13> Zyklische Aufzählungen, siehe <<_gewöhnliche_aufzählungen_und_ihr_erbrecht>>
+<14> Fakultative und obligatorische Attribute, siehe <<_windstille_fakultative_und_obligatorische_attribute>>
+<15> Aufzählungen, siehe <<_gewöhnliche_aufzählungen_und_ihr_erbrecht>>
+<16> Linien, siehe <<_ist_eine_piste_eine_linie_oder_eine_fläche_geometrietypen>>
+<17> Gebietseinteilung, siehe <<_flächen>>

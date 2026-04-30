@@ -10,7 +10,7 @@ In der Analogie entsprechen die Objektklassen, Strukturen und Beziehungen eines 
 
 Aber warum sollen dann solche Sichten Bestandteil des Modells sein? Im Modell soll doch nicht vorweggenommen werden, ob die Aussicht quasi vom Ilishorn, dem Krummhorn, vom Schwarzen Zahn oder vom Sprudelbecken im Garten des Kurhauses Ilisbad aus genossen wird.
 
-Vor allem für spezielle Konsistenzbedingungen (vgl. Abschnitt 6.14.3) und für ableitbare Beziehungen (vgl. Abschnitt 6.13.7) machen Sichten auch im Bereich des Modells Sinn. Sichten sind aber auch nützlich, wenn die Daten für einen bestimmten Zweck in einer aufbereiteten Form geliefert werden müssen, wie das bei der Datenabgabe zuhanden des Ilistaler Webdienstes der Fall ist. INTERLIS 2 bietet zudem noch die Möglichkeit, Grafiken zu definieren.
+Vor allem für spezielle Konsistenzbedingungen (vgl. <<_eindeutigkeitsbedingungen>>) und für ableitbare Beziehungen (vgl. <<_ableitbare_beziehungen>>) machen Sichten auch im Bereich des Modells Sinn. Sichten sind aber auch nützlich, wenn die Daten für einen bestimmten Zweck in einer aufbereiteten Form geliefert werden müssen, wie das bei der Datenabgabe zuhanden des Ilistaler Webdienstes der Fall ist. INTERLIS 2 bietet zudem noch die Möglichkeit, Grafiken zu definieren.
 Die Grundlage für die Grafikdefinition bilden in vielen Fällen nicht die Originaldaten, sondern Sichten.
 
 [.keypoint]

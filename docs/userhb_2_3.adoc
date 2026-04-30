@@ -38,7 +38,7 @@ image::userhb_fig13.png[]
 
 [.keypoint]
 ****
-Die Klasse der Ilistaler IhB-Bergbahn ist eine **Erweiterung** der Klasse der Bergbahnen. Sie **erbt** damit alle Eigenschaften der Bergbahnen und fügt weitere hinzu. [Details der Vererbung werden in Kapitel 5 beschrieben].
+Die Klasse der Ilistaler IhB-Bergbahn ist eine **Erweiterung** der Klasse der Bergbahnen. Sie **erbt** damit alle Eigenschaften der Bergbahnen und fügt weitere hinzu. [Details der Vererbung werden in <<_erben_wird_mode>> beschrieben].
 
 [.small]
 Mit Erweiterung verwandte Begriffe sind: Spezialisierung, Subklasse, ...
@@ -167,6 +167,6 @@ Polymorphes Lesen erlaubt, dass die Daten gemäss einem «reduzierten» Modell, 
 Die Ilistaler haben die Daten zwar so geschickt, dass sie alle Erweiterungen gemäss dem Ilistaler Modell enthalten. Die Transferregeln von INTERLIS sorgen dafür, dass die Daten dennoch gemäss dem Modell des nationalen Tourismusverbandes gelesen werden können, ohne dass das Leseprogramm wegen der zusätzlichen Daten aus dem Takt gerät. Bedingung ist nur, dass das Modell, gemäss dem die Daten erstellt wurden, eine Erweiterung jenes Modells ist, das der Empfänger der Daten benutzt. Das Ilistaler Modell muss also das Modell des nationalen Tourismusverbandes erweitern.
 
 [.small]
-Kapitel 5 erläutert näher, wofür Erweiterungen nützlich sind. Kapitel 8 befasst sich mit den Details des Datentransfers.
+<<_erben_wird_mode>> erläutert näher, wofür Erweiterungen nützlich sind. <<_die_ilistaler_daten_unterwegs>> befasst sich mit den Details des Datentransfers.
 
 Dabei ist es auf der lesenden Seite möglich, dass die Daten direkt mit dem Programmpaket des Empfängers gelesen werden oder dass auch hier ein Konversionsprogramm zwischengeschaltet wird. Und auch hier gilt wieder, dass die konkreten Zeichen der TextAttribute korrekt umgesetzt werden. Das «ä» von Ilistäli kann durchaus im LiftSys, auf der Transferdatei und im NatTourSys je unterschiedlich codiert sein. Für die jeweiligen Programme ist es immer klar, dass es ein «ä» ist.

@@ -128,7 +128,7 @@ Anders als eine Billettart oder eine Bergbahngesellschaft ist die Talstation ein
 [#fig9]
 image::userhb_fig9.png[]
 
-Für jede Eigenschaft wird somit ein passender Attributtyp festgelegt. Im Fall einer Skipiste ist der Schwierigkeitsgrad eine Aufzählung. Der Verlauf der Skipiste ist dagegen eine gerichtete Linie in Ahländer Landeskoordinaten. Details zu verschiedenen Typen werden in Kapitel 6 besprochen.
+Für jede Eigenschaft wird somit ein passender Attributtyp festgelegt. Im Fall einer Skipiste ist der Schwierigkeitsgrad eine Aufzählung. Der Verlauf der Skipiste ist dagegen eine gerichtete Linie in Ahländer Landeskoordinaten. Details zu verschiedenen Typen werden in <<_das_datenmodell_unter_der_lupe>> besprochen.
 
 .Die Objektklasse Skipiste mit ihren Eigenschaften und deren Typen.
 [#fig10]

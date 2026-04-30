@@ -1,0 +1,13 @@
+== Datenmodellierung über das Ilistal hinaus
+
+Nachdem in den vorangehenden Kapiteln viele Einzelfragen der Datenmodellierung beleuchtet worden sind, greift dieses Kapitel einige grundsätzliche Aspekte auf. Die Lektüre dürfte daher auch für jene von Interesse sein, die sich nicht mit den Details befassen wollen.
+
+include::userhb_9_1.adoc[]
+
+include::userhb_9_2.adoc[]
+
+include::userhb_9_3.adoc[]
+
+include::userhb_9_4.adoc[]
+
+include::userhb_9_5.adoc[]
