@@ -10,6 +10,8 @@
 :section-refsig: Kapitel
 :doctype: book
 :revdate: {localdate}
+:email: agi@bd.so.ch
+:author: Amt für Geoinformation Kanton Solothurn
 
 = INTERLIS Benutzerhandbuch
 
