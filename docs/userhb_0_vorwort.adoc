@@ -1,3 +1,4 @@
+[preface]
 == Modellieren raumbezogener Daten
 
 Eine Einführung unter Berücksichtigung von UML und INTERLIS (auf INTERLIS 2.3 angepasste und ergänzte Ausgabe)

@@ -15,11 +15,10 @@
 
 = INTERLIS Benutzerhandbuch
 
-:sectnums!:
 
 include::userhb_0_vorwort.adoc[]
 
-:sectnums:
+
 
 include::userhb_1_lekture_zwischen_dichtung_und_wahrheit.adoc[]
 
