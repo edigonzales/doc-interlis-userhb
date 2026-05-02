@@ -15,10 +15,7 @@
 
 = INTERLIS Benutzerhandbuch
 
-
 include::userhb_0_vorwort.adoc[]
-
-
 
 include::userhb_1_lekture_zwischen_dichtung_und_wahrheit.adoc[]
 
