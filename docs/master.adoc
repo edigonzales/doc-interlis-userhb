@@ -4,6 +4,7 @@
 :table-caption: Tabelle
 :figure-caption: Abbildung
 :note-caption: Hinweis
+:tip-caption: Gagaaga
 :xrefstyle: full
 :chapter-refsig: Kapitel
 :section-refsig: Kapitel
