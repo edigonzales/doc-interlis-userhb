@@ -29,7 +29,7 @@ Der detaillierte Trasseeverlauf interessiert vielleicht nicht, wohl aber die Lä
 Die wesentlichste Eigenschaft einer Sicht ist ihr **Bildungsgesetz**. Es legt fest, wie aus den Ausgangsobjekten abgeleitete Sichtobjekte entstehen.
 ****
 
-Beispielsweise ist die Sicht «PersonMitAltersangabe» von der Objektklasse «Person» abgeleitet, der so genannten Basis. Eine einzelne PersonMitAltersangabe trägt dieselben Eigenschaften (ALL OF) mit genau denselben Werten wie die ursprüngliche Person. Zusätzlich fügt die Sicht aber noch eine weitere Eigenschaft «Alter» hinzu. Das Alter bestimmt sich (:=) aus der Differenz von Jahrgang und laufendem Jahr.
+Beispielsweise ist die Sicht «PersonMitAltersangabe» von der Objektklasse «Person» abgeleitet, der so genannten Basis. Eine einzelne PersonMitAltersangabe trägt dieselben Eigenschaften (ALL OF) mit genau denselben Werten wie die ursprüngliche Person. Zusätzlich fügt die Sicht aber noch eine weitere Eigenschaft «Alter» hinzu. Das Alter wird in diesem Beispiel vereinfacht aus dem laufenden Jahr abzüglich des Jahrgangs berechnet.
 
 [source, interlis]
 ----
