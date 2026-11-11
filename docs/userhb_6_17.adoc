@@ -96,7 +96,7 @@ Möchte man ein Verzeichnis aller Koordinaten von Tal- und Bergstationen, steht 
 VIEW StationsKoordinaten 
   UNION OF Talstation ~ Bergbahn, Bergstation ~ Bergbahn;
 =
-  Koordinaten: Ahland.LandesKoord := Talstation -> LageTalstation, 
+  Koordinaten: Ahland.LandesKoord3 := Talstation -> LageTalstation,
                                      Bergstation -> LageBergstation;
 END StationsKoordinaten;
 ----

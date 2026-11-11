@@ -7,9 +7,9 @@ Kurz vor der Ilisegg ziehen sich die Leute auf dem Sessellift vom Ilistäli die 
 [source, interlis]
 ----
 CLASS Wetter =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [Units.oC];
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
 END Wetter;
 ----
 
@@ -19,7 +19,7 @@ Für Situationen, wo ein Sachverhalt nicht durch einen einzigen, sondern durch m
 ----
 STRUCTURE Windangabe =
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
 END Windangabe;
 ----
 
@@ -33,7 +33,7 @@ Mit Struktur verwandte Begriffe sind: Datentyp, strukturierter Datentyp, ...
 [source, interlis]
 ----
 CLASS Wetter =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [Units.oC];
   Wind: Windangabe;
 END Wetter;
 
@@ -97,3 +97,5 @@ CLASS Piste =
   Verlauf: LIST {2..*} OF AhlandSegment;
 END Piste;
 ----
+
+In INTERLIS 2.4 können `BAG` und `LIST` auch Werte primitiver Typen aufnehmen, etwa mehrere Zeichenketten. Die Struktur `Windangabe` bündelt dagegen zwei verschiedene Angaben zu einem Wert.

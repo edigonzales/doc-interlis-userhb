@@ -6,7 +6,7 @@ Der nationale Verband hat eine simple Lösung und für die Gültigkeitsdauer von
 
 [source, interlis]
 ----
-Gueltigkeitsdauer: 0.0 .. 1000.0 [d];
+Gueltigkeitsdauer: 0.0 .. 1000.0 [Units.d];
 ----
 
 Wenn man es – wie die Ilistaler – etwas genauer nimmt, stellen sich verschiedene Fragen:
@@ -42,7 +42,7 @@ STRUCTURE ZeitdauerHeute EXTENDS Zeitdauer =
 END ZeitdauerHeute;
 
 STRUCTURE ZeitdauerInTagen EXTENDS Zeitdauer =
-  Dauer: MANDATORY Tage [d];
+  Dauer: MANDATORY Tage [Units.d];
 END ZeitdauerInTagen;
 
 ....
@@ -72,8 +72,8 @@ STRUCTURE ZeitdauerInMinuten EXTENDS ZeitdauerExplizit =
 END ZeitdauerInMinuten;
 
 STRUCTURE ZeitdauerInTagen EXTENDS ZeitdauerExplizit =
-  Dauer (EXTENDED): MANDATORY 0 .. 1000 [d];
-END inTagen;
+  Dauer (EXTENDED): MANDATORY 0 .. 1000 [Units.d];
+END ZeitdauerInTagen;
 ----
 
 
@@ -94,8 +94,8 @@ Zeitdauern gibt es nicht nur für Billette. Die Ilistaler veranstalten jeden Fre
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
-  Minuten: 0 .. 9999.99 [min];
-  Sekunden: 0.00 .. 59.99 [s];
+  Minuten: 0 .. 9999.99 [Units.min];
+  Sekunden: 0.00 .. 59.99 [INTERLIS.s];
 END ZeitdauerInMinuten;
 ----
 
@@ -104,8 +104,8 @@ Damit der Zusammenhang zwischen Minuten und Sekunden ausgedrückt werden kann, b
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
-  Minuten: 0 .. 9999.99 [min];
-  CONTINOUS SUBDIVISION Sekunden: 0.00 .. 59.99 [s];
+  Minuten: 0 .. 9999.99 [Units.min];
+  CONTINUOUS SUBDIVISION Sekunden: 0.00 .. 59.99 [INTERLIS.s];
 END ZeitdauerInMinuten;
 ----
 
@@ -147,7 +147,7 @@ Bei Zeitpunkten ist es immer wichtig zu wissen, welches das Bezugssystem ist.
 
 Meinen wir Sommerzeit, Winterzeit, UTC? Je internationaler, desto wichtiger! Da kommt man schnell einmal auf den Gedanken, alles in UTC festzuhalten und es dem Computer zu überlassen, die Daten dem Benützer gemäss seiner aktuellen Zeitzone zu präsentieren.
 
-INTERLIS 2 bietet die Möglichkeit an, nicht nur den Wertebereich und die Einheit, sondern auch das Bezugssystem zu beschreiben. Für die UTC-Zeiten sind bereits formatierte Wertebereiche gemäss den XML-Regeln vordefiniert (XMLTime, XMLDate, XMLDateTime).
+INTERLIS 2 bietet die Möglichkeit an, nicht nur den Wertebereich und die Einheit, sondern auch das Bezugssystem zu beschreiben. INTERLIS 2.4 bietet `DATE` für das Kalenderdatum, `TIMEOFDAY` für die Tageszeit und `DATETIME` für Datum und Zeit. Ihre Wertebereiche entsprechen `INTERLIS.XMLDate`, `INTERLIS.XMLTime` und `INTERLIS.XMLDateTime`. Das Zeitmodell legt fest, in welchem Bezugssystem Zeitwerte gelten.
 
 Gerade Öffnungs- oder Betriebszeiten werden aber vorzugsweise in der lokalen Zeit beschrieben. Mitternacht ist eben um 24.00 Uhr, unabhängig davon, ob gerade Sommer- oder Winterzeit ist. Dies sind aber nicht eigentliche Zeitpunkte. Vielmehr beschreiben sie Differenzen zu Mitternacht gemäss der aktuell gültigen Zeit.
 

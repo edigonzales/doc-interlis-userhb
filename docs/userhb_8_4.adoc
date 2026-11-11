@@ -10,7 +10,7 @@ image::userhb_fig68.png[]
 
 Damit sind nun die Daten zum Ilistaler Ponylift gleich doppelt vorhanden: Einmal bei den Ilishornbahnen, ein zweites Mal beim nationalen Tourismusverband. Das heisst jetzt natürlich nicht, dass die Kinder im Ilistal auf einer neuen Piste snöben könnten. Es wurden ja nur Daten kopiert, keine neuen Lifte gebaut!
 
-Auch elektronisch sind die Verhältnisse klar; die beiden Datenobjekte tragen nämlich die gleiche Objektidentifikation. Hieraus ist ersichtlich, dass es sich um Replikate handelt, die für ein und denselben real existierenden Ponylift stehen.
+Bei einer inkrementellen Lieferung tragen die beiden Datenobjekte dieselbe globale Objektidentifikation. Hieraus ist ersichtlich, dass es sich um Replikate handelt, die für ein und denselben real existierenden Ponylift stehen.
 
 [.small]
 Mit Replikat verwandte Begriffe sind: Stellvertreter, Duplikate, Proxyobjekte.
@@ -20,3 +20,5 @@ Es ist wichtig, dass die Objekt-Identifikation (wie «xAHTOUIHB04231336» im Bei
 Eine Verwaltungsstelle von Ahland («AH») hatte dem nationalen Tourismusverband die Kennzeichnung «AHTOU» zugewiesen. Darum legte der nationale Tourismusverband für jede Bergbahngesellschaft den ersten Teil fest, den sie bei ihren Identifikationen anwenden muss (z.B. «AHTOUIHB» für die Ilishornbahnen und «AHTOUBBB» für die Blaubergbahnen). Für den restlichen Teil der Identifikation ist dann die Bergbahngesellschaft bzw. das von ihr eingesetzte Programm verantwortlich.
 
 Bei einem Volltransfer haben die Objektidentifikationen nicht die gleiche Bedeutung wie bei einer inkrementellen Nachlieferung: Sie müssen nicht erhalten werden, sondern dienen nur dazu, Beziehungen zwischen den verschiedenen Objekten (z.B. zwischen Tarifbereichen und Billettarten) wiederherzustellen.
+
+XTF 2.4 verwendet keine Alias-Tabelle. Ein Transfer mit erweiterten Klassen verwendet deren konkrete Tags. Ein Empfänger, der diese Daten auf ein bekanntes Basismodell abbilden will, benötigt die Information über die Modellvererbung. Beispielsweise kann er eine `IhBBergbahn` als `Bergbahn` auswerten und dabei die Attribute der Basisklasse verwenden.

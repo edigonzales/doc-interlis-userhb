@@ -1,0 +1,74 @@
+!! Das nachfolgende Modell ist in der Version 2.4 von INTERLIS geschrieben.
+INTERLIS 2.4;
+
+!! Das nationale Grundlagen-Modell umfasst keine Daten, sondern definiert
+!! lediglich einige Typen und Einheiten, damit sich andere Modelle darauf
+!! beziehen koennen.
+TYPE MODEL Ahland AT "http://www.interlis.ch/models/ahland"
+  VERSION "2026-11-11" =
+
+  IMPORTS UNQUALIFIED INTERLIS;
+  !! Das nationale Grundlagen-Modell baut auf folgenden
+  !! Grundlagen-Modellen von INTERLIS auf.
+  !! Units: Einheiten wie beispielsweise Grad Celsius
+  !! CoordSys: Grundlagen für Koordinatensysteme
+  IMPORTS Units;
+  IMPORTS CoordSys;
+
+  !! Das Ilistal liegt in Ahland, in welchem mit Talern bezahlt wird.
+  !! Der Taler ist eine Einheit (UNIT) fuer Geld (MONEY). Zwar definiert
+  !! das Einheiten-Modell (Units) bereits einige Waehrungen - beispielsweise
+  !! Schweizerfranken, Euro und US-Dollar -, nicht aber den Ahlaender Taler.
+  UNIT
+    Taler EXTENDS MONEY;
+
+  !! Die Zeit wird in Ahland gemäss der lokalen Zeitzone Ahlandzeit
+  !! festgehalten.
+  REFSYSTEM BASKET TimeSystems ~ INTERLIS.TIMESYSTEMS
+    OBJECTS OF TIMEOFDAYSYS: AZ; !! Ahlandzeit
+
+  !! Das Landeskoordinatensystem von Ahland.
+  REFSYSTEM BASKET CoordSystems ~ CoordSys.CoordsysTopic
+    OBJECTS OF GeoCartesian2D: AhlandSys
+    OBJECTS OF GeoHeight: AhlandHoehenSys;
+
+  DOMAIN
+    LandesKoord = COORD 500.00 .. 91000.00 [m] {CoordSystems.AhlandSys[1]},
+                        700.00 .. 23000.00 [m] {CoordSystems.AhlandSys[2]},
+                        ROTATION 2 -> 1;
+    LandesKoord3 = COORD 500.00 .. 91000.00 [m] {CoordSystems.AhlandSys[1]},
+                         700.00 .. 23000.00 [m] {CoordSystems.AhlandSys[2]},
+                        -200.00 .. 14000.00 [m] {CoordSystems.AhlandHoehenSys[1]},
+                         ROTATION 2 -> 1;
+
+  STRUCTURE Zeitdauer (ABSTRACT) =
+  END Zeitdauer;
+
+  STRUCTURE ZeitdauerImplizit EXTENDS Zeitdauer =
+    Dauer: MANDATORY (Tag, Woche, Monat, Jahr);
+  END ZeitdauerImplizit;
+
+  STRUCTURE ZeitdauerExplizit (ABSTRACT) EXTENDS Zeitdauer =
+    Dauer (ABSTRACT): MANDATORY NUMERIC [TIME];
+  END ZeitdauerExplizit;
+
+  STRUCTURE ZeitdauerInMinuten EXTENDS ZeitdauerExplizit =
+    Dauer (EXTENDED): MANDATORY 0 .. 200 [Units.min];
+  END ZeitdauerInMinuten;
+
+  STRUCTURE ZeitdauerInTagen EXTENDS ZeitdauerExplizit =
+    Dauer (EXTENDED): MANDATORY 0 .. 1000 [Units.d];
+  END ZeitdauerInTagen;
+
+  STRUCTURE Zeitpunkt (ABSTRACT) =
+  END Zeitpunkt;
+
+  STRUCTURE AhlandTageszeit EXTENDS INTERLIS.TimeOfDay =
+    Hours (EXTENDED): 0..23 CIRCULAR [INTERLIS.h];
+  END AhlandTageszeit;
+
+  DOMAIN
+    AhlandXMLTageszeit = FORMAT BASED ON AhlandTageszeit
+      ( Hours/2 ":" Minutes ":" Seconds );
+
+END Ahland.

@@ -1,8 +1,8 @@
 === Einmal und immer wieder – Inkrementelle Nachlieferung
 
-Ganze siebzehn Minuten auf dem Ponylift? Die armen Kinder sind da doch schon halb erfroren, bevor sie nur schon ihren ersten Stemmbogen gemacht haben! Eine derartige Bahn wird kaum eine Saison überleben; in vierzig Jahren interessiert sich für diese Daten bestimmt niemand mehr.
+Was wäre, wenn im ursprünglichen Datensatz siebzehn Minuten für den Ponylift gestanden hätten? Die armen Kinder sind da doch schon halb erfroren, bevor sie nur schon ihren ersten Stemmbogen gemacht haben! Eine derartige Bahn wird kaum eine Saison überleben; in vierzig Jahren interessiert sich für diese Daten bestimmt niemand mehr.
 
-Schliesslich stellte sich heraus, dass der Ponylift doch nicht gigantisch überdimensioniert worden ist. Es hatte sich einfach jemand beim Erfassen vertippt: Nicht siebzehn, sondern nur eine einzige Minute dauert die Fahrt.
+Schliesslich stellte sich heraus, dass der Ponylift doch nicht gigantisch überdimensioniert worden ist. Es hatte sich einfach jemand beim Erfassen vertippt: Nicht siebzehn, sondern nur drei Minuten dauert die Fahrt.
 
 Natürlich war die Zahl schnell im LiftSys geändert. Musste man nun dem nationalen Verband die gesamten Daten gleich nochmals schicken?
 
@@ -14,3 +14,5 @@ Dank der **inkrementellen Nachlieferung** müssen nach einer Änderung nicht all
 Mit dem LiftSys-Programm wurde eine Nachlieferung für den nationalen Verband erzeugt. Im Gegensatz zum Volltransfer enthielt die inkrementelle Nachlieferung nicht die Daten des gesamten Ilistals, sondern nur die Daten von veränderten Objekten. Damit war sie viel kleiner und entsprechend leichter zu handhaben.
 
 Nun macht es nicht immer Sinn, Daten inkrementell nachzuliefern. Der nationale Tourismusverband bietet z.B. den Internet-Dienst, mit dem sich Touristen über die Abonnementspreise bei den verschiedenen Bergbahnen informieren können, nicht selbst an, sondern hat diese Aufgabe an eine Partnerfirma delegiert. Diese erhält dafür periodisch eine vollständige Kopie der Daten im INTERLIS 2-Format. Diese Daten werden durch ein Serverprogramm geladen, das die konkreten Anfragen beantwortet. Eine inkrementelle Nachlieferung würde nur die Anforderungen an dieses Serverprogramm steigern, ohne dass der Nutzen ersichtlich wäre.
+
+In XTF 2.4 kennzeichnet `ili:kind="INITIAL"` die Erstlieferung eines Behälters. Eine Nachlieferung trägt `ili:kind="UPDATE"` und gibt mit `ili:startstate` und `ili:endstate` den Übergang zwischen den Zuständen an. Die globale Behälter-OID identifiziert denselben Behälter über die Lieferungen hinweg. Auch die Objektidentifikationen sind in diesen Transferarten globale OIDs. `ili:operation` gibt an, ob ein Objekt eingefügt, aktualisiert oder gelöscht wird. Ohne Angabe wird `INSERT` angenommen. Das Modell muss die Nachlieferung unterstützen. Der Volltransfer in <<_transferdaten>> verwendet die Standard-Transferart `FULL`.

@@ -7,3 +7,5 @@ Weitere Informationen können unter anderem von folgenden Quellen bezogen werden
 * **www.omg.org** – Von der Webseite der Object Management Group kann die Definition der Unified Modeling Language bezogen werden. Ausserdem sind dort allgemeine Unterlagen (wie Schulungsmaterial oder Pressetexte) zum Modellbasierten Ansatz zu finden.
 
 * **www.w3.org** – Das _World Wide Web Consortium_ verwaltet unter anderem auch die Spezifikation von XML.
+
+* https://www.ech.ch/de/ech/ech-0031/2.1.0[eCH-0031, Ausgabe 2.1.0] – Referenzhandbuch zu INTERLIS 2.4.

@@ -7,9 +7,9 @@ Wir erinnern uns, dass die Ilishornbahnen für die einzelnen Bergbahnen jeweils 
 [source, interlis]
 ----
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [Units.oC];
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
   Wartezeit: ZeitdauerInMinuten;
   Erfasst: MANDATORY ZeitpunktMEZ;
 END Zustandsmeldung;
@@ -29,9 +29,9 @@ Eine Konsistenzbedingung wird in der Regel mit einer Formel beschrieben, deren A
 [source, interlis]
 ----
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [Units.oC];
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
   Wartezeit: ZeitdauerInMinuten;
   Erfasst: MANDATORY ZeitpunktMEZ;
   MANDATORY CONSTRAINT DEFINED (Windrichtung) == (Windgeschwindigkeit > 0);
@@ -47,11 +47,11 @@ Windet es, sind zwingend Windrichtung und Windgeschwindigkeit vorhanden.
 ----
 STRUCTURE Windangabe =
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
-END Wind;
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+END Windangabe;
 
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [Units.oC];
   Wind: Windangabe;
   Wartezeit: ZeitdauerInMinuten;
   Erfasst: MANDATORY ZeitpunktMEZ;
@@ -197,15 +197,15 @@ Abschnitt 7.3 erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut
 
 [source, interlis]
 ----
-CLASS Bergbahn =
-  LageTalstation: Ahland.LandesKoord3;
-  LageBergstation: Ahland.LandesKoord3;
-  Trasseeverlauf: Ahland.LinieNormal;
-  MANDATORY CONSTRAINT 
-    Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT == LageTalstation 
-      AND 
-    Trassee -> Segments[LAST] -> SegmentEndPoint == PARENT == LageBergstation;
-END Bergbahn;
+VIEW CheckTrasseeStartAndEndPoint
+  INSPECTION OF Trassee ~ IhBBergbahn -> Trasseeverlauf;
+= MANDATORY CONSTRAINT
+  !! Der erste Punkt des Trasseeverlaufs muss die Tal-,
+  !! der letzte Punkt die Bergstation sein.
+  Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT -> LageTalstation
+    AND
+  Trassee -> Segments[LAST] -> SegmentEndPoint == PARENT -> LageBergstation;
+END CheckTrasseeStartAndEndPoint;
 ----
 
 Was bedeutet eine solche Definition für allfällige Erweiterungen dieser Klasse?
@@ -214,3 +214,5 @@ Was bedeutet eine solche Definition für allfällige Erweiterungen dieser Klasse
 ****
 Konsistenzbedingungen können durch Klassenerweiterungen nicht ausser Kraft gesetzt werden. Erweiterungen können nur zusätzliche Bedingungen definieren.
 ****
+
+In INTERLIS 2.4 können Konsistenzbedingungen einen Namen tragen. Bei `UNIQUE (BASKET)` gilt die Eindeutigkeit innerhalb eines Behälters. Mit `CONSTRAINTS` kann auch ein Wertebereich zusätzliche Einschränkungen erhalten. Die Implikation `A => B` verlangt, dass `B` gilt, sobald `A` zutrifft.

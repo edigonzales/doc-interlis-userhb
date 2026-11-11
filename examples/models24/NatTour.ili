@@ -1,0 +1,169 @@
+INTERLIS 2.4;
+MODEL NatTour AT "http://www.interlis.ch/models/ahland"
+  VERSION "2026-11-11" =
+
+  !! Das Modell des nationalen Tourismus-Verbands baut seinerseits
+  !! auf dem nationalen Grundlagen-Modell von Ahland auf.
+  IMPORTS Units, CoordSys, Ahland;
+
+  FUNCTION Multiply(factor1 : NUMERIC; factor2 : NUMERIC) : NUMERIC;
+
+  !! Eine Bezeichnung umfasst einen Namen und
+  !! zusaetzlich die Sprache, in welcher der Name
+  !! geschrieben ist.
+
+  STRUCTURE Bezeichnung =
+    !! Der Name darf beliebig lang sein.
+    Name: TEXT;
+    !! Der aus zwei Zeichen bestehende Sprachcode nach ISO 639.
+    !! Beispiele: de = Deutsch, fr = Franzoesisch,
+    !! it = Italienisch, rm = Raetoromanisch, en = Englisch.
+    Sprache: TEXT*2;
+  END Bezeichnung;
+
+  TOPIC Bergbahnen =
+
+    !! Eine Bahnbezeichnung ist wie eine gewoehnliche
+    !! Bezeichnung (aber mit höchstens 100 Zeichen),
+    !! umfasst aber zusaetzlich noch eine Kurzform des Namens,
+    !! zum Beispiel "IhB" fuer die Ilishornbahnen.
+
+    STRUCTURE Bahnbezeichnung EXTENDS Bezeichnung =
+      Name (EXTENDED): TEXT*100;
+      Kurzbezeichnung: TEXT*10;
+    END Bahnbezeichnung;
+
+    !! Eine Bahngesellschaft betreibt Bahnen.
+    CLASS Bahngesellschaft =
+      !! Die Namen dieser Bahngesellschaft, allenfalls in unterschiedlichen
+      !! Sprachen. Es muss mindestens ein (1) Name bekannt sein, jedoch
+      !! gibt es nach oben keine (*) Beschraenkung der Anzahl der Namen.
+      Namen: BAG {1..*} OF Bahnbezeichnung;
+      !! Es soll pro Sprache nur eine einzige Bahnbezeichnung
+      !! geben koennen: Die Ilishornbahnen duerfen somit nur
+      !! eine einzige italienische Bezeichnung besitzen.
+      !! Allerdings gilt diese Einschraenkung nur lokal, also
+      !! pro Bahngesellschaft. Auch den Blaubergbahnen soll es
+      !! ja gestattet sein, einen italienischen Namen zu tragen.
+
+      UNIQUE (LOCAL) Namen : Sprache;
+    END Bahngesellschaft;
+
+    CLASS Bergbahn =
+      !! Die Namen dieser Bergbahn, allenfalls in unterschiedlichen
+      !! Sprachen.  Es muss mindestens ein (1) Name bekannt sein, jedoch
+      !! gibt es nach oben keine Beschraenkung (*) der Anzahl der Namen.
+      Namen: BAG {1..*} OF Bezeichnung;
+      LageTalstation: Ahland.LandesKoord3;
+      LageBergstation: Ahland.LandesKoord3;
+      Fahrzeit: Ahland.ZeitdauerInMinuten;
+      !! Die genaue Art der Bergbahn.
+      Art: (Zahnradbahn,
+            Standseilbahn,
+            Luftseilbahn,
+            Skilift,
+            Sessellift,
+            Gondelbahn);
+    END Bergbahn;
+
+    ASSOCIATION =
+      !! Gibt an, welche Bahnen eine konkrete Bahngesellschaft
+      !! betreibt. Beispiel: Die "Ilishornbahnen" betreiben die
+      !! Standseilbahn "Ilisdorf-Ilishorn", die Gondelbahn
+      !! "Ilisbad-Ilisegg" und den Skilift "Ilisegg-Ilishorn".
+      !! Eine Bahngesellschaft kann beliebig viele {*} Bergbahnen
+      !! betreiben und es gibt immer genau eine {1} Betreiberin
+      !! je Bahn.
+      !! Das Zeichen -- steht fuer eine gewoehnliche
+      !! Beziehung, -<> besagt, dass die Beziehung etwas
+      !! staerker als gewoehnlich ist, naemlich eine
+      !! sogenannte Aggregation.
+      Betreiberin -<> {1} Bahngesellschaft;
+      Bahn -- {*} Bergbahn;
+    END;
+
+    ASSOCIATION =
+      Tochter -- {*} Bahngesellschaft;
+      Mutter -- {0..1} Bahngesellschaft;
+    END;
+
+  END Bergbahnen;
+
+  TOPIC Billette =
+    DEPENDS ON Bergbahnen;
+    !! Die national definierten impliziten Zeitdauern sind
+    !! Tag, Woche, Monat und Jahr.  Bei Billetten gibt es
+    !! eine weitere implizite Zeitdauer, naemlich die Saison
+    !! (fuer Saisonpaesse).
+
+    STRUCTURE ZeitdauerImplizit EXTENDS Ahland.ZeitdauerImplizit =
+      Dauer (EXTENDED): MANDATORY (Saison);
+    END ZeitdauerImplizit;
+
+    !! Ein Bereich, in dem eine bestimmte Billettart gueltig
+    !! ist.
+    CLASS Tarifbereich (ABSTRACT) =
+    END Tarifbereich;
+
+    CLASS TarifbereichExplizit EXTENDS Tarifbereich =
+    END TarifbereichExplizit;
+
+    !! Eine Art Billet, zum Beispiel der "Ilosaurus-Wochenpass".
+    CLASS Billettart =
+      !! Die Namen dieser Billettart, allenfalls in unterschiedlichen
+      !! Sprachen. Es muss mindestens ein (1) Name bekannt sein, jedoch
+      !! gibt es nach oben keine Beschraenkung (*) der Anzahl der Namen.
+      Namen: BAG {1..*} OF Bezeichnung;
+      !! Der Preis eines Billetts in Talern. Die Waehrung
+      !! wird im nationalen Basismodell von Ahland definiert.
+      Preis: MANDATORY 0.00 .. 9999.99 [Ahland.Taler];
+      !! Die Gueltigkeitsdauer eines Billets. Sie kann explizit sein,
+      !! z.B. fuer Billette, die 120 Minuten gueltig sind, oder
+      !! implizit, beispielsweise fuer Wochen- oder Saisonpaesse.
+      Gueltigkeitsdauer: MANDATORY Ahland.Zeitdauer;
+    END Billettart;
+
+    ASSOCIATION =
+      Tarifbereich -- {1} Tarifbereich;
+      Billettart -- {*} Billettart;
+    END;
+
+    ASSOCIATION Gueltigkeit (ABSTRACT) =
+      Bergbahn (EXTERNAL) -- {*} NatTour.Bergbahnen.Bergbahn;
+      Tarifbereich -- {*} Tarifbereich;
+    END Gueltigkeit;
+
+    !! Eine Beziehung zwischen Bergbahn und Tarifbereich,
+    !! die nicht abgeleitet, sondern manuell eingegeben wurde.
+    ASSOCIATION GueltigkeitExplizit EXTENDS Gueltigkeit =
+      Tarifbereich (EXTENDED) -- TarifbereichExplizit;
+    END GueltigkeitExplizit;
+
+    ASSOCIATION Anteil =
+      Beteiligter (EXTERNAL) -- {*} NatTour.Bergbahnen.Bahngesellschaft;
+      Billettart -- {*} Billettart;
+    ATTRIBUTE
+      Anteil: 0.0 .. 100.0 [Units.Percent];
+    END Anteil;
+
+    CLASS Verkaufsstelle =
+      Namen: BAG {1..*} OF Bezeichnung;
+    END Verkaufsstelle;
+
+    CLASS Saison =
+      Anfang: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
+      Ende: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
+    END Saison;
+
+    ASSOCIATION Verkauf =
+      Verkaufsstelle -- {*} Verkaufsstelle;
+      Saison -- {*} Saison;
+      Billettart -- {*} Billettart;
+    ATTRIBUTE
+      Anzahl: 1 .. 999999 [Units.CountedObjects];
+      Betrag: 0.00 .. 9999999.99 [Ahland.Taler] := Multiply(Anzahl, Billettart -> Preis);
+    END Verkauf;
+
+  END Billette;
+
+END NatTour.

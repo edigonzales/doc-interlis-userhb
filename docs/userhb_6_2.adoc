@@ -40,7 +40,7 @@ In der textuellen Schreibweise von INTERLIS 2 werden abstrakte Klassen mit der A
 [source, interlis]
 ----
 CLASS Bergbahn (ABSTRACT) =
-  Name: Text * 100;
+  Name: TEXT*100;
 END Bergbahn;
 
 CLASS Zahnradbahn EXTENDS Bergbahn =

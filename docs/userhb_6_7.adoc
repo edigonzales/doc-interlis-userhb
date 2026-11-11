@@ -150,3 +150,5 @@ WGS84-Höhen sind also Ellipsoidhöhen.
 image::userhb_fig36.png[]
 
 Die Umrechnung zwischen Schwerehöhen und Ellipsoidhöhen kann vor allem dort ein Problem sein, wo der Bereich der zulässigen Koordinaten ein Gebiet abdeckt, dessen Schwerefeld nicht mehr homogen ist. Zum Glück sind diese Fragen bei der Modellierung nur von geringer Bedeutung. Einen kleinen Gedanken sind sie aber dennoch wert.
+
+Ein generischer Koordinatenwertebereich lässt die Wahl des konkreten Koordinatenreferenzsystems zunächst offen. Die Zuordnung erfolgt im Modell oder bei der Lieferung im Behälter. Mit `MULTICOORD` kann ein Attribut mehrere Koordinaten desselben Referenzsystems aufnehmen.

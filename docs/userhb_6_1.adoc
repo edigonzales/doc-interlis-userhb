@@ -109,10 +109,12 @@ Damit ist immerhin der Charakter der Einheit festgelegt. In einer Erweiterung k�
 
 [source, interlis]
 ----
-Preis (EXTENDED): 0 .. 10000 [CHF]; !! erlaubt 
-Preis (EXTENDED): 0 ..  2000 [USD]; !! erlaubt
+Preis (EXTENDED): 0 .. 10000 [Units.CHF]; !! erlaubt
+Preis (EXTENDED): 0 ..  2000 [Units.USD]; !! erlaubt
 Preis (EXTENDED): 0 ..  1000 [m];   !! verboten, da Meter eine Konkre-
                                     !! tisierung von LENGTH und nicht
                                     !! von MONEY ist.
 
 ----
+
+Numerische Werte und Koordinaten werden im Transfer mit der im Modell festgelegten Stellenzahl angegeben. Konsistenzbedingungen müssen mit den gerundeten Werten eingehalten sein. Bei der Prüfung eines transferierten funktional abgeleiteten Attributs sind der auf- und der abgerundete Funktionswert zulässig (eCH-0031, Abschnitt 2.8).

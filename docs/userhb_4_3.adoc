@@ -1,8 +1,8 @@
 === Transferdaten
 
-Wollen die Ilistaler ihre gesamten Daten an den nationalen Tourismusverband schicken, erstellen sie (mit ihrem Softwarepaket) eine Transferdatei. Diese wird zwar normalerweise von einem anderen Computersystem eingelesen und muss nicht in dieser Form von einem Menschen betrachtet werden. Dennoch ist ein kleiner Teil der Transferdatei nachfolgend abgedruckt, um eine Vorstellung von ihrem Aufbau zu vermitteln.
+Wollen die Ilistaler ihre gesamten Daten an den nationalen Tourismusverband schicken, erstellen sie (mit ihrem Softwarepaket) eine Transferdatei. Diese wird zwar normalerweise von einem anderen Computersystem eingelesen und muss nicht in dieser Form von einem Menschen betrachtet werden. Dennoch ist nachfolgend eine kleine vollständige XTF-2.4-Datei abgedruckt, um eine Vorstellung von ihrem Aufbau zu vermitteln.
 
-Drei Punkte (...) zeigen die Auslassungen an; die Kästchen rechts sind lediglich Anmerkungen und gehören nicht zur Transferdatei.
+Die Kästchen rechts sind Anmerkungen zum Beispiel.
 
 .Die Bergbahnen auf das Ilishorn sind ein Teil der Daten, die in einer Transferdatei enthalten sind (Wiederholung von xref:fig11[xrefstyle=short]). Die nachfolgende Datei enthält einige Daten für den Ponylift Ilisdorf.
 [#fig22]
@@ -10,87 +10,104 @@ image::userhb_fig22.png[]
 
 [source, xml]
 ----
-<?xml version="1.0" encoding="utf-8"?>
-<TRANSFER
-  xmlns="http://www.interlis.ch/INTERLIS2.3"> <1>
-  <HEADERSECTION VERSION="2.3" SENDER="AHTOUIHB0">
-    <ALIAS>...</ALIAS>
-  </HEADERSECTION>
-  <DATASECTION>
-    <BASKET BID="xAHTOUIHB01234567" TOPICS="IliTour.IhBBergbahnen">
-      <IlisTour.IhBBergbahnen.IhBBergbahn TID="xAHTOUIHB04231336">
-        <Namen> <2>
-          <NatTour.Bezeichnung>
-            <Name>Ponylift Ilisdorf</Name>
-            <Sprache>de</Sprache>
-          </NatTour.Bezeichnung>
-        </Namen>
-        <LageTalstation> <3>
-          <P> 
-            <C1>7931.11</C1>
-            <C2>13171.23</C2>
-            <C3>1771.34</C3>
-          </P>
-        </LageTalstation>
-        <LageBergstation> <4>
-          <P>
-            <C1>8020.60</C1>
-            <C2>13188.62</C2>
-            <C3>1789.04</C3>
-          </P>
-        </LageBergstation>
-        <Fahrzeit> <5>
-          <Ahland.ZeitdauerInMinuten>
-            <Dauer>3</Dauer>
-          </Ahland.ZeitdauerInMinuten>
-        </Fahrzeit>
-        <Art>Skilift</Art> <6>
-        <LageTalstationWGS> <7>
-          <P>
-            <C1>23.68611</C1>
-            <C2>44.20278</C2>
-            <C3>1771.34</C3>
-          </P>
-        </LageTalstationWGS>
-        <LageBergstationWGS>
-          <P>...</P>
-        </LageBergstationWGS>
-        <BildBergstation> <8>
-          http://www.ilishornbahnen.com/webcam?bahn=pony4
-        </BildBergstation>
-        <Trasseeverlauf>...</Trasseeverlauf>
+<?xml version="1.0" encoding="UTF-8"?>
+<ili:transfer xmlns="http://www.interlis.ch/xtf/2.4/IlisTour"
+              xmlns:ili="http://www.interlis.ch/xtf/2.4/INTERLIS"
+              xmlns:nat="http://www.interlis.ch/xtf/2.4/NatTour"
+              xmlns:ah="http://www.interlis.ch/xtf/2.4/Ahland"
+              xmlns:geom="http://www.interlis.ch/geometry/1.0">
+  <ili:headersection> <1>
+    <ili:models>
+      <ili:model>IlisTour</ili:model>
+    </ili:models>
+    <ili:sender>AHTOUIHB0</ili:sender>
+  </ili:headersection>
+  <ili:datasection>
+    <IhBBergbahnen ili:bid="xAHTOUIHB01234567">
+      <nat:Bahngesellschaft ili:tid="Ilishornbahnen">
+        <nat:Namen>
+          <nat:Bahnbezeichnung>
+            <nat:Name>Ilishornbahnen</nat:Name>
+            <nat:Sprache>de</nat:Sprache>
+            <nat:Kurzbezeichnung>IhB</nat:Kurzbezeichnung>
+          </nat:Bahnbezeichnung>
+        </nat:Namen>
+      </nat:Bahngesellschaft>
+      <IhBBergbahn ili:tid="xAHTOUIHB04231336"> <2>
+        <nat:Namen>
+          <nat:Bezeichnung>
+            <nat:Name>Ponylift Ilisdorf</nat:Name>
+            <nat:Sprache>de</nat:Sprache>
+          </nat:Bezeichnung>
+        </nat:Namen>
+        <nat:LageTalstation> <3>
+          <geom:coord>
+            <geom:c1>7931.11</geom:c1>
+            <geom:c2>13171.23</geom:c2>
+            <geom:c3>1771.34</geom:c3>
+          </geom:coord>
+        </nat:LageTalstation>
+        <nat:LageBergstation> <4>
+          <geom:coord>
+            <geom:c1>8020.60</geom:c1>
+            <geom:c2>13188.62</geom:c2>
+            <geom:c3>1789.04</geom:c3>
+          </geom:coord>
+        </nat:LageBergstation>
+        <nat:Fahrzeit> <5>
+          <ah:ZeitdauerInMinuten>
+            <ah:Dauer>3</ah:Dauer>
+          </ah:ZeitdauerInMinuten>
+        </nat:Fahrzeit>
+        <nat:Art>Skilift</nat:Art>
+        <nat:Betreiberin ili:ref="Ilishornbahnen"/> <6>
+        <BildBergstation>http://www.ilishornbahnen.com/webcam?bahn=pony4</BildBergstation>
+        <Trasseeverlauf>
+          <geom:polyline>
+            <geom:coord>
+              <geom:c1>7931.11</geom:c1>
+              <geom:c2>13171.23</geom:c2>
+              <geom:c3>1771.34</geom:c3>
+            </geom:coord>
+            <geom:coord>
+              <geom:c1>8020.60</geom:c1>
+              <geom:c2>13188.62</geom:c2>
+              <geom:c3>1789.04</geom:c3>
+            </geom:coord>
+          </geom:polyline>
+        </Trasseeverlauf>
         <WandererSchlittler>ungeeignet</WandererSchlittler>
-        <Betriebszeit>...</Betriebszeit>
-        <Betriebsentscheid>...</Betriebsentscheid>
-        <Zustandsmeldung> <9>
-          <Ilistour.IhBAktuell.Zustandsmeldung>
-            <Temperatur>13</Temperatur>
-            <Wind>
-              <Ilistour.IhBAktuell.Windangabe>
-                <Windrichtung>NE</Windrichtung>
-                <Windgeschwindigkeit>13</Windgeschwindigkeit>
-              </Ilistour.IhBAktuell.Windangabe>
-            </Wind>
-            <Wartezeit>
-              <Ahland.ZeitdauerInMinuten>
-                <Dauer>8</Dauer>
-              </Ahland.ZeitdauerInMinuten>
-            </Wartezeit>
-            <Erfasst>2002-11-25T15:11:00</Erfasst>
-          </Ilistour.IhBAktuell.Zustandsmeldung>
-        </Zustandsmeldung>
-      </IlisTour.IhBBergbahnen.IhBBergbahn>
-    </BASKET>
-  </DATASECTION>
-</TRANSFER>
+      </IhBBergbahn>
+    </IhBBergbahnen>
+    <IhBAktuell ili:bid="IhBAktuell"> <7>
+      <Zustandsmeldung ili:tid="PonyliftMeldung">
+        <Temperatur>13</Temperatur>
+        <Wind>
+          <Windangabe>
+            <Windrichtung>NE</Windrichtung>
+            <Windgeschwindigkeit>13</Windgeschwindigkeit>
+          </Windangabe>
+        </Wind>
+        <Wartezeit>
+          <ah:ZeitdauerInMinuten>
+            <ah:Dauer>8</ah:Dauer>
+          </ah:ZeitdauerInMinuten>
+        </Wartezeit>
+        <Erfasst>2002-11-25T15:11:00</Erfasst>
+        <Bahn ili:ref="xAHTOUIHB04231336"/> <8>
+      </Zustandsmeldung>
+    </IhBAktuell>
+  </ili:datasection>
+</ili:transfer>
 ----
 
-<1> Vorspann
-<2> Namen
-<3> Lage der Talstation
-<4> Lage der Bergstation
-<5> Fahrzeit
-<6> Art 
-<7> Lage Talstation (WGS84)
-<8> Bild von der Bergstation 
-<9> Zustandsmeldung
+<1> Der Vorspann nennt das Hauptmodell des Transfers.
+<2> Die Klasse und die Transferidentifikation des Ponylifts.
+<3> Lage der Talstation im Landeskoordinatensystem.
+<4> Lage der Bergstation im Landeskoordinatensystem.
+<5> Die Dauer ist ein Strukturwert des Modells Ahland.
+<6> Die Betreiberin steht als Referenz beim Ponylift.
+<7> Die Zustandsmeldung steht im Behälter des eigenen Themas.
+<8> Die Rolle Bahn verweist über die Transferidentifikation auf den Ponylift.
+
+Die optionalen WGS84-Koordinaten sind in diesem Datensatz nicht gesetzt. Sie können von einer Anwendung berechnet werden, die die Funktion `AhlandToWGS84` implementiert.
