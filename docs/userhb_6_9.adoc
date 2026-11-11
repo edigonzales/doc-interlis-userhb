@@ -12,7 +12,7 @@ In INTERLIS könnte man schreiben:
 
 [source, interlis]
 ----
-AhlandLinie = POLYLINE VERTEX Ahland.LandesKoord;
+AhlandLinie = POLYLINE WITH (STRAIGHTS) VERTEX Ahland.LandesKoord;
 
 CLASS Piste =
   Verlauf: AhlandLinie;
@@ -59,7 +59,7 @@ Als Skifahrer erwartet man natürlich, dass die Linienstücke der Piste vom Ilis
 
 [source, interlis]
 ----
-AhlandLinieGerichtet = DIRECTED POLYLINE VERTEX Ahland.LandesKoord;
+AhlandLinieGerichtet = DIRECTED POLYLINE WITH (STRAIGHTS) VERTEX Ahland.LandesKoord;
 
 CLASS Piste =
   Verlauf: AhlandLinieGerichtet;
@@ -75,8 +75,8 @@ Für den Pistendienst der Ilishornbahnen stellte sich die Frage, ob die Beschrei
 DOMAIN
   AhlandLinieGerichtet = DIRECTED POLYLINE WITH (STRAIGHTS, ARCS) 
                          VERTEX Ahland.LandesKoord;
-  AhlandFlaeche = SURFACE WITH (STRAIGHTS, ARCS) 
-                  VERTEX Ahland.LandesKoord;
+  AhlandFlaeche = SURFACE WITH (STRAIGHTS, ARCS)
+                  VERTEX Ahland.LandesKoord WITHOUT OVERLAPS > 0.02;
 
 CLASS Piste =
   Verlauf: AhlandLinieGerichtet;
@@ -105,7 +105,7 @@ Der Pistendienst hat sich darum für eine andere Modellierung entschieden: Die z
 ----
 DOMAIN
   AhlandGebietseinteilung = AREA WITH (STRAIGHTS, ARCS) 
-                            VERTEX Ahland.LandesKoord;
+                            VERTEX Ahland.LandesKoord WITHOUT OVERLAPS > 0.02;
 
 CLASS Pistenzustand =
   PraeparierteFlaeche: AhlandGebietseinteilung;

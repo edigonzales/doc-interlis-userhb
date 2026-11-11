@@ -17,7 +17,7 @@ profitieren: Mit den Daten, die man ihm schickt, wird schliesslich auch Material
 
 Sollten die Ilistaler also auf ihre Sonderwünsche verzichten? Oder alle Daten doppelt erfassen – einmal für sich selber, einmal für den nationalen Verband?
 
-.Der nationale Tourismusverband ist nicht bereit, sein Modell an die Ilistaler Spezial- wünsche anzupassen. Dank der Vererbung können die Ilistaler dennoch ihre Daten erfassen: Ihr Thema Bergbahnen übernimmt alles vom nationalen Thema Bergbahnen, erweitert es aber um eine Objektklasse IhBBergbahn mit zusätzlichen Eigenschaften.
+.Der nationale Tourismusverband ist nicht bereit, sein Modell an die Ilistaler Spezial- wünsche anzupassen. Dank der Vererbung können die Ilistaler dennoch ihre Daten erfassen: Ihr Thema Bergbahnen übernimmt alles vom nationalen Thema Bergbahnen, erweitert es aber um eine Objektklasse IhBBergbahn mit zusätzlichen Eigenschaften. Die Abbildung verwendet ein vereinfachtes Zwischenmodell. Die konkreten Namen und Typen stehen in <<_das_datenmodell_in_interlis>>.
 [#fig29]
 image::userhb_fig29.png[]
 

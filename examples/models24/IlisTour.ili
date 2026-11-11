@@ -153,7 +153,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 
       STRUCTURE Windangabe =
         Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-        Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+        Windgeschwindigkeit: MANDATORY 1 .. 200 [Units.kmh];
       END Windangabe;
 
       CLASS Zustandsmeldung =

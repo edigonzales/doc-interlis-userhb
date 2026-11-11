@@ -28,5 +28,5 @@ LandesKoord3 = COORD 500.00 .. 91000.00 [m] {AhlandSys[1]},
                     -200.00 .. 14000.00 [m] {AhlandHoehenSys[1]}, 
                      ROTATION 2 -> 1;
 
-Richtung = 0.0 .. 359.9 CIRCULAR [Angle_Degree] {AhlandSys};
+Richtung = 0.0 .. 359.9 CIRCULAR [Units.Angle_Degree] <LandesKoord3>;
 ----

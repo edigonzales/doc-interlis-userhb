@@ -24,11 +24,11 @@ Wenn die Preise auch Groschen aufweisen können, werden die Schranken eben mit j
 [source, interlis]
 ----
 Preis: 0.00 .. 9999.99;
-Budget: 0.00E6 .. 999.99E6;
-Bruttosozialprodukt: 0.0E0 .. 9.9E20;
+Budget: 0.00000e9 .. 0.99999e9;
+Bruttosozialprodukt: 0.00e21 .. 0.99e21;
 ----
 
-Die Anzahl der Stellen bezeichnet die Genauigkeit: «4.3 Millionen» (4.3E6 = 4.3 · 106) ist eine weniger genaue Angabe als «4300000».
+Die Anzahl der Stellen bezeichnet die Genauigkeit: «4.3 Millionen» (0.43e7 = 4.3 · 10^6^) ist eine weniger genaue Angabe als «4300000».
 
 ==== Einheiten
 

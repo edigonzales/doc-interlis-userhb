@@ -30,7 +30,7 @@ In INTERLIS 2.3 bezeichnete `CONTRACTED` ein Modell, für dessen besondere Funkt
 ----
 MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
   VERSION "2026-11-11" =
-  ... 
+  !! Der Modellinhalt ist hier ausgelassen.
 END IlisTour.
 ----
 

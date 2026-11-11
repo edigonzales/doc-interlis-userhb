@@ -37,8 +37,7 @@ VIEW PersonMitAltersangabe
   PROJECTION OF Person;
 = 
   ALL OF Person;
-  Alter: 0 .. 150 [y] := Difference (Person -> Jahrgang, 
-                                     PARAMETER laufendesJahr);
+  Alter: 0 .. 150 := Difference(PARAMETER laufendesJahr, Person -> Jahrgang);
 END PersonMitAltersangabe;
 ----
 
@@ -112,10 +111,10 @@ Für die Billettkontrolle muss man bei jeder Bergbahn wissen, welche Billettarte
 
 [source, interlis]
 ----
-CLASS Billettart =
+STRUCTURE Billettart =
   Namen: BAG {1..*} OF Bezeichnung;
   Preis: 0.00 .. 5000.00 [Ahland.Taler];
-  Gueltigkeitsdauer: Zeitdauer;
+  Gueltigkeitsdauer: Ahland.Zeitdauer;
 END Billettart;
 
 CLASS Bergbahn =
@@ -143,7 +142,7 @@ WHERE (G -> Bergbahn == Bb) AND (G -> Tarifbereich == T) AND
   BahnNamen: BAG {1..*} OF Bezeichnung := Bb -> Namen;
   BillettNamen: BAG {1..*} OF Bezeichnung := Ba -> Namen;
   Preis: 0.00 .. 5000.00 [Ahland.Taler] := Ba -> Preis;
-  Gueltigkeitsdauer: Zeitdauer := Ba -> Gueltigkeitsdauer;
+  Gueltigkeitsdauer: Ahland.Zeitdauer := Ba -> Gueltigkeitsdauer;
 END BergbahnUndGueltigeBillettart;
 ----
 
@@ -156,7 +155,7 @@ VIEW AufBergbahnGueltigeBillettart
                  EQUAL (BuGB -> Bb);
 =
   BahnNamen: BAG {1..*} OF Bezeichnung := BuGB -> Bb -> Namen;
-  Billettarten: BAG OF BergbahnUndGueltigeBillettart := AGGREGATES;
+  Billettarten := AGGREGATES;
 END AufBergbahnGueltigeBillettart;
 ----
 

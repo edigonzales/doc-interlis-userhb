@@ -3,7 +3,7 @@
 
 Eine Einführung unter Berücksichtigung von UML und INTERLIS
 
-Die frühere Bearbeitung war auf INTERLIS 2.3 ausgerichtet. Die vorliegende Bearbeitung aktualisiert die Modelle und Transferbeispiele auf INTERLIS 2.4 gemäss https://www.ech.ch/de/ech/ech-0031/2.1.0[eCH-0031, Ausgabe 2.1.0]. XTF 2.4 verwendet eine andere XML-Codierung als XTF 2.3.
+Die https://www.interlis.ch/download/interlis2/ili23_handbuch_final_d.pdf[frühere Bearbeitung] war auf INTERLIS 2.3 ausgerichtet. Die vorliegende Bearbeitung aktualisiert die Modelle und Transferbeispiele auf INTERLIS 2.4 gemäss https://www.ech.ch/de/ech/ech-0031/2.1.0[eCH-0031, Ausgabe 2.1.0]. XTF 2.4 verwendet eine andere XML-Codierung als XTF 2.3.
 
 _Herausgeber:_ Koordination, Geo-Information und Services (KOGIS) c/o swisstopo, Bundesamt für Landestopografie Seftigenstrasse 264, CH – 3084 Wabern, www.kogis.ch
 

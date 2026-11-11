@@ -4,7 +4,7 @@
 
 Betriebsentscheide beziehen sich jeweils auf eine bestimmte Bergbahn. Entsprechend sind die beiden Klassen durch eine Assoziation verbunden.
 
-.Die Klassen IhBBergbahn und Betriebsentscheid sind durch eine Assoziation verbunden.
+.Die Klassen IhBBergbahn und Betriebsentscheid sind durch eine Assoziation verbunden. Das Diagramm zeigt die ursprüngliche Benennung des Zeitpunkts. In <<_das_datenmodell_in_interlis>> heisst das Attribut `Zeitpunkt` und hat den Typ `INTERLIS.XMLDateTime`.
 [#fig61]
 image::userhb_fig61.png[]
 

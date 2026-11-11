@@ -11,7 +11,7 @@ CLASS Zustandsmeldung =
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
   Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
   Wartezeit: ZeitdauerInMinuten;
-  Erfasst: MANDATORY ZeitpunktMEZ;
+  Erfasst: MANDATORY DATETIME;
 END Zustandsmeldung;
 
 ----
@@ -33,7 +33,7 @@ CLASS Zustandsmeldung =
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
   Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
   Wartezeit: ZeitdauerInMinuten;
-  Erfasst: MANDATORY ZeitpunktMEZ;
+  Erfasst: MANDATORY DATETIME;
   MANDATORY CONSTRAINT DEFINED (Windrichtung) == (Windgeschwindigkeit > 0);
 END Zustandsmeldung;
 ----
@@ -47,14 +47,14 @@ Windet es, sind zwingend Windrichtung und Windgeschwindigkeit vorhanden.
 ----
 STRUCTURE Windangabe =
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+  Windgeschwindigkeit: MANDATORY 1 .. 200 [Units.kmh];
 END Windangabe;
 
 CLASS Zustandsmeldung =
   Temperatur: MANDATORY -50 .. 50 [Units.oC];
   Wind: Windangabe;
   Wartezeit: ZeitdauerInMinuten;
-  Erfasst: MANDATORY ZeitpunktMEZ;
+  Erfasst: MANDATORY DATETIME;
 END Zustandsmeldung;
 ----
 
@@ -76,10 +76,10 @@ Bei Attributen wie Monatssalär oder Körpergrösse muss der grundsätzlich zul�
 [source, interlis]
 ----
 ASSOCIATION Anstellung =
-  ...
-  Monatssalaer: MANDATORY 0 .. 20000 [Taler];
-  ...
-  CONSTRAINT >= 95% Monatssalaer < 10000;
+  !! Rollen sind hier ausgelassen.
+  ATTRIBUTE
+    Monatssalaer: MANDATORY 0 .. 20000 [Ahland.Taler];
+    CONSTRAINT >= 95% Monatssalaer < 10000;
 END Anstellung;
 ----
 
@@ -156,7 +156,7 @@ STRUCTURE Bezeichnung =
   Sprache: TEXT*2;
 END Bezeichnung;
 
-STRUCTURE Bahnbezeichung EXTENDS Bezeichnung =
+STRUCTURE Bahnbezeichnung EXTENDS Bezeichnung =
   Kurzbezeichnung: TEXT*10;
 END Bahnbezeichnung;
 
@@ -174,17 +174,17 @@ Im Gegensatz zu Zahnrad- und Standseilbahnen ist der Trasseeverlauf von Luftseil
 
 Diesen Zusammenhang möchte man ausdrücken. Die Linien von INTERLIS 2 verbinden jedoch Stützpunkte, die primär Koordinaten sind und keinen Bezug zu Modellobjekten wie etwa Masten aufweisen. Der Zusammenhang zwischen dem Trasseeverlauf und anderen Objekten kann aber als Konsistenzbedingung formuliert werden.
 
-Mit der folgenden Definition muss sich jeder Punkt des Trasseeverlaufs auf die Lage eines Masts (Mast:Lage), die Lage der Talstation einer Bergbahn (Bergbahn:LageTalstation) oder (OR) die Lage der Bergstation einer Bergbahn (Bergbahn:LageBergstation) abstützen.
+Die folgende Definition zeigt die Existenzbedingung für einen einzelnen Stützpunkt. Der Punkt muss mit der Lage eines Masts oder mit einer der beiden Stationslagen einer Bergbahn übereinstimmen. Um die Bedingung auf alle Stützpunkte eines Linienzugs anzuwenden, muss man den Linienzug zuerst aufschlüsseln. Der Vergleich bezieht sich auf Koordinaten.
 
 [source, interlis]
 ----
-CLASS BodenunabhaengigeBahn EXTENDS Bergbahn =
-EXISTENCE CONSTRAINT 
-  Trasseeverlauf REQUIRED IN
+CLASS Trasseestuetzpunkt =
+  Lage: Ahland.LandesKoord3;
+  EXISTENCE CONSTRAINT Lage REQUIRED IN
     Mast:Lage OR
     Bergbahn:LageTalstation OR
     Bergbahn:LageBergstation;
-END BodenunabhaengigeBahn;
+END Trasseestuetzpunkt;
 ----
 
 Solche Existenzbedingungen sind nicht nur im Zusammenhang mit Linien, sondern auch bei gewöhnlichen Attributen formulierbar. Konzeptuell können sie immer als eine schwache Form einer Beziehung betrachtet werden.

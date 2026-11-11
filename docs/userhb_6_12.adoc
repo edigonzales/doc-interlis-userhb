@@ -42,10 +42,10 @@ STRUCTURE ZeitdauerHeute EXTENDS Zeitdauer =
 END ZeitdauerHeute;
 
 STRUCTURE ZeitdauerInTagen EXTENDS Zeitdauer =
-  Dauer: MANDATORY Tage [Units.d];
+  Dauer: MANDATORY 0 .. 1000 [Units.d];
 END ZeitdauerInTagen;
 
-....
+!! Weitere Zeitdauern sind hier ausgelassen.
 
 CLASS Billettart =
   Gueltigkeitsdauer: Zeitdauer;
@@ -94,7 +94,7 @@ Zeitdauern gibt es nicht nur für Billette. Die Ilistaler veranstalten jeden Fre
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
-  Minuten: 0 .. 9999.99 [Units.min];
+  Minuten: 0 .. 9999 [Units.min];
   Sekunden: 0.00 .. 59.99 [INTERLIS.s];
 END ZeitdauerInMinuten;
 ----
@@ -104,7 +104,7 @@ Damit der Zusammenhang zwischen Minuten und Sekunden ausgedrückt werden kann, b
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
-  Minuten: 0 .. 9999.99 [Units.min];
+  Minuten: 0 .. 9999 [Units.min];
   CONTINUOUS SUBDIVISION Sekunden: 0.00 .. 59.99 [INTERLIS.s];
 END ZeitdauerInMinuten;
 ----
@@ -149,7 +149,7 @@ Meinen wir Sommerzeit, Winterzeit, UTC? Je internationaler, desto wichtiger! Da 
 
 INTERLIS 2 bietet die Möglichkeit an, nicht nur den Wertebereich und die Einheit, sondern auch das Bezugssystem zu beschreiben. INTERLIS 2.4 bietet `DATE` für das Kalenderdatum, `TIMEOFDAY` für die Tageszeit und `DATETIME` für Datum und Zeit. Ihre Wertebereiche entsprechen `INTERLIS.XMLDate`, `INTERLIS.XMLTime` und `INTERLIS.XMLDateTime`. Das Zeitmodell legt fest, in welchem Bezugssystem Zeitwerte gelten.
 
-Gerade Öffnungs- oder Betriebszeiten werden aber vorzugsweise in der lokalen Zeit beschrieben. Mitternacht ist eben um 24.00 Uhr, unabhängig davon, ob gerade Sommer- oder Winterzeit ist. Dies sind aber nicht eigentliche Zeitpunkte. Vielmehr beschreiben sie Differenzen zu Mitternacht gemäss der aktuell gültigen Zeit.
+Gerade Öffnungs- oder Betriebszeiten werden aber vorzugsweise in der lokalen Zeit beschrieben. Mitternacht wird im Ilistaler Modell als 00:00 Uhr angegeben. Betriebliche Tageszeiten geben an, was auf der örtlichen Uhr steht. Für einen eindeutigen Zeitpunkt braucht es zusätzlich das Datum und einen eindeutigen Zeitbezug.
 
 [TIP]
 ====

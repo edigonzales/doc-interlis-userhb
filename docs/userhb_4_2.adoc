@@ -307,7 +307,7 @@ END NatTour.
 <14> Mehrgliedrige Beziehungsklassen, siehe xref:_mehrgliedrige_beziehungen[xrefstyle=short]
 
 
-In dieser Fassung definiert bereits das nationale Modell die Stationslagen dreidimensional. Eine Attributerweiterung in INTERLIS 2.4 muss die Anzahl Koordinatendimensionen beibehalten. Der nationale Verband kann für seine Auswertungen allein die Lagekoordinaten verwenden.
+In dieser Fassung definiert bereits das nationale Modell die Stationslagen dreidimensional. Das Referenzhandbuch (Abschnitt 3.8) erlaubt es, Koordinatendimensionen in einer Erweiterung hinzuzufügen. Der hier verwendete ili2c 5.6.9 weist eine solche Erweiterung eines zweidimensionalen Wertebereichs jedoch zurück. Der nationale Verband kann für seine Auswertungen allein die Lagekoordinaten verwenden.
 
 ==== IlisTour.ili – Das Ilistaler Tourismus-Modell
 
@@ -468,7 +468,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 
       STRUCTURE Windangabe = <12>
         Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR; <13>
-        Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+        Windgeschwindigkeit: MANDATORY 1 .. 200 [Units.kmh];
       END Windangabe;
 
       CLASS Zustandsmeldung =
