@@ -95,7 +95,7 @@ Möchte man ein Verzeichnis aller Koordinaten von Tal- und Bergstationen, steht 
 VIEW StationsKoordinaten 
   UNION OF Talstation ~ Bergbahn, Bergstation ~ Bergbahn;
 =
-  Koordinaten: Ahland.LandesKoord3 := Talstation -> LageTalstation,
+  Koordinaten: Ahland.LandesKoord := Talstation -> LageTalstation,
                                      Bergstation -> LageBergstation;
 END StationsKoordinaten;
 ----
@@ -107,19 +107,19 @@ Das Attribut wird je nachdem gemäss dem Lageattribut von Tal- bzw. Bergstation 
 
 ==== Schrittweiser Aufbau von Sichten
 
-Für die Billettkontrolle muss man bei jeder Bergbahn wissen, welche Billettarten gültig sind. Man möchte doch ein Verzeichnis aller Bergbahnen, in dem bei jeder Bergbahn die gültigen Billettarten aufgeführt sind. Losgelöst von den Basisdaten möchte man etwa folgendes Modell definieren:
+Für die Billettkontrolle muss man bei jeder Bergbahn wissen, welche Billettarten gültig sind. Man möchte doch ein Verzeichnis aller Bergbahnen, in dem bei jeder Bergbahn die gültigen Billettarten aufgeführt sind. Die Billettarten bleiben eigenständige Objekte der Klasse `NatTour.Billette.Billettart`. Für die Ausgabe möchte man ihre Angaben bei jeder Bergbahn zusammenfassen. Die Struktur `Billettangabe` beschreibt schematisch die gewünschten verschachtelten Ausgabewerte. Die folgenden Sichten erzeugen die entsprechenden Angaben aus den ursprünglichen Billettobjekten. Dabei verwenden sie eigene Attributnamen, etwa `BillettNamen` und `Billettarten`:
 
 [source, interlis]
 ----
-STRUCTURE Billettart =
+STRUCTURE Billettangabe =
   Namen: BAG {1..*} OF Bezeichnung;
   Preis: 0.00 .. 5000.00 [Ahland.Taler];
   Gueltigkeitsdauer: Ahland.Zeitdauer;
-END Billettart;
+END Billettangabe;
 
 CLASS Bergbahn =
   Namen: BAG {1..*} OF Bezeichnung;
-  GueltigeBillettarten: BAG OF Billettart;
+  GueltigeBillettarten: BAG OF Billettangabe;
 END Bergbahn;
 ----
 

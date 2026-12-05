@@ -46,7 +46,7 @@ TYPE MODEL Ahland AT "http://www.interlis.ch/models/ahland"
     LandesKoord = COORD 500.00 .. 91000.00 [m] {CoordSystems.AhlandSys[1]},
                         700.00 .. 23000.00 [m] {CoordSystems.AhlandSys[2]},
                         ROTATION 2 -> 1; <4>
-    LandesKoord3 = COORD 500.00 .. 91000.00 [m] {CoordSystems.AhlandSys[1]},
+    LandesKoord3 EXTENDS LandesKoord = COORD 500.00 .. 91000.00 [m] {CoordSystems.AhlandSys[1]},
                          700.00 .. 23000.00 [m] {CoordSystems.AhlandSys[2]},
                         -200.00 .. 14000.00 [m] {CoordSystems.AhlandHoehenSys[1]},
                          ROTATION 2 -> 1; <5>
@@ -176,8 +176,8 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
       !! Sprachen.  Es muss mindestens ein (1) Name bekannt sein, jedoch
       !! gibt es nach oben keine Beschraenkung (*) der Anzahl der Namen.
       Namen: BAG {1..*} OF Bezeichnung;
-      LageTalstation: Ahland.LandesKoord3; <6>
-      LageBergstation: Ahland.LandesKoord3;
+      LageTalstation: Ahland.LandesKoord; <6>
+      LageBergstation: Ahland.LandesKoord;
       Fahrzeit: Ahland.ZeitdauerInMinuten;
       !! Die genaue Art der Bergbahn.
       Art: (Zahnradbahn, <7>
@@ -273,8 +273,8 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
     END Verkaufsstelle;
 
     CLASS Saison =
-      Anfang: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
-      Ende: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
+      Anfang: FORMAT INTERLIS.XMLDate "1900-01-01" .. "2299-12-31";
+      Ende: FORMAT INTERLIS.XMLDate "1900-01-01" .. "2299-12-31";
     END Saison;
 
     ASSOCIATION Verkauf = <14>
@@ -307,7 +307,7 @@ END NatTour.
 <14> Mehrgliedrige Beziehungsklassen, siehe xref:_mehrgliedrige_beziehungen[xrefstyle=short]
 
 
-In dieser Fassung definiert bereits das nationale Modell die Stationslagen dreidimensional. Das Referenzhandbuch (Abschnitt 3.8) erlaubt es, Koordinatendimensionen in einer Erweiterung hinzuzufügen. Der hier verwendete ili2c 5.6.9 weist eine solche Erweiterung eines zweidimensionalen Wertebereichs jedoch zurück. Der nationale Verband kann für seine Auswertungen allein die Lagekoordinaten verwenden.
+Das nationale Modell verwendet zweidimensionale Stationslagen. Das Ilistaler Modell ergänzt die Höhe. Dazu erweitert der Wertebereich `LandesKoord3` ausdrücklich den Wertebereich `LandesKoord`. Die beiden Stationsattribute werden in der Unterklasse präzisiert.
 
 ==== IlisTour.ili – Das Ilistaler Tourismus-Modell
 
@@ -346,7 +346,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 
     !! Die Umrechnung von Ahlaendern Landeskoordinaten zu WGS84.
     FUNCTION AhlandToWGS84 (Ah: Ahland.LandesKoord3): WGS84Koord; <3>
-    FUNCTION InSurface (Lage: Ahland.LandesKoord3;
+    FUNCTION InSurface (Lage: Ahland.LandesKoord;
                         Gegend: AhlandFlaeche): BOOLEAN;
 
     TOPIC IhBBergbahnen EXTENDS NatTour.Bergbahnen =
@@ -355,6 +355,13 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
         !! Im Ilistal gibt es neben den national
         !! ueblichen Bergbahn-Arten auch den Schneebus.
         Art (EXTENDED): (Schneebus); <4>
+        !! Der nationale Tourismusverband interessiert sich nicht fuer
+        !! die Hoehen. In einem Wintersportgebiet wie dem Ilistal sind
+        !! sie aber von grosser Bedeutung. Daher werden die Lagen im
+        !! Ilistal als dreidimensionale Koordinaten (inklusive Hoehen)
+        !! erfasst, sind also im Vergleich zum nationalen Modell erweitert.
+        LageTalstation (EXTENDED): Ahland.LandesKoord3;
+        LageBergstation (EXTENDED): Ahland.LandesKoord3;
         LageTalstationWGS: WGS84Koord := AhlandToWGS84(LageTalstation);
         LageBergstationWGS: WGS84Koord := AhlandToWGS84(LageBergstation);
         !! Manche Bahnen haben eine Web-Kamera installiert, die laufend die
@@ -405,7 +412,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
       !! wurde.
       ASSOCIATION GueltigkeitInGegend EXTENDS NatTour.Billette.Gueltigkeit
       DERIVED FROM BiG ~ BergbahnenInGegend =
-        Bergbahn (EXTENDED) -- Bergbahn := BiG -> Bb;
+        Bergbahn (EXTENDED, EXTERNAL) -- Bergbahn := BiG -> Bb;
         Tarifbereich (EXTENDED) -- TarifbereichInGegend := BiG -> T;
       END GueltigkeitInGegend;
     END IhBBergbahnen;
@@ -468,7 +475,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 
       STRUCTURE Windangabe = <12>
         Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR; <13>
-        Windgeschwindigkeit: MANDATORY 1 .. 200 [Units.kmh];
+        Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
       END Windangabe;
 
       CLASS Zustandsmeldung =
@@ -511,10 +518,10 @@ END IlisTour.
 
 <1> Implementierung von Funktionen, siehe xref:_der_eurokurs_schwankt_von_tag_zu_tag_parameter_und_funktionen[xrefstyle=short]
 <2> Geometrietypen, siehe xref:_ist_eine_piste_eine_linie_oder_eine_fläche_geometrietypen[xrefstyle=short]
-<3> Funktionen, siehe xref:_der_eurokurs_schwankt_von_tag_zu_tag_parameter_und_funktionen[xrefstyle=short]
+<3> Funktionen, siehe xref:_der_eurokurs_schwankt_von_tag_zu_tag_parameter_und_funktionen[xrefstyle=short]. Die Umrechnung verwendet die dreidimensionalen Ilistaler Stationslagen.
 <4> Aufzählungen erweitern, siehe xref:_unteraufzählungen[xrefstyle=short]
 <5> Internet-Adressen, siehe xref:_ilistaler_halten_sich_kurz_zeichenketten_und_ihre_erbregeln[xrefstyle=short]
-<6> Aus organisatorischen Gründen erben, siehe xref:_vererbung_im_grossen[xrefstyle=short]
+<6> Aus organisatorischen Gründen erben, siehe xref:_vererbung_im_grossen[xrefstyle=short]. Das Trassee ist ebenfalls dreidimensional, damit seine Endpunkte mit den Stationslagen übereinstimmen können.
 <7> Konsistenzbedingungen, siehe xref:_einzigartige_ilishornbahnen_konsistenzbedingungen[xrefstyle=short]
 <8> Sichten, siehe xref:_tarifbereiche_interessieren_nicht_sichten[xrefstyle=short]
 <9> Ableitbare Beziehungen, siehe xref:_ableitbare_beziehungen[xrefstyle=short]

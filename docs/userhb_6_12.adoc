@@ -42,7 +42,7 @@ STRUCTURE ZeitdauerHeute EXTENDS Zeitdauer =
 END ZeitdauerHeute;
 
 STRUCTURE ZeitdauerInTagen EXTENDS Zeitdauer =
-  Dauer: MANDATORY 0 .. 1000 [Units.d];
+  Dauer: MANDATORY Tage;
 END ZeitdauerInTagen;
 
 !! Weitere Zeitdauern sind hier ausgelassen.
@@ -51,6 +51,8 @@ CLASS Billettart =
   Gueltigkeitsdauer: Zeitdauer;
 END Billettart;
 ----
+
+Der Wertebereich `Tage` steht hier für eine im Modell festzulegende Anzahl von Tagen mit der Einheit `Units.d`.
 
 Die Gültigkeitsdauer einer bestimmten Billettart ist mit einer Instanz (einem Strukturelement) der Struktur ZeitdauerHeute, ZeitdauerInTagen, ZeitdauerInMonaten, etc. beschrieben. Man könnte sogar noch etwas präziser modellieren und dafür sorgen, dass die Einheit einer expliziten Dauer (Tag, Monat, etc.) immer eine Zeitdauer sein muss und für implizite Zeitdauern (Woche, Saison, etc.) eine Aufzählung definieren:
 
@@ -94,20 +96,22 @@ Zeitdauern gibt es nicht nur für Billette. Die Ilistaler veranstalten jeden Fre
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
-  Minuten: 0 .. 9999 [Units.min];
+  Minuten: 0.00 .. 9999.99 [Units.min];
   Sekunden: 0.00 .. 59.99 [INTERLIS.s];
 END ZeitdauerInMinuten;
 ----
 
-Damit der Zusammenhang zwischen Minuten und Sekunden ausgedrückt werden kann, bietet sich eine zusätzliche Möglichkeit an:
+Damit der Zusammenhang zwischen Minuten und Sekunden ausgedrückt werden kann, bietet sich eine zusätzliche Möglichkeit an. In dieser Darstellung zählt `Minuten` die ganzen Minuten und `Sekunden` den anschliessenden Sekundenanteil:
 
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
   Minuten: 0 .. 9999 [Units.min];
-  CONTINUOUS SUBDIVISION Sekunden: 0.00 .. 59.99 [INTERLIS.s];
+  CONTINUOUS SUBDIVISION Sekunden: 0.00 .. 59.99 CIRCULAR [INTERLIS.s];
 END ZeitdauerInMinuten;
 ----
+
+Der Sekundenanteil ist mit `CIRCULAR` zyklisch: Nach 59.99 Sekunden beginnt er bei 0.00 in der nächsten Minute. Die Gesamtzeitdauer wird dadurch nicht zyklisch.
 
 Damit ist nichts darüber ausgesagt, in welcher Form solche Zeitdauern in einem Computer gespeichert werden. Es handelt sich nur um ein Mittel, möglichst konzeptnah zu beschreiben, was man wirklich will.
 
@@ -125,7 +129,7 @@ DOMAIN ZeitdauerinMinSec = FORMAT BASED ON ZeitdauerInMinuten
 CLASS Rennzeit =
   Vorname: TEXT*50;
   Name: TEXT*50;
-  Laufzeit: FORMAT ZeitdauerinMinSec "0:30" .. "3:30";
+  Laufzeit: FORMAT ZeitdauerinMinSec "0:30.00" .. "3:30.00";
 END Rennzeit;
 ----
 

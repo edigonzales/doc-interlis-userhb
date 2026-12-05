@@ -107,10 +107,10 @@ Nun ist es aber offensichtlich, dass die beiden Attribute einen direkten Zusamme
 ----
 !! Umrechnung von Koordinaten im Ahländer Landessystem zu WGS84.
 !! Funktionen werden in Abschnitt 7.2 diskutiert.
-FUNCTION AhlandToWGS84 (Ah: Ahland.LandesKoord3): WGS84Koord;
+FUNCTION AhlandToWGS84 (Ah: Ahland.LandesKoord): WGS84Koord;
 
 CLASS Bergbahn =
-  LageTalstation: Ahland.LandesKoord3;
+  LageTalstation: Ahland.LandesKoord;
   LageTalstationWGS: WGS84Koord := AhlandToWGS84 (LageTalstation);
 END Bergbahn;
 ----

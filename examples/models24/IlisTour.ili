@@ -31,7 +31,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 
     !! Die Umrechnung von Ahlaendern Landeskoordinaten zu WGS84.
     FUNCTION AhlandToWGS84 (Ah: Ahland.LandesKoord3): WGS84Koord;
-    FUNCTION InSurface (Lage: Ahland.LandesKoord3;
+    FUNCTION InSurface (Lage: Ahland.LandesKoord;
                         Gegend: AhlandFlaeche): BOOLEAN;
 
     TOPIC IhBBergbahnen EXTENDS NatTour.Bergbahnen =
@@ -40,6 +40,13 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
         !! Im Ilistal gibt es neben den national
         !! ueblichen Bergbahn-Arten auch den Schneebus.
         Art (EXTENDED): (Schneebus);
+        !! Der nationale Tourismusverband interessiert sich nicht fuer
+        !! die Hoehen. In einem Wintersportgebiet wie dem Ilistal sind
+        !! sie aber von grosser Bedeutung. Daher werden die Lagen im
+        !! Ilistal als dreidimensionale Koordinaten (inklusive Hoehen)
+        !! erfasst, sind also im Vergleich zum nationalen Modell erweitert.
+        LageTalstation (EXTENDED): Ahland.LandesKoord3;
+        LageBergstation (EXTENDED): Ahland.LandesKoord3;
         LageTalstationWGS: WGS84Koord := AhlandToWGS84(LageTalstation);
         LageBergstationWGS: WGS84Koord := AhlandToWGS84(LageBergstation);
         !! Manche Bahnen haben eine Web-Kamera installiert, die laufend die
@@ -90,7 +97,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
       !! wurde.
       ASSOCIATION GueltigkeitInGegend EXTENDS NatTour.Billette.Gueltigkeit
       DERIVED FROM BiG ~ BergbahnenInGegend =
-        Bergbahn (EXTENDED) -- Bergbahn := BiG -> Bb;
+        Bergbahn (EXTENDED, EXTERNAL) -- Bergbahn := BiG -> Bb;
         Tarifbereich (EXTENDED) -- TarifbereichInGegend := BiG -> T;
       END GueltigkeitInGegend;
     END IhBBergbahnen;
@@ -153,7 +160,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 
       STRUCTURE Windangabe =
         Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-        Windgeschwindigkeit: MANDATORY 1 .. 200 [Units.kmh];
+        Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
       END Windangabe;
 
       CLASS Zustandsmeldung =

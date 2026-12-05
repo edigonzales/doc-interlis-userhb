@@ -8,7 +8,7 @@ Unter einem Linientyp darf man sich zunächst genau das vorstellen, was das Wort
 
 In diesem Sinn ist ein Linientyp nichts anderes als z.B. ein numerischer Typ oder besser noch ein Koordinatentyp. Da die an der Linie beteiligten Punkte durch Koordinaten beschrieben werden müssen, ist es zwingend, dass ein Linientyp immer mit einem Koordinatentyp verbunden sein muss.
 
-In INTERLIS könnte man schreiben:
+Für eine Linie aus Geradenstücken könnte man in INTERLIS schreiben:
 
 [source, interlis]
 ----
@@ -76,7 +76,7 @@ DOMAIN
   AhlandLinieGerichtet = DIRECTED POLYLINE WITH (STRAIGHTS, ARCS) 
                          VERTEX Ahland.LandesKoord;
   AhlandFlaeche = SURFACE WITH (STRAIGHTS, ARCS)
-                  VERTEX Ahland.LandesKoord WITHOUT OVERLAPS > 0.02;
+                  VERTEX Ahland.LandesKoord;
 
 CLASS Piste =
   Verlauf: AhlandLinieGerichtet;
@@ -105,7 +105,7 @@ Der Pistendienst hat sich darum für eine andere Modellierung entschieden: Die z
 ----
 DOMAIN
   AhlandGebietseinteilung = AREA WITH (STRAIGHTS, ARCS) 
-                            VERTEX Ahland.LandesKoord WITHOUT OVERLAPS > 0.02;
+                            VERTEX Ahland.LandesKoord;
 
 CLASS Pistenzustand =
   PraeparierteFlaeche: AhlandGebietseinteilung;

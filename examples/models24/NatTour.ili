@@ -54,8 +54,8 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
       !! Sprachen.  Es muss mindestens ein (1) Name bekannt sein, jedoch
       !! gibt es nach oben keine Beschraenkung (*) der Anzahl der Namen.
       Namen: BAG {1..*} OF Bezeichnung;
-      LageTalstation: Ahland.LandesKoord3;
-      LageBergstation: Ahland.LandesKoord3;
+      LageTalstation: Ahland.LandesKoord;
+      LageBergstation: Ahland.LandesKoord;
       Fahrzeit: Ahland.ZeitdauerInMinuten;
       !! Die genaue Art der Bergbahn.
       Art: (Zahnradbahn,
@@ -151,8 +151,8 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
     END Verkaufsstelle;
 
     CLASS Saison =
-      Anfang: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
-      Ende: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
+      Anfang: FORMAT INTERLIS.XMLDate "1900-01-01" .. "2299-12-31";
+      Ende: FORMAT INTERLIS.XMLDate "1900-01-01" .. "2299-12-31";
     END Saison;
 
     ASSOCIATION Verkauf =

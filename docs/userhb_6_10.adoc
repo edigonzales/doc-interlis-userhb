@@ -19,7 +19,7 @@ Für Situationen, wo ein Sachverhalt nicht durch einen einzigen, sondern durch m
 ----
 STRUCTURE Windangabe =
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 1 .. 200 [Units.kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
 END Windangabe;
 ----
 
@@ -90,12 +90,14 @@ END AhlandStraightSegment;
 
 STRUCTURE AhlandArcSegment (FINAL) EXTENDS AhlandSegment =
   ArcPoint: MANDATORY Ahland.LandesKoord;
-  Radius: 0.00 .. 100000.00 [INTERLIS.m];
+  Radius: Laenge;
 END AhlandArcSegment;
 
 CLASS Piste =
   Verlauf: LIST {2..*} OF AhlandSegment;
 END Piste;
 ----
+
+Im schematischen Segmentbeispiel bezeichnet `Laenge` einen im jeweiligen Modell definierten numerischen Wertebereich mit einer Längeneinheit. Die konkrete obere Grenze wird durch die Anwendung festgelegt.
 
 In INTERLIS 2.4 können `BAG` und `LIST` auch Werte primitiver Typen aufnehmen, etwa mehrere Zeichenketten. Die Struktur `Windangabe` bündelt dagegen zwei verschiedene Angaben zu einem Wert.

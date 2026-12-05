@@ -11,23 +11,36 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
-      - name: Offizielle Werkzeuge und Standardmodelle beziehen
+      - name: Compiler-Snapshot, offizielle Werkzeuge und Standardmodelle beziehen
         run: |
           mkdir -p "$RUNNER_TEMP/interlis/refhb24"
           cd "$RUNNER_TEMP/interlis"
+          curl -fsSLO https://jars.interlis.guru/snapshots/guru/interlis/interlis-compiler-bindist/0.2.0-SNAPSHOT/interlis-compiler-bindist-0.2.0-20261204.195114-43.zip
           curl -fsSLO https://downloads.interlis.ch/ili2c/ili2c-5.6.9.zip
           curl -fsSLO https://downloads.interlis.ch/ilivalidator/ilivalidator-1.15.0.zip
           curl -fsSL https://models.interlis.ch/refhb24/Units.ili -o refhb24/Units.ili
           curl -fsSL https://models.interlis.ch/refhb24/CoordSys.ili -o refhb24/CoordSys.ili
           sha256sum -c <<'SUMS'
+          1d688db725f65e77220eea3cf85c1f20a320bf9bb0a269b8c6a5b2a541437706  interlis-compiler-bindist-0.2.0-20261204.195114-43.zip
           0d6fc5dc739a490ef6b027072d58281bb0731c932f03d95662f83d20dc07c8ee  ili2c-5.6.9.zip
           df7ee8961743e3dfc586f646af4f63d49dabf920e98a4836a32edf676d0b20c7  ilivalidator-1.15.0.zip
           cd8dc140c65fc0d193b8dd29c700699f93eb2f169861913e395eec8dd238ef5d  refhb24/Units.ili
           b6ee5e9c9a74f9d75d5223cdf3f8313f1ae850d00b356ca682b3e8868f4237b2  refhb24/CoordSys.ili
           SUMS
+          unzip -q interlis-compiler-bindist-0.2.0-20261204.195114-43.zip -d compiler
+          chmod +x compiler/cli/bin/interlis-compiler
           unzip -q ili2c-5.6.9.zip -d ili2c
           unzip -q ilivalidator-1.15.0.zip -d ilivalidator
-      - name: Modelle und Transferbeispiele prüfen
+      - name: Lehrbeispiele und Modelle mit interlis-java prüfen
+        run: |
+          INTERLIS_COMPILER="$RUNNER_TEMP/interlis/compiler/cli/bin/interlis-compiler" \
+          STANDARD_MODELS24="$RUNNER_TEMP/interlis/refhb24" \
+          ./scripts/verify-examples.sh
+      - name: Vergleich mit ili2c und ilivalidator
+        if: always()
+        # ili2c lehnt die normgerechte 2D→3D-Erweiterung ab. Dieser Vergleich
+        # bleibt sichtbar, entscheidet aber nicht über die Compiler-Abnahme.
+        continue-on-error: true
         run: |
           ILI2C_JAR="$RUNNER_TEMP/interlis/ili2c/ili2c.jar" \
           ILIVALIDATOR_JAR="$RUNNER_TEMP/interlis/ilivalidator/ilivalidator-1.15.0.jar" \
