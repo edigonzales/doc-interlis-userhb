@@ -7,11 +7,11 @@ Wir erinnern uns, dass die Ilishornbahnen für die einzelnen Bergbahnen jeweils 
 [source, interlis]
 ----
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY -50 .. 50 [Units.oC];
+  Temperatur: MANDATORY –50 .. 50 [oC];
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
   Wartezeit: ZeitdauerInMinuten;
-  Erfasst: MANDATORY DATETIME;
+  Erfasst: MANDATORY ZeitpunktMEZ;
 END Zustandsmeldung;
 
 ----
@@ -29,31 +29,32 @@ Eine Konsistenzbedingung wird in der Regel mit einer Formel beschrieben, deren A
 [source, interlis]
 ----
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY -50 .. 50 [Units.oC];
+  Temperatur: MANDATORY –50 .. 50 [oC];
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
   Wartezeit: ZeitdauerInMinuten;
-  Erfasst: MANDATORY DATETIME;
+  Erfasst: MANDATORY ZeitpunktMEZ;
   MANDATORY CONSTRAINT DEFINED (Windrichtung) == (Windgeschwindigkeit > 0);
 END Zustandsmeldung;
 ----
 
 Genau dann wenn die Windrichtung definiert ist, muss die Windgeschwindigkeit grösser Null sein. Ist die Windrichtung nicht definiert, muss die Geschwindigkeit Null sein. Es wird also gefordert, die «Definiertheit» der Windrichtung solle gleich (==) der «Positivheit» der Windgeschwindigkeit sein.
 
-Häufig sind aber Konsistenzbedingungen vermeidbar, wenn das Modell anders aufgebaut wird. Packt man die Windangaben in eine Struktur und sagt, dass diese Struktur als Ganzes fakultativ ist, können beide Angaben gemeinsam weggelassen werden. Bei Windstille kann das Strukturelement fehlen. Ist es vorhanden, sind zwingend Windrichtung und Windgeschwindigkeit angegeben. Der ursprüngliche Wertebereich `0 .. 200` bleibt erhalten. Damit ist auch eine Angabe mit Richtung und auf null gerundeter Geschwindigkeit zulässig. Soll dies ausgeschlossen werden, ist eine zusätzliche fachliche Festlegung nötig.
+Häufig sind aber Konsistenzbedingungen vermeidbar, wenn das Modell anders aufgebaut wird. Packt man die Windangaben in eine Struktur und sagt, dass diese Struktur als Ganzes fakultativ ist, braucht es keine Konsistenzbedingung. Bei Windstille fehlt das Strukturelement.
+Windet es, sind zwingend Windrichtung und Windgeschwindigkeit vorhanden.
 
 [source, interlis]
 ----
 STRUCTURE Windangabe =
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
-END Windangabe;
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
+END Wind;
 
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY -50 .. 50 [Units.oC];
+  Temperatur: MANDATORY –50 .. 50 [oC];
   Wind: Windangabe;
   Wartezeit: ZeitdauerInMinuten;
-  Erfasst: MANDATORY DATETIME;
+  Erfasst: MANDATORY ZeitpunktMEZ;
 END Zustandsmeldung;
 ----
 
@@ -75,10 +76,10 @@ Bei Attributen wie Monatssalär oder Körpergrösse muss der grundsätzlich zul�
 [source, interlis]
 ----
 ASSOCIATION Anstellung =
-  !! Rollen sind hier ausgelassen.
-  ATTRIBUTE
-    Monatssalaer: MANDATORY 0 .. 20000 [Ahland.Taler];
-    CONSTRAINT >= 95% Monatssalaer < 10000;
+  ...
+  Monatssalaer: MANDATORY 0 .. 20000 [Taler];
+  ...
+  CONSTRAINT >= 95% Monatssalaer < 10000;
 END Anstellung;
 ----
 
@@ -155,7 +156,7 @@ STRUCTURE Bezeichnung =
   Sprache: TEXT*2;
 END Bezeichnung;
 
-STRUCTURE Bahnbezeichnung EXTENDS Bezeichnung =
+STRUCTURE Bahnbezeichung EXTENDS Bezeichnung =
   Kurzbezeichnung: TEXT*10;
 END Bahnbezeichnung;
 
@@ -173,16 +174,16 @@ Im Gegensatz zu Zahnrad- und Standseilbahnen ist der Trasseeverlauf von Luftseil
 
 Diesen Zusammenhang möchte man ausdrücken. Die Linien von INTERLIS 2 verbinden jedoch Stützpunkte, die primär Koordinaten sind und keinen Bezug zu Modellobjekten wie etwa Masten aufweisen. Der Zusammenhang zwischen dem Trasseeverlauf und anderen Objekten kann aber als Konsistenzbedingung formuliert werden.
 
-Mit der folgenden Definition muss sich jeder Stützpunkt des Trasseeverlaufs auf die Lage eines Masts (Mast:Lage), die Lage der Talstation einer Bergbahn (Bergbahn:LageTalstation) oder (OR) die Lage der Bergstation einer Bergbahn (Bergbahn:LageBergstation) abstützen. Bei diesem Vergleich einer Linie mit Koordinaten gilt die Existenzbedingung für sämtliche Stützpunkte der Linie.
+Mit der folgenden Definition muss sich jeder Punkt des Trasseeverlaufs auf die Lage eines Masts (Mast:Lage), die Lage der Talstation einer Bergbahn (Bergbahn:LageTalstation) oder (OR) die Lage der Bergstation einer Bergbahn (Bergbahn:LageBergstation) abstützen.
 
 [source, interlis]
 ----
 CLASS BodenunabhaengigeBahn EXTENDS Bergbahn =
-  EXISTENCE CONSTRAINT
-    Trasseeverlauf REQUIRED IN
-      Mast:Lage OR
-      Bergbahn:LageTalstation OR
-      Bergbahn:LageBergstation;
+EXISTENCE CONSTRAINT 
+  Trasseeverlauf REQUIRED IN
+    Mast:Lage OR
+    Bergbahn:LageTalstation OR
+    Bergbahn:LageBergstation;
 END BodenunabhaengigeBahn;
 ----
 
@@ -196,30 +197,20 @@ Abschnitt 7.3 erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut
 
 [source, interlis]
 ----
-VIEW CheckTrasseeStartAndEndPoint
-  INSPECTION OF Trassee ~ IhBBergbahn -> Trasseeverlauf;
-= MANDATORY CONSTRAINT
-  !! Der erste Punkt des Trasseeverlaufs muss die Tal-,
-  !! der letzte Punkt die Bergstation sein.
-  Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT -> LageTalstation
-    AND
-  Trassee -> Segments[LAST] -> SegmentEndPoint == PARENT -> LageBergstation;
-END CheckTrasseeStartAndEndPoint;
+CLASS Bergbahn =
+  LageTalstation: Ahland.LandesKoord3;
+  LageBergstation: Ahland.LandesKoord3;
+  Trasseeverlauf: Ahland.LinieNormal;
+  MANDATORY CONSTRAINT 
+    Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT == LageTalstation 
+      AND 
+    Trassee -> Segments[LAST] -> SegmentEndPoint == PARENT == LageBergstation;
+END Bergbahn;
 ----
 
-Die Sicht prüft den Zusammenhang zwischen Trassee und Stationslagen auch bei Exemplaren von Unterklassen der `IhBBergbahn`. Das ist von der Vererbung einer direkt in einer Klasse definierten Bedingung zu unterscheiden. Ein Beispiel dafür ist die oben definierte Existenzbedingung. Eine Unterklasse übernimmt sie:
-
-[source, interlis]
-----
-CLASS Skilift EXTENDS BodenunabhaengigeBahn =
-END Skilift;
-----
-
-Auch bei jedem Skilift müssen also alle Trasseestützpunkte mit einer der angegebenen Mast- oder Stationslagen übereinstimmen. Die Unterklasse kann diese Anforderung nicht aufheben.
+Was bedeutet eine solche Definition für allfällige Erweiterungen dieser Klasse?
 
 [.keypoint]
 ****
 Konsistenzbedingungen können durch Klassenerweiterungen nicht ausser Kraft gesetzt werden. Erweiterungen können nur zusätzliche Bedingungen definieren.
 ****
-
-In INTERLIS 2.4 können Konsistenzbedingungen einen Namen tragen. Bei `UNIQUE (BASKET)` gilt die Eindeutigkeit innerhalb eines Behälters. Mit `CONSTRAINTS` kann auch ein Wertebereich zusätzliche Einschränkungen erhalten. Die Implikation `A => B` verlangt, dass `B` gilt, sobald `A` zutrifft.

@@ -49,8 +49,8 @@ Zuletzt werden feine, rechtwinklig aufeinander stehende Linien über die Karte g
 
 [source, interlis]
 ----
-Lage: COORD 480000.00 .. 850000.00 [m] {AhlandSys[1]},
-             60000.00 .. 320000.00 [m] {AhlandSys[2]};
+Lage: COORD 480000 .. 850000.00 [m] {AhlandSys[1]},
+             60000 .. 320000.00 [m] {AhlandSys[2]};
 ----
 
 Die erste Dimension der Koordinate entspricht der ersten Achse des Koordinatensystems mit Namen «AhlandSys», die zweite Dimension der zweiten Achse des gleichen Systems.
@@ -92,8 +92,8 @@ Damit denjenigen Touristen, die über einen einfachen GPS-Empfänger verfügen, 
 
 [source, interlis]
 ----
-WGS84Koord = COORD -90.00000 ..  90.00000 [Units.Angle_Degree] {WGS84[1]},
-                     0.00000 .. 359.99999 CIRCULAR [Units.Angle_Degree] {WGS84[2]};
+WGS84Coord = COORD -90.00000 ..  90.00000 [Angle_Degree] {WGS84[1]},
+                     0.00000 .. 359.99999 CIRCULAR [Angle_Degree] {WGS84[2]};
 
 CLASS Bergbahn =
   LageTalstation: LandesKoord;
@@ -125,8 +125,8 @@ LandesKoord3 =  COORD 500.00 .. 91000.00 [m] {AhlandSys[1]},
                       700.00 .. 23000.00 [m] {AhlandSys[2]},
                         0.00 ..  9000.00 [m] {AhlandHoehenSys[1]};
 
-WGS84Koord = COORD -90.00000 .. 90.00000 [Units.Angle_Degree] {WGS84[1]},
-                     0.00000 .. 359.99999 CIRCULAR [Units.Angle_Degree] {WGS84[2]},
+WGS84Koord = COORD -90.00000 .. 90.00000 [Angle_Degree] {WGS84[1]},
+                     0.00000 .. 359.99999 CIRCULAR [Angle_Degree] {WGS84[2]}, 
                     -2000.00 .. 9000.00 [m] {WGS84H[1]};
 ----
 
@@ -150,5 +150,3 @@ WGS84-Höhen sind also Ellipsoidhöhen.
 image::userhb_fig36.png[]
 
 Die Umrechnung zwischen Schwerehöhen und Ellipsoidhöhen kann vor allem dort ein Problem sein, wo der Bereich der zulässigen Koordinaten ein Gebiet abdeckt, dessen Schwerefeld nicht mehr homogen ist. Zum Glück sind diese Fragen bei der Modellierung nur von geringer Bedeutung. Einen kleinen Gedanken sind sie aber dennoch wert.
-
-Ein generischer Koordinatenwertebereich lässt die Wahl des konkreten Koordinatenreferenzsystems zunächst offen. Die Zuordnung erfolgt im Modell oder bei der Lieferung im Behälter. Mit `MULTICOORD` kann ein Attribut mehrere Koordinaten desselben Referenzsystems aufnehmen.

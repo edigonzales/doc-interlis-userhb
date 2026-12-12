@@ -13,7 +13,7 @@ image::userhb_fig64.png[]
 Der Endpunkt eines jeden Segments ist gleichzeitig auch der Anfangspunkt des nächsten.
 Der Anfangspunkt gehört daher nicht zum Liniensegment. Ein spezielles Startsegment legt fest, wo das erste Linienstück beginnt.
 
-Ein Kreisbogen wäre mit dem Endpunkt noch nicht genügend bestimmt. Daher besitzen Kreisbögen neben ihrem End- auch einen Hilfspunkt, der ebenfalls auf der Linie liegt. Ein Hilfspunkt nahe der Bogenmitte verbessert die numerische Stabilität. Das Referenzhandbuch schreibt kein Berechnungsverfahren für diesen Punkt vor. Liegt die Sehne vollständig innerhalb der durch die Koordinatengenauigkeit bestimmten Spur, darf ein Lesewerkzeug einen flachen Bogen durch ein Geradenstück ersetzen (eCH-0031, Abschnitt 3.8).
+Ein Kreisbogen wäre mit dem Endpunkt noch nicht genügend bestimmt. Daher besitzen Kreisbögen neben ihrem End- auch einen Hilfspunkt, der ebenfalls auf der Linie liegt. Er sollte sich ungefähr in der Mitte zwischen Anfang und Ende des Segments befinden, weil dann die Berechnung genauer wird.
 
 .Diese Linie besteht aus vier Segmenten: Dem Startsegment mit Endpunkt A, einem Kreisbogen-Segment mit Endpunkt B, einem geraden Segment mit Endpunkt C, und einem weiteren Kreisbogen-Segment mit Endpunkt D. Die Hilfspunkte der beiden Kreisbögen liegen auf der Kurve und sind schwarz gezeichnet.
 [#fig65]

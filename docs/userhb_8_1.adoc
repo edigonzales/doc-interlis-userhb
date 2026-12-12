@@ -12,8 +12,8 @@ Neu war es also möglich, dem nationalen Verband eine Datei mit sämtlichen Date
 
 [.keypoint]
 ****
-Die einfachste Transferart ist der **Volltransfer**, bei dem die ausgewählten Behälter vollständig übermittelt werden. Ein Transfer kann Behälter verschiedener Themen und Modelle enthalten.
+Die einfachste Transferart ist der **Volltransfer**, bei dem alle Daten vollständig übermittelt werden.
 
 [.small]
-Wie die Empfänger erweiterte Klassen auf ein gemeinsames Basismodell abbilden können, hängt mit der Vererbung zusammen, die in <<_details_interessieren_nicht_das_spezielle_allgemeiner_betrachten>> erläutert wird.
+Dass der Transfer auch dann reibungslos abläuft, wenn die Beteiligten nicht genau dasselbe Datenmodell benutzen, hängt mit der Vererbung zusammen, die in <<_details_interessieren_nicht_das_spezielle_allgemeiner_betrachten>> erläutert wird.
 ****

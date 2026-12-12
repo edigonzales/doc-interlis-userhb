@@ -1,6 +1,6 @@
 === Ilistaler halten sich kurz – Zeichenketten und ihre Erbregeln
 
-Bezeichnungen können grundsätzlich beliebig lange Namen enthalten. Für eine Bahnbezeichnung der Bahngesellschaft hat der nationale Verband festgelegt, dass der Name höchstens 100 Zeichen aufweisen darf. In der Regel sind die Namen natürlich durchaus kürzer, man wollte einfach sicher gehen.
+Bezeichnungen können grundsätzlich beliebig lange Namen enthalten. Der nationale Verband hat jedoch festgelegt, dass der Name einer Bergbahn höchstens 100 Zeichen aufweisen darf. In der Regel sind die Namen natürlich durchaus kürzer, man wollte einfach sicher gehen.
 
 [source, interlis]
 ----
@@ -21,8 +21,9 @@ Manche Bahnen im Ilistal haben eine Web-Kamera installiert, die laufend die Umge
 [source, interlis]
 ----
 CLASS IhBBergbahn =
-  !! Weitere Attribute sind hier ausgelassen.
+  ...
   BildBergstation: URI;
+  ...
 END IhBBergbahn;
 ----
 

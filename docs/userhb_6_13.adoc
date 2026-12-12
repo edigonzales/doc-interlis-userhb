@@ -179,5 +179,3 @@ END TarifbereichInGegend;
 ----
 
 Die Beziehung zwischen diesem speziellen Tarifbereich und den Bergbahnen in der zugehörigen Gegend kann mit Sichten (vgl. <<_tarifbereiche_interessieren_nicht_sichten>>) automatisch etabliert werden.
-
-Im XTF-2.4-Beispiel in <<_transferdaten>> steht die Zustandsmeldung im Behälter des Themas `IhBAktuell`. Die eingebettete Rolle `Bahn` verweist mit `ili:ref` auf das Objekt im Behälter `IhBBergbahnen`.

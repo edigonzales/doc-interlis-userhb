@@ -29,7 +29,7 @@ Der detaillierte Trasseeverlauf interessiert vielleicht nicht, wohl aber die Lä
 Die wesentlichste Eigenschaft einer Sicht ist ihr **Bildungsgesetz**. Es legt fest, wie aus den Ausgangsobjekten abgeleitete Sichtobjekte entstehen.
 ****
 
-Beispielsweise ist die Sicht «PersonMitAltersangabe» von der Objektklasse «Person» abgeleitet, der so genannten Basis. Eine einzelne PersonMitAltersangabe trägt dieselben Eigenschaften (ALL OF) mit genau denselben Werten wie die ursprüngliche Person. Zusätzlich fügt die Sicht aber noch eine weitere Eigenschaft «Alter» hinzu. Das Alter wird in diesem Beispiel vereinfacht aus dem laufenden Jahr abzüglich des Jahrgangs berechnet.
+Beispielsweise ist die Sicht «PersonMitAltersangabe» von der Objektklasse «Person» abgeleitet, der so genannten Basis. Eine einzelne PersonMitAltersangabe trägt dieselben Eigenschaften (ALL OF) mit genau denselben Werten wie die ursprüngliche Person. Zusätzlich fügt die Sicht aber noch eine weitere Eigenschaft «Alter» hinzu. Das Alter bestimmt sich (:=) aus der Differenz von Jahrgang und laufendem Jahr.
 
 [source, interlis]
 ----
@@ -37,7 +37,8 @@ VIEW PersonMitAltersangabe
   PROJECTION OF Person;
 = 
   ALL OF Person;
-  Alter: 0 .. 150 := Difference(PARAMETER laufendesJahr, Person -> Jahrgang);
+  Alter: 0 .. 150 [y] := Difference (Person -> Jahrgang, 
+                                     PARAMETER laufendesJahr);
 END PersonMitAltersangabe;
 ----
 
@@ -95,7 +96,7 @@ Möchte man ein Verzeichnis aller Koordinaten von Tal- und Bergstationen, steht 
 VIEW StationsKoordinaten 
   UNION OF Talstation ~ Bergbahn, Bergstation ~ Bergbahn;
 =
-  Koordinaten: Ahland.LandesKoord := Talstation -> LageTalstation,
+  Koordinaten: Ahland.LandesKoord := Talstation -> LageTalstation, 
                                      Bergstation -> LageBergstation;
 END StationsKoordinaten;
 ----
@@ -107,19 +108,19 @@ Das Attribut wird je nachdem gemäss dem Lageattribut von Tal- bzw. Bergstation 
 
 ==== Schrittweiser Aufbau von Sichten
 
-Für die Billettkontrolle muss man bei jeder Bergbahn wissen, welche Billettarten gültig sind. Man möchte doch ein Verzeichnis aller Bergbahnen, in dem bei jeder Bergbahn die gültigen Billettarten aufgeführt sind. Die Billettarten bleiben eigenständige Objekte der Klasse `NatTour.Billette.Billettart`. Für die Ausgabe möchte man ihre Angaben bei jeder Bergbahn zusammenfassen. Die Struktur `Billettangabe` beschreibt schematisch die gewünschten verschachtelten Ausgabewerte. Die folgenden Sichten erzeugen die entsprechenden Angaben aus den ursprünglichen Billettobjekten. Dabei verwenden sie eigene Attributnamen, etwa `BillettNamen` und `Billettarten`:
+Für die Billettkontrolle muss man bei jeder Bergbahn wissen, welche Billettarten gültig sind. Man möchte doch ein Verzeichnis aller Bergbahnen, in dem bei jeder Bergbahn die gültigen Billettarten aufgeführt sind. Losgelöst von den Basisdaten möchte man etwa folgendes Modell definieren:
 
 [source, interlis]
 ----
-STRUCTURE Billettangabe =
+CLASS Billettart =
   Namen: BAG {1..*} OF Bezeichnung;
   Preis: 0.00 .. 5000.00 [Ahland.Taler];
-  Gueltigkeitsdauer: Ahland.Zeitdauer;
-END Billettangabe;
+  Gueltigkeitsdauer: Zeitdauer;
+END Billettart;
 
 CLASS Bergbahn =
   Namen: BAG {1..*} OF Bezeichnung;
-  GueltigeBillettarten: BAG OF Billettangabe;
+  GueltigeBillettarten: BAG OF Billettart;
 END Bergbahn;
 ----
 
@@ -142,7 +143,7 @@ WHERE (G -> Bergbahn == Bb) AND (G -> Tarifbereich == T) AND
   BahnNamen: BAG {1..*} OF Bezeichnung := Bb -> Namen;
   BillettNamen: BAG {1..*} OF Bezeichnung := Ba -> Namen;
   Preis: 0.00 .. 5000.00 [Ahland.Taler] := Ba -> Preis;
-  Gueltigkeitsdauer: Ahland.Zeitdauer := Ba -> Gueltigkeitsdauer;
+  Gueltigkeitsdauer: Zeitdauer := Ba -> Gueltigkeitsdauer;
 END BergbahnUndGueltigeBillettart;
 ----
 
@@ -155,7 +156,7 @@ VIEW AufBergbahnGueltigeBillettart
                  EQUAL (BuGB -> Bb);
 =
   BahnNamen: BAG {1..*} OF Bezeichnung := BuGB -> Bb -> Namen;
-  Billettarten := AGGREGATES;
+  Billettarten: BAG OF BergbahnUndGueltigeBillettart := AGGREGATES;
 END AufBergbahnGueltigeBillettart;
 ----
 

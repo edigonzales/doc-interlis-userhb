@@ -7,8 +7,8 @@ Für jede Billettart ist der Preis in der Landeswährung bekannt. Im Interesse d
 CLASS Billettart =
   Name: TEXT*100;
   Preis_TALER: 0.00 .. 5000.00 [Ahland.Taler];
-  Preis_EUR: 0 .. 4000 [Units.EUR] := TALERtoEUR (Preis_TALER);
-  Preis_USD: 0 .. 4000 [Units.USD] := TALERtoUSD (Preis_TALER);
+  Preis_EUR: 0 .. 4000 [EUR] := TALERtoEUR (Preis_TALER);
+  Preis_USD: 0 .. 4000 [USD] := TALERtoUSD (Preis_TALER);
 END Billettart;
 ----
 
@@ -18,40 +18,38 @@ Die wichtigste Information besteht aus konzeptueller Sicht in der Tatsache, dass
 
 [source, interlis]
 ----
-FUNCTION TALERtoEUR (Taler: NUMERIC [Ahland.Taler]): NUMERIC [Units.EUR]
-                     // Umrechnung in Euro //;
+FUNCTION TALERtoEUR (Taler: NUMERIC [Ahland.Taler]): NUMERIC [EUR]
+                     !! Umrechnung in Euro !!;
 ----
 
-Die Deklaration beschreibt den Namen, die Argumente und den Ergebnistyp. Eine Erläuterung kann zusätzlich die beabsichtigte Berechnung beschreiben. Der Compiler prüft die Deklaration und die Verwendung im Modell. Die Anwendung muss die Berechnung implementieren. Bei der Validierung hängt die Auswertung anwendungsspezifischer Funktionen davon ab, welche Funktionen das Prüfprogramm unterstützt.
-
-In INTERLIS 2.3 bezeichnete `CONTRACTED` ein Modell, für dessen besondere Funktionen Vereinbarungen mit den Werkzeugherstellern vorgesehen waren. INTERLIS 2.4 akzeptiert das Schlüsselwort aus Kompatibilitätsgründen. Es hat keine Funktion mehr.
+Die eigentliche Leistung der Funktion wird nur als Erläuterung zwischen !! angegeben. Die Implementation bleibt Sache der Systeme. Solche Definitionen sollen auf wenige Basismodelle beschränkt sein, denn sie müssen mit den Herstellern der Systeme vereinbart werden. In INTERLIS 2 wird das Bestehen einer solchen Vereinbarung mit einem Kontrakt angemerkt. Funktionen können nur in solchen Modellen definiert werden, für die ein Kontrakt besteht.
 
 [source, interlis]
 ----
-MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
-  VERSION "2026-11-11" =
-  !! Der Modellinhalt ist hier ausgelassen.
-END IlisTour.
+CONTRACTED MODEL IlisTour AT http://www.interlis.ch/models/ahland
+  VERSION "2008-01" =
+  ... 
+END IlisTour;
 ----
 
 Will man die Anzahl der Funktionen möglichst gering halten, müssen sie möglichst allgemein formuliert werden. Zum Beispiel könnte statt TALERToEUR eine allgemein verwendbare Funktion für die Division definiert werden.
 
 [source, interlis]
 ----
-FUNCTION Division (Dividend: NUMERIC; Divisor: NUMERIC): NUMERIC;
+FUNCTION Division (Dividend: NUMERIC, Divisor: NUMERIC): NUMERIC;
 ----
 
 Allerdings vergibt man sich dabei auch wieder Kontrollmöglichkeiten, denn es besteht keine Gewissheit, dass die erste Angabe ein Betrag in der Landeswährung ist. Mit der nachfolgenden Form ist dies hingegen gewährleistet.
 
 [source, interlis]
 ----
-FUNCTION ToCurrency (Taler: NUMERIC [Ahland.Taler];
+FUNCTION ToCurrency (Taler: NUMERIC [Ahland.Taler],
                      Wechselkurs: NUMERIC [Ahland.Taler]):
-                    NUMERIC [INTERLIS.MONEY];
+                    NUMERIC [MONEY];
 ----
 
 Aber woher kommt der Wechselkurs? Man könnte für solche Fälle vorsehen, dass in den Systemen gewisse Werte wie der Euro- oder Dollarkurs als Parameter zur Verfügung stehen.
-Systemparameter können in INTERLIS 2.4 ohne `CONTRACTED` definiert werden. Die Anwendung muss die Werte beim Auswerten bereitstellen.
+Da auch damit wieder in die Systeme eingegriffen wird, ist auch die Definition von SystemParametern nur innerhalb von Kontrakten erlaubt.
 
 [source, interlis]
 ----
@@ -60,11 +58,10 @@ PARAMETER
   USDKurs: 0.000 .. 5.000 [Ahland.Taler];
 
 CLASS Billettart =
-  Name: TEXT*100;
+  Name: Text * 100;
   Preis_TALER: 0.00 .. 5000.00 [Ahland.Taler];
-  Preis_EUR: 0 .. 4000 [Units.EUR] := ToCurrency (Preis_TALER, PARAMETER EURKurs);
-  Preis_USD: 0 .. 4000 [Units.USD] := ToCurrency (Preis_TALER, PARAMETER USDKurs);
+  Preis_EUR: 0 .. 4000 [EUR] := ToCurrency (Preis_TALER, PARAMETER EURKurs);
+  Preis_USD: 0 .. 4000 [USD] := ToCurrency (Preis_TALER, PARAMETER USDKurs);
 END Billettart;
 ----
 
-Für Geometrien beschreibt eCH-0031, Abschnitt 3.14, auch Standardfunktionen zur Berechnung der Linienlänge und des Flächeninhalts.

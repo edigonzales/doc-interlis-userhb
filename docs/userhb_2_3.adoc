@@ -46,11 +46,11 @@ Mit Erweiterung verwandte Begriffe sind: Spezialisierung, Subklasse, ...
 
 Wäre es nun richtig, in der Klasse IhBBergbahn gleich auch die Attribute Betriebszeit und aktuelle Wartezeit aufzunehmen? Wäre die Betriebszeit direkt ein Attribut von IhBBergbahn, könnte für jede Bahn genau eine, typischerweise die aktuelle Betriebszeit festgehalten werden. Der Betriebsleiter legt aber die Betriebszeiten jeweils zu Saisonbeginn fest: In der Vorsaison sind einzelne Lifte noch nicht in Betrieb, andere haben Mittagspause; über die Weihnachtstage ist voller Betrieb von 9 bis 15.30 Uhr; ab Mitte Februar – wenn die Tage länger werden – wird die Betriebszeit schrittweise bis 16.30 ausgedehnt. Je nach Schneeund Wetterverhältnissen wird dann der Betrieb einzelner Bahnen vorübergehend stillgelegt.
 
-.Betriebszeiten sind neu als eigenständige Objekte definiert. Die Abbildung zeigt einen Entwurf mit den damaligen Attributnamen. Die Modellfassung in <<_das_datenmodell_in_interlis>> fasst beispielsweise Windrichtung und Windgeschwindigkeit in einer Struktur zusammen.
+.Betriebszeiten sind neu als eigenständige Objekte definiert.
 [#fig14]
 image::userhb_fig14.png[]
 
-Die Ilistaler haben erwogen, dieselbe Betriebszeit für mehrere Bahnen zu erfassen. Im endgültigen Modell gehört jede Betriebszeit zu genau einer Bahn. Bei den Wartezeiten macht dies natürlich keinen Sinn. Eine zu einem bestimmten Zeitpunkt beobachtete Wartezeit muss derjenigen Bahn zugeordnet werden, bei der entsprechend gewartet werden muss.
+Legt man zudem noch fest, dass eine bestimmte Betriebszeit für verschiedene Bahnen gelten kann, kann der Erfassungsaufwand noch weiter gesenkt werden. Bei den Wartezeiten macht dies natürlich keinen Sinn. Eine zu einem bestimmten Zeitpunkt beobachtete Wartezeit muss derjenigen Bahn zugeordnet werden, bei der entsprechend gewartet werden muss.
 Warum hält man die Wartezeit also nicht direkt auf der IhBBergbahn fest? Folgende Gründe sprechen dagegen:
 
 * Dank der Speicherung der Wartezeiten als eigenständige Objekte können sie zu einem späteren Zeitpunkt (z.B. für Statistiken) ausgewertet werden.
@@ -116,7 +116,7 @@ Die Ilistaler wollen darum dem nationalen Verband die Daten der Themen Bergbahne
 
 [.keypoint]
 ****
-Bei einem **modellbasierten Transfer** richtet sich die Struktur der übertragenen Objekte nach dem Datenmodell. XTF 2.4 legt den gemeinsamen XML-Aufbau und die Regeln für die Ableitung der modellspezifischen Elemente fest.
+Bei einem **modellbasierten Transfer** gibt es nicht ein ganz bestimmtes **Transferformat**. Vielmehr richtet sich das Format nach dem Datenmodell.
 ****
 
 Jede Modellierungsmethode (z.B. INTERLIS, oder die Definitionen, mit denen ein bestimmtes Programmpaket eingerichtet wird) stellt bestimmte Ausdrucksmittel (Objektklassen, Attribute, Typen, Beziehungen, Tabellen, Kolonnen, usw.) zur Verfügung. Für jedes solche Ausdrucksmittel wird unabhängig vom konkreten Datenmodell geregelt, welche Wirkungen es auf den Transfer hat. Von einem konkreten Transferformat, also der genauen Reihenfolge der Zeichen, welche die jeweiligen Daten repräsentieren, kann man somit erst sprechen, wenn das zugehörige Datenmodell bekannt ist. Ja, das Transferformat ergibt sich direkt aus dem Datenmodell.
@@ -161,10 +161,10 @@ Die Umlaute gehören zum erlaubten Zeichenvorrat von INTERLIS. Aber bei der Konv
 
 [.keypoint]
 ****
-Kennt das empfangende Programm die Modellvererbung, kann es die gemeinsamen Eigenschaften einer Unterklasse gemäss der Basisklasse auswerten.
+Polymorphes Lesen erlaubt, dass die Daten gemäss einem «reduzierten» Modell, d.h. einem Modell, das zusätzliche Erweiterungen noch nicht kennt, gelesen werden können.
 ****
 
-Die Ilistaler haben die Daten mit allen Erweiterungen geschickt. XTF 2.4 verwendet dabei die Tags des Ilistaler Modells. NatTourSys kennt die Beziehung zwischen `IhBBergbahn` und `Bergbahn` und kann die Eigenschaften des Basismodells übernehmen. Ein Konverter mit derselben Zuordnung kann die Daten auch vor dem Import auf das Basismodell abbilden.
+Die Ilistaler haben die Daten zwar so geschickt, dass sie alle Erweiterungen gemäss dem Ilistaler Modell enthalten. Die Transferregeln von INTERLIS sorgen dafür, dass die Daten dennoch gemäss dem Modell des nationalen Tourismusverbandes gelesen werden können, ohne dass das Leseprogramm wegen der zusätzlichen Daten aus dem Takt gerät. Bedingung ist nur, dass das Modell, gemäss dem die Daten erstellt wurden, eine Erweiterung jenes Modells ist, das der Empfänger der Daten benutzt. Das Ilistaler Modell muss also das Modell des nationalen Tourismusverbandes erweitern.
 
 [.small]
 <<_erben_wird_mode>> erläutert näher, wofür Erweiterungen nützlich sind. <<_die_ilistaler_daten_unterwegs>> befasst sich mit den Details des Datentransfers.

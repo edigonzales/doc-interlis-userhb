@@ -7,9 +7,9 @@ Kurz vor der Ilisegg ziehen sich die Leute auf dem Sessellift vom Ilistäli die 
 [source, interlis]
 ----
 CLASS Wetter =
-  Temperatur: MANDATORY -50 .. 50 [Units.oC];
+  Temperatur: MANDATORY –50 .. 50 [oC];
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
 END Wetter;
 ----
 
@@ -19,7 +19,7 @@ Für Situationen, wo ein Sachverhalt nicht durch einen einzigen, sondern durch m
 ----
 STRUCTURE Windangabe =
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
-  Windgeschwindigkeit: MANDATORY 0 .. 200 [Units.kmh];
+  Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
 END Windangabe;
 ----
 
@@ -33,12 +33,12 @@ Mit Struktur verwandte Begriffe sind: Datentyp, strukturierter Datentyp, ...
 [source, interlis]
 ----
 CLASS Wetter =
-  Temperatur: MANDATORY -50 .. 50 [Units.oC];
+  Temperatur: MANDATORY –50 .. 50 [oC];
   Wind: Windangabe;
 END Wetter;
 
 CLASS Windmesser =
-  Standort: MANDATORY Ahland.LandesKoord;
+  Standort: MANDATORY LandesKoord;
   Wind: Windangabe;
 END Windmesser;
 ----
@@ -50,7 +50,7 @@ Der Windmesser auf der Ilisegg ist noch etwas spezieller: Er zeigt nicht einfach
 [source, interlis]
 ----
 CLASS Windmesser =
-  Standort: MANDATORY Ahland.LandesKoord;
+  Standort: MANDATORY LandesKoord;
   Wind: LIST {6} OF Windangabe;
 END Windmesser;
 ----
@@ -82,22 +82,18 @@ STRUCTURE AhlandSegment (ABSTRACT) =
   SegmentEndPoint: MANDATORY Ahland.LandesKoord;
 END AhlandSegment;
 
-STRUCTURE AhlandStartSegment (FINAL) EXTENDS AhlandSegment =
+STRUCTURE AhlandStartSegment EXTENDS AhlandSegment (FINAL) =
 END AhlandStartSegment;
 
-STRUCTURE AhlandStraightSegment (FINAL) EXTENDS AhlandSegment =
+STRUCTURE AhlandStraightSegment EXTENDS AhlandSegment (FINAL) =
 END AhlandStraightSegment;
 
-STRUCTURE AhlandArcSegment (FINAL) EXTENDS AhlandSegment =
+STRUCTURE AhlandArcSegment EXTENDS AhlandSegment (FINAL) =
   ArcPoint: MANDATORY Ahland.LandesKoord;
-  Radius: Laenge;
+  Radius: Length;
 END AhlandArcSegment;
 
 CLASS Piste =
   Verlauf: LIST {2..*} OF AhlandSegment;
 END Piste;
 ----
-
-Im schematischen Segmentbeispiel bezeichnet `Laenge` einen im jeweiligen Modell definierten numerischen Wertebereich mit einer Längeneinheit. Die konkrete obere Grenze wird durch die Anwendung festgelegt.
-
-In INTERLIS 2.4 können `BAG` und `LIST` auch Werte primitiver Typen aufnehmen, etwa mehrere Zeichenketten. Die Struktur `Windangabe` bündelt dagegen zwei verschiedene Angaben zu einem Wert.

@@ -54,10 +54,9 @@ CLASS IhBBergbahn EXTENDS Bergbahn =
   Art (EXTENDED): (Zahnradbahn (Riggenbach, Abt, vonRoll));
 END IhBBergbahn;
 
-DOMAIN
-  Wochentag = (Werktag (Montag, Dienstag, Mittwoch,
-                       Donnerstag, Freitag, Samstag),
-               Sonntag);
+Wochentag: (Werktag (Montag, Dienstag, Mittwoch, 
+                     Donnerstag, Freitag, Samstag), 
+            Sonntag);
 ----
 
 Wird eine solche Unteraufzählung in einer Erweiterung definiert, ist sie aus der Sicht der Basis einfach nicht von Belang. Aus der Sicht des nationalen Tourismusverbands würde also auch eine Riggenbach-Zahnradbahn eine Zahnradbahn sein.
