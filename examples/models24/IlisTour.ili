@@ -1,14 +1,17 @@
 INTERLIS 2.4;
-MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
-  VERSION "2026-11-11" =
+CONTRACTED MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
+  VERSION "2008-01" =
 
-!! Für die Umrechnung nach WGS84 muss die Anwendung die Funktion
-!! AhlandToWGS84 implementieren.
+!! Um dieses Modell zu implementieren, muss ein Programmpaket
+!! die Funktion AhlandToWGS84 unterstuetzen. Dies kann nicht
+!! einfach vorausgesetzt werden, sondern ist vertraglich mit
+!! dem Hersteller zu vereinbaren. Das Schluesselwort CONTRACTED
+!! hat in INTERLIS 2.4 keine Wirkung mehr.
 
   IMPORTS UNQUALIFIED INTERLIS;
   IMPORTS Units, CoordSys, Ahland, Adressen, NatTour;
 
-  !! Touristen mit einfachen GPS-Empfaengern soll ein besonderer Service
+  !! Touristen mit einfachen GPS-Empfaengern soll ein besonderer Service 
   !! geboten werden. Ihre Empfaenger zeigen Koordinaten im Koordinatensystem
   !! WGS84 an. Es arbeitet mit Winkeln in Grad, Minuten und Sekunden; die
   !! entsprechende Winkel-Einheit ist im INTERLIS-Einheitenmodell bereits
@@ -19,18 +22,17 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 
   DOMAIN
     WGS84Koord = COORD -90.00000 ..  90.00000 [Units.Angle_Degree] {WGS84[1]},
-                         0.00000 .. 359.99999 CIRCULAR [Units.Angle_Degree] {WGS84[2]},
+                         0.00000 .. 359.99999 CIRCULAR [Units.Angle_Degree] {WGS84[2]}, 
                         -2000.00 ..   9000.00 [m] {WGS84H[1]};
-
+    
     AhlandLinie (ABSTRACT) = POLYLINE VERTEX Ahland.LandesKoord;
     AhlandLinieNormal EXTENDS AhlandLinie = POLYLINE WITH (STRAIGHTS, ARCS);
-    AhlandTrassee = POLYLINE WITH (STRAIGHTS, ARCS) VERTEX Ahland.LandesKoord3;
     AhlandLinieGerichtet EXTENDS AhlandLinieNormal = DIRECTED POLYLINE;
     AhlandFlaeche = SURFACE WITH (STRAIGHTS, ARCS) VERTEX Ahland.LandesKoord WITHOUT OVERLAPS > 0.02;
     AhlandGebietseinteilung EXTENDS AhlandFlaeche = AREA;
 
     !! Die Umrechnung von Ahlaendern Landeskoordinaten zu WGS84.
-    FUNCTION AhlandToWGS84 (Ah: Ahland.LandesKoord3): WGS84Koord;
+    FUNCTION AhlandToWGS84 (Ah: Ahland.LandesKoord): WGS84Koord;
     FUNCTION InSurface (Lage: Ahland.LandesKoord;
                         Gegend: AhlandFlaeche): BOOLEAN;
 
@@ -56,17 +58,17 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
         !! Adresse auf dem Internet), wo das aktuelle Bild
         !! verfuegbar ist.
         BildBergstation: URI;
-        Trasseeverlauf: AhlandTrassee;
+        Trasseeverlauf: AhlandLinieNormal;
         WandererSchlittler: (ungeeignet, geeignet);
       END IhBBergbahn;
 
-      VIEW CheckTrasseeStartAndEndPoint
+      VIEW CheckTrasseeStartAndEndPoint 
         INSPECTION OF Trassee ~ IhBBergbahn -> Trasseeverlauf;
       = MANDATORY CONSTRAINT
         !! Der erste Punkt des Trasseeverlaufs muss die Tal-,
         !! der letzte Punkt die Bergstation sein.
-        Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT -> LageTalstation
-          AND
+        Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT -> LageTalstation 
+          AND 
         Trassee -> Segments[LAST] -> SegmentEndPoint == PARENT -> LageBergstation;
       END CheckTrasseeStartAndEndPoint;
 
@@ -83,10 +85,10 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
       !! keinen Sinn machen.
 
       VIEW BergbahnenInGegend
-      JOIN OF Bb ~ NatTour.Bergbahnen.Bergbahn,
+      JOIN OF Bb ~ NatTour.Bergbahnen.Bergbahn, 
               T ~ TarifbereichInGegend;
-      WHERE InSurface(Bb -> LageTalstation, T -> Gegend)
-              AND
+      WHERE InSurface(Bb -> LageTalstation, T -> Gegend) 
+              AND 
             InSurface(Bb -> LageBergstation, T -> Gegend);
       =
       END BergbahnenInGegend;
@@ -95,9 +97,9 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
       !! die nicht manuell eingegeben, sondern automatisch
       !! aufgrund der Lage von Tal- und Bergstation abgeleitet
       !! wurde.
-      ASSOCIATION GueltigkeitInGegend EXTENDS NatTour.Billette.Gueltigkeit
-      DERIVED FROM BiG ~ BergbahnenInGegend =
-        Bergbahn (EXTENDED, EXTERNAL) -- Bergbahn := BiG -> Bb;
+      ASSOCIATION GueltigkeitInGegend EXTENDS NatTour.Billette.Gueltigkeit 
+      DERIVED FROM BiG ~ BergbahnenInGegend = 
+        Bergbahn (EXTENDED) -- Bergbahn := BiG -> Bb;
         Tarifbereich (EXTENDED) -- TarifbereichInGegend := BiG -> T;
       END GueltigkeitInGegend;
     END IhBBergbahnen;
@@ -120,7 +122,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
       !! und seinem Eingang. Dadurch koennen sie die Koordinaten der Gasthaeuser
       !! aus den Daten der amtlichen Vermessung uebernehmen und brauchen sie
       !! nicht selber zu erfassen.
-      ASSOCIATION =
+      ASSOCIATION = 
         Gasthaus -- Gasthaus;
         Eingang (EXTERNAL) -- Adressen.Gebaeude.Hauseingang;
       END;
@@ -135,21 +137,21 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
         Schluss: Ahland.AhlandXMLTageszeit;
       END Betriebszeit;
 
-      ASSOCIATION =
+      ASSOCIATION = 
         Bahn (EXTERNAL) -<#> {1} IlisTour.IhBBergbahnen.IhBBergbahn;
         Betriebszeit -- {*} Betriebszeit;
       END;
     END IhBPlanung;
-
+    
     TOPIC IhBBetrieb =
       DEPENDS ON IlisTour.IhBBergbahnen;
-
+      
       CLASS Betriebsentscheid =
         Zeitpunkt: INTERLIS.XMLDateTime;
         Entscheid: (ja, nein);
       END Betriebsentscheid;
-
-      ASSOCIATION =
+    
+      ASSOCIATION = 
         Bahn (EXTERNAL) -<#> {1} IlisTour.IhBBergbahnen.IhBBergbahn;
         Betriebsentscheid -- {*} Betriebsentscheid;
       END;
@@ -176,7 +178,7 @@ MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
         Erfasst: MANDATORY INTERLIS.XMLDateTime;
       END Zustandsmeldung;
 
-      ASSOCIATION =
+      ASSOCIATION = 
         Bahn (EXTERNAL) -<#> {1} IlisTour.IhBBergbahnen.IhBBergbahn;
         Zustandsmeldung -- {*} Zustandsmeldung;
       END;

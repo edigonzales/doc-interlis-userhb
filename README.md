@@ -9,9 +9,7 @@ Benötigt werden Java 25, Python 3 und die INTERLIS-2.4-Standardmodelle
 `Units.ili` und `CoordSys.ili` von
 [models.interlis.ch](https://models.interlis.ch/refhb24/).
 
-Der [interlis-java-Compiler](https://github.com/edigonzales/interlis-java)
-kann die normgerechte Erweiterung zweidimensionaler Koordinaten um die Höhe
-prüfen. Verwende seinen Compiler-Launcher:
+Mit dem [interlis-java-Compiler](https://github.com/edigonzales/interlis-java) läuft die Prüfung so.
 
 ```sh
 INTERLIS_COMPILER=/pfad/zum/compiler/cli/bin/interlis-compiler \
@@ -19,21 +17,18 @@ STANDARD_MODELS24=/pfad/zu/refhb24 \
 ./scripts/verify-examples.sh
 ```
 
-Der Workflow enthält den geprüften Snapshot
-`0.2.0-20261204.195114-43` vom Commit `1acca5564bc82a94deaf7261004942534dae38a0`,
-die Downloadquelle und SHA-256-Prüfsumme. Das Skript prüft zuerst den
-eigenständigen Kontext unter `examples/checks24/` und einen gezielt
-unzulässig erweiterten Koordinatenbereich. Danach prüft es die vier
-vollständigen Modelle einzeln und gemeinsam sowie die Übereinstimmung mit
-den abgedruckten Beispielen.
+Die CI verwendet Snapshot `0.2.0-20261211.140435-49` (Commit `ed7a729`).
+Der Workflow enthält Downloadadressen und SHA-256-Prüfsummen.
+Die vier Dateien unter `examples/models24` entsprechen Kapitel 4.2 ohne
+Anmerkungsnummern. Die Prüfung vergleicht den Abdruck und kompiliert die
+Modelle mit ihren Abhängigkeiten sowie als Gesamtbestand.
 
-Mit diesem Snapshot besteht der eigenständige Kontext die Prüfung.
-**Der vollständige Modellverbund ist noch nicht freigegeben.** Der Compiler
-meldet Fehler bei `INTERLIS.TIMESYSTEMS` und beim numerischen Ergebnis von
-`Multiply`. Diese Diagnosen bleiben sichtbar. Das Skript endet dann mit
-einem Fehlerstatus.
+**Der Modellverbund ist nicht freigegeben.** Ahland und Adressen bestehen.
+Bei NatTour und IlisTour bleiben wie unter 2.3 unter anderem die
+Kardinalität von Dauer, der Ergebnistyp von Multiply und die Verfeinerung
+der Stationskoordinaten offen. Die Prüfung endet mit Fehlerstatus.
 
-Zum Vergleich können die offiziellen Werkzeuge verwendet werden:
+Für den separaten Vergleich mit ili2c und ilivalidator gilt folgender Aufruf.
 
 ```sh
 ILI2C_JAR=/pfad/zu/ili2c.jar \
@@ -42,16 +37,14 @@ STANDARD_MODELS24=/pfad/zu/refhb24 \
 ./scripts/verify-examples.sh
 ```
 
-ili2c 5.6.9 lehnt die 2D→3D-Erweiterung ab. Auch der mit ili2c arbeitende
-ilivalidator kann den wiederhergestellten Modellstand daher nicht
-vollständig validieren. Der Vergleichsschritt im Workflow dokumentiert
-diese Grenze. Die primäre Compilerprüfung muss erfolgreich sein, damit
-der Workflow erfolgreich endet.
+ili2c 5.6.9 bricht bei Dauer ab. Damit kann ilivalidator 1.15.0 weder
+den Transfer noch den Negativtest zur Bahnart abschliessend prüfen.
 
-`ILIVALIDATOR_JAR` lässt sich auch beim Aufruf mit `INTERLIS_COMPILER`
-angeben. Das Skript führt dann zusätzlich die modellbasierte Transferprüfung
-und einen negativen Test mit einer ungültigen Bahnart aus. Ohne diese
-Variable wird die Transferprüfung ausdrücklich als ausstehend gemeldet.
-Der separate Endpunktvergleich des Ponylift-Trassees und sein Negativtest
-werden unabhängig davon ausgeführt. Sie prüfen nur diesen Zusammenhang,
-nicht den vollständigen Transfer.
+Die XML-Beispiele in 4.3 und 8.2 sind Ausschnitte. Der technische Datensatz
+unter `examples/xtf24` ergänzt die Betreiberin mit ihrer Bahngesellschaft
+und die beiden Trassee-Endpunkte. Für die Bergstation ist kein WGS84-Wert
+überliefert. Der leere Platzhalter aus 4.3 entfällt im Datensatz.
+Die Prüfung vergleicht die abgedruckten Werte, Attribute und Reihenfolge
+mit dem Datensatz. Sie vergleicht auch X und Y der 3D-Stationen mit der
+2D-Linie und testet einen abweichenden Endpunkt. Die vollständige
+Gleichheit der Punkte einschliesslich Höhe bleibt ungeprüft.

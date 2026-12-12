@@ -1,13 +1,13 @@
 INTERLIS 2.4;
-MODEL NatTour AT "http://www.interlis.ch/models/ahland"
-  VERSION "2026-11-11" =
+CONTRACTED MODEL NatTour AT "http://www.interlis.ch/models/ahland"
+  VERSION "2008-01" =
 
   !! Das Modell des nationalen Tourismus-Verbands baut seinerseits
   !! auf dem nationalen Grundlagen-Modell von Ahland auf.
   IMPORTS Units, CoordSys, Ahland;
 
   FUNCTION Multiply(factor1 : NUMERIC; factor2 : NUMERIC) : NUMERIC;
-
+ 
   !! Eine Bezeichnung umfasst einen Namen und
   !! zusaetzlich die Sprache, in welcher der Name
   !! geschrieben ist.
@@ -22,7 +22,7 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
   END Bezeichnung;
 
   TOPIC Bergbahnen =
-
+  
     !! Eine Bahnbezeichnung ist wie eine gewoehnliche
     !! Bezeichnung (aber mit höchstens 100 Zeichen),
     !! umfasst aber zusaetzlich noch eine Kurzform des Namens,
@@ -59,10 +59,10 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
       Fahrzeit: Ahland.ZeitdauerInMinuten;
       !! Die genaue Art der Bergbahn.
       Art: (Zahnradbahn,
-            Standseilbahn,
-            Luftseilbahn,
-            Skilift,
-            Sessellift,
+            Standseilbahn, 
+            Lufseilbahn, 
+            Skilift, 
+            Sessellift, 
             Gondelbahn);
     END Bergbahn;
 
@@ -82,7 +82,7 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
       Bahn -- {*} Bergbahn;
     END;
 
-    ASSOCIATION =
+    ASSOCIATION = 
       Tochter -- {*} Bahngesellschaft;
       Mutter -- {0..1} Bahngesellschaft;
     END;
@@ -97,7 +97,7 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
     !! (fuer Saisonpaesse).
 
     STRUCTURE ZeitdauerImplizit EXTENDS Ahland.ZeitdauerImplizit =
-      Dauer (EXTENDED): MANDATORY (Saison);
+      Dauer (EXTENDED): (Saison);
     END ZeitdauerImplizit;
 
     !! Ein Bereich, in dem eine bestimmte Billettart gueltig
@@ -123,23 +123,23 @@ MODEL NatTour AT "http://www.interlis.ch/models/ahland"
       Gueltigkeitsdauer: MANDATORY Ahland.Zeitdauer;
     END Billettart;
 
-    ASSOCIATION =
+    ASSOCIATION = 
       Tarifbereich -- {1} Tarifbereich;
       Billettart -- {*} Billettart;
     END;
 
-    ASSOCIATION Gueltigkeit (ABSTRACT) =
+    ASSOCIATION Gueltigkeit (ABSTRACT) = 
       Bergbahn (EXTERNAL) -- {*} NatTour.Bergbahnen.Bergbahn;
       Tarifbereich -- {*} Tarifbereich;
     END Gueltigkeit;
 
     !! Eine Beziehung zwischen Bergbahn und Tarifbereich,
     !! die nicht abgeleitet, sondern manuell eingegeben wurde.
-    ASSOCIATION GueltigkeitExplizit EXTENDS Gueltigkeit =
+    ASSOCIATION GueltigkeitExplizit EXTENDS Gueltigkeit = 
       Tarifbereich (EXTENDED) -- TarifbereichExplizit;
     END GueltigkeitExplizit;
 
-    ASSOCIATION Anteil =
+    ASSOCIATION Anteil = 
       Beteiligter (EXTERNAL) -- {*} NatTour.Bergbahnen.Bahngesellschaft;
       Billettart -- {*} Billettart;
     ATTRIBUTE

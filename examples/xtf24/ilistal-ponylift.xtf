@@ -49,18 +49,23 @@
         </nat:Fahrzeit>
         <nat:Art>Skilift</nat:Art>
         <nat:Betreiberin ili:ref="Ilishornbahnen"/>
+        <LageTalstationWGS>
+          <geom:coord>
+            <geom:c1>23.68611</geom:c1>
+            <geom:c2>44.20278</geom:c2>
+            <geom:c3>1771.34</geom:c3>
+          </geom:coord>
+        </LageTalstationWGS>
         <BildBergstation>http://www.ilishornbahnen.com/webcam?bahn=pony4</BildBergstation>
         <Trasseeverlauf>
           <geom:polyline>
             <geom:coord>
               <geom:c1>7931.11</geom:c1>
               <geom:c2>13171.23</geom:c2>
-              <geom:c3>1771.34</geom:c3>
             </geom:coord>
             <geom:coord>
               <geom:c1>8020.60</geom:c1>
               <geom:c2>13188.62</geom:c2>
-              <geom:c3>1789.04</geom:c3>
             </geom:coord>
           </geom:polyline>
         </Trasseeverlauf>

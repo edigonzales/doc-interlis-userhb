@@ -1,13 +1,13 @@
 INTERLIS 2.4;
 MODEL Adressen AT "http://www.interlis.ch/models/ahland"
-  VERSION "2026-11-11" =
-
+  VERSION "2008-01" =
+  
   TOPIC Gebaeude =
-
+  
     CLASS Hauseingang =
       !! ...
     END Hauseingang;
-
+  
   END Gebaeude;
 
 END Adressen.

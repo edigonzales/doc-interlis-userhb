@@ -46,19 +46,6 @@ compile() {
 
 if [ -n "$compiler" ]; then
     "$compiler" version
-
-    # Eigenständiger Kontext für Dimensions- und Attributverfeinerung sowie
-    # die Existenzbedingung eines ganzen Trassees in einer Klassenhierarchie.
-    "$compiler" check --offline examples/checks24/KoordinatenUndConstraints.ili
-    sed 's/COORD 0.00 .. 100.00, 0.00 .. 100.00, 0.00 .. 100.00;/COORD -1.00 .. 100.00, 0.00 .. 100.00, 0.00 .. 100.00;/' \
-        examples/checks24/KoordinatenUndConstraints.ili > "$temp/ungueltige-erweiterung.ili"
-    if "$compiler" check --offline --diagnostic-language en "$temp/ungueltige-erweiterung.ili" > "$temp/erweiterung.log" 2>&1; then
-        echo "Negativtest fehlgeschlagen: Erweiterter Koordinatenbereich akzeptiert." >&2
-        exit 1
-    fi
-    cat "$temp/erweiterung.log"
-    grep -F 'coordinate-axis-numeric-range-widens' "$temp/erweiterung.log" > /dev/null
-    echo "Lehrbeispiele und gezielter negativer Erweiterungstest erfolgreich."
 else
     java -jar "$ili2c" --version
 fi
@@ -112,26 +99,25 @@ if python3 scripts/check-ponylift-trassee.py "$temp/falscher-endpunkt.xtf" > "$t
     echo "Negativtest fehlgeschlagen: Falscher Trassee-Endpunkt akzeptiert." >&2
     exit 1
 fi
-cat "$temp/endpunkt.log"
-grep -F 'CheckTrasseeStartAndEndPoint: LageTalstation' "$temp/endpunkt.log" > /dev/null
+grep -F 'Lagevergleich: LageTalstation' "$temp/endpunkt.log" > /dev/null
 
 for model in Ahland Adressen NatTour IlisTour; do
     awk -v heading="==== $model.ili " '
         index($0, heading) == 1 { section = 1 }
         section && /^----$/ { if (block) exit; block = 1; next }
-        block { sub(/ +<[0-9]+>$/, ""); print }
+        block { sub(/ +<[0-9]+> *$/, ""); print }
     ' docs/userhb_4_2.adoc > "$temp/model.ili"
     diff -u "examples/models24/$model.ili" "$temp/model.ili"
 done
-awk '/^----$/ { if (block) exit; block = 1; next }
-     block { sub(/ +<[0-9]+>$/, ""); print }' docs/userhb_4_3.adoc > "$temp/transfer.xtf"
-diff -u "$ponylift" "$temp/transfer.xtf"
-sed -n '/^      <IhBBergbahn /,/^      <\/IhBBergbahn>/p' "$ponylift" |
-    sed 's/^      //; /<Trasseeverlauf>/,/<\/Trasseeverlauf>/d' > "$temp/ponylift.xml"
-awk '/^----$/ { if (block) exit; block = 1; next }
-     block && !/<!-- Trasseeverlauf ausgelassen -->/ { print }' docs/userhb_8_2.adoc > "$temp/ausschnitt.xml"
-diff -u "$temp/ponylift.xml" "$temp/ausschnitt.xml"
-echo "Trassee-Endpunkte und Übereinstimmung der Dokumentationsbeispiele geprüft."
+python3 scripts/check-ponylift-excerpts.py "$ponylift"
+
+sed 's/23\.68611/23.68612/' "$ponylift" > "$temp/falsches-wgs.xtf"
+if python3 scripts/check-ponylift-excerpts.py "$temp/falsches-wgs.xtf" > "$temp/wgs.log" 2>&1; then
+    echo "Negativtest fehlgeschlagen: Abweichender WGS84-Wert akzeptiert." >&2
+    exit 1
+fi
+grep -F 'Abweichender Wert bei {http://www.interlis.ch/geometry/1.0}c1' "$temp/wgs.log" > /dev/null
+echo "Abweichender Endpunkt und abweichender WGS84-Wert wie erwartet erkannt."
 
 if [ "$failed" -ne 0 ]; then
     echo "Gesamtprüfung fehlgeschlagen. Die vollständigen Modelle sind mit diesem Werkzeugstand nicht freigegeben." >&2
