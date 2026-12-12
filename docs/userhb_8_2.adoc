@@ -9,36 +9,50 @@ Was war denn überhaupt in dieser Datei enthalten? Man öffnete sie mit einem no
 .Der Ilistaler Ponylift als Teil des Volltransfers für die Ilistaler Daten. Der INTERLIS-Standard legt fest, wie genau eine solche Transferdatei für ein bestimmtes Datenmodell aufgebaut sein muss.
 [source, xml]
 ----
-<?xml version="1.0" encoding="utf-8"?>
-<BASKET BID="xAHTOUIHB01234567" TOPICS="IlisTour.Bergbahnen"> 
-  <IlisTour.IhBBergbahnen.IhBBergbahn TID="xAHTOUIHB04231336"> 
-    <Namen> 
-      <NatTour.Bezeichnung> 
-        <Name>Ponylift Ilisdorf</Name>
-        <Sprache>de</Sprache> 
-      </NatTour.Bezeichnung>
-    </Namen>
-    ...
-    <LageBergstation> 
-      <P> 
-        <C1>8020.60</C1> 
-        <C2>13188.62</C2> 
-        <C3>1789.04</C3> 
-      </P>
-    </LageBergstation> 
-    <Fahrzeit> 
-      <Ahland.ZeitdauerInMinuten> 
-        <Dauer>3</Dauer> 
-      </Ahland.ZeitdauerInMinuten> 
-    </Fahrzeit> 
-    <Art>Skilift</Art>
-    ...
-    <BildBergstation>
-      http://www.ilishornbahnen.com/webcam?bahn=pony4 
-    </BildBergstation>
-    ...
-  </IlisTour.IhBBergbahnen.IhBBergbahn> 
-</BASKET>
+<?xml version="1.0" encoding="UTF-8"?>
+<ili:transfer xmlns="http://www.interlis.ch/xtf/2.4/IlisTour"
+              xmlns:ili="http://www.interlis.ch/xtf/2.4/INTERLIS"
+              xmlns:nat="http://www.interlis.ch/xtf/2.4/NatTour"
+              xmlns:ah="http://www.interlis.ch/xtf/2.4/Ahland"
+              xmlns:geom="http://www.interlis.ch/geometry/1.0">
+  <ili:headersection>
+    <ili:models>
+      <ili:model>IlisTour</ili:model>
+    </ili:models>
+    <ili:sender>AHTOUIHB0</ili:sender>
+  </ili:headersection>
+  <ili:datasection>
+    <IhBBergbahnen ili:bid="xAHTOUIHB01234567">
+      <!-- ... -->
+      <IhBBergbahn ili:tid="xAHTOUIHB04231336">
+        <nat:Namen>
+          <nat:Bezeichnung>
+            <nat:Name>Ponylift Ilisdorf</nat:Name>
+            <nat:Sprache>de</nat:Sprache>
+          </nat:Bezeichnung>
+        </nat:Namen>
+        <!-- ... -->
+        <nat:LageBergstation>
+          <geom:coord>
+            <geom:c1>8020.60</geom:c1>
+            <geom:c2>13188.62</geom:c2>
+            <geom:c3>1789.04</geom:c3>
+          </geom:coord>
+        </nat:LageBergstation>
+        <nat:Fahrzeit>
+          <ah:ZeitdauerInMinuten>
+            <ah:Dauer>3</ah:Dauer>
+          </ah:ZeitdauerInMinuten>
+        </nat:Fahrzeit>
+        <nat:Art>Skilift</nat:Art>
+        <!-- ... -->
+        <BildBergstation>http://www.ilishornbahnen.com/webcam?bahn=pony4</BildBergstation>
+        <!-- ... -->
+      </IhBBergbahn>
+    </IhBBergbahnen>
+    <!-- ... -->
+  </ili:datasection>
+</ili:transfer>
 ----
 
 :!listing-caption:
@@ -51,7 +65,7 @@ Etwas kompliziert, das Ganze – aber man konnte ja das LiftSys verwenden und mu
 
 Der Informatiker erklärte, dass man mit diesen Daten auch noch in vierzig Jahren etwas anfangen können sollte. Auch dann noch, falls die Hersteller der ursprünglichen Programme bis dahin längstens Konkurs gegangen sein sollten, fünfzehn Mal eine neue Programmversion hätte installiert werden müssen, und auch wenn die Geräte bis dahin ganz anders aufgebaut wären. Die Behauptung erschien deswegen glaubhaft, weil es sogar ohne Dokumentation und rein auf dem Papier möglich (wenn auch mühselig) war, die Daten zu verstehen.
 
-Aber was ist dieser komische Text «TID="xAHTOUIHB04231336"»? Er bezeichnet den Ponylift innerhalb der Transferdatei. Der Wert spielt nur für den Transfer eine Rolle: Diese Objekt-Identifikation steht überall dort, wo in der Transferdatei Bezug auf den Ponylift genommen wird. Beim Einrichten von LiftSys konnte angegeben werden, dass alle
+Aber was ist dieser komische Text «ili:tid="xAHTOUIHB04231336"»? Er bezeichnet den Ponylift innerhalb der Transferdatei. Der Wert spielt nur für den Transfer eine Rolle: Diese Objekt-Identifikation steht überall dort, wo in der Transferdatei Bezug auf den Ponylift genommen wird. Beim Einrichten von LiftSys konnte angegeben werden, dass alle
 
 Identifikationen mit xAHTOUIHB beginnen sollen, ganz wie es der nationale Tourismusverband in seinem Schreiben gewünscht hatte.
 

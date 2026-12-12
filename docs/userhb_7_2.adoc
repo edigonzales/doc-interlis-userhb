@@ -22,7 +22,7 @@ FUNCTION TALERtoEUR (Taler: NUMERIC [Ahland.Taler]): NUMERIC [EUR]
                      !! Umrechnung in Euro !!;
 ----
 
-Die eigentliche Leistung der Funktion wird nur als Erläuterung zwischen !! angegeben. Die Implementation bleibt Sache der Systeme. Solche Definitionen sollen auf wenige Basismodelle beschränkt sein, denn sie müssen mit den Herstellern der Systeme vereinbart werden. In INTERLIS 2 wird das Bestehen einer solchen Vereinbarung mit einem Kontrakt angemerkt. Funktionen können nur in solchen Modellen definiert werden, für die ein Kontrakt besteht.
+Die eigentliche Leistung der Funktion wird nur als Erläuterung zwischen !! angegeben. Die Implementation bleibt Sache der Systeme. Solche Definitionen sollen auf wenige Basismodelle beschränkt sein, denn sie müssen mit den Herstellern der Systeme vereinbart werden. In INTERLIS 2.4 können Funktionen auch ohne Kontrakt definiert werden. Das Schlüsselwort `CONTRACTED` im folgenden Beispiel ist weiterhin zulässig und hat keine Wirkung mehr.
 
 [source, interlis]
 ----
@@ -49,7 +49,7 @@ FUNCTION ToCurrency (Taler: NUMERIC [Ahland.Taler],
 ----
 
 Aber woher kommt der Wechselkurs? Man könnte für solche Fälle vorsehen, dass in den Systemen gewisse Werte wie der Euro- oder Dollarkurs als Parameter zur Verfügung stehen.
-Da auch damit wieder in die Systeme eingegriffen wird, ist auch die Definition von SystemParametern nur innerhalb von Kontrakten erlaubt.
+Auch für die Definition von SystemParametern verlangt INTERLIS 2.4 keinen Kontrakt mehr.
 
 [source, interlis]
 ----

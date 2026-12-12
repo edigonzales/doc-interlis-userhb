@@ -164,7 +164,7 @@ Die Umlaute gehören zum erlaubten Zeichenvorrat von INTERLIS. Aber bei der Konv
 Polymorphes Lesen erlaubt, dass die Daten gemäss einem «reduzierten» Modell, d.h. einem Modell, das zusätzliche Erweiterungen noch nicht kennt, gelesen werden können.
 ****
 
-Die Ilistaler haben die Daten zwar so geschickt, dass sie alle Erweiterungen gemäss dem Ilistaler Modell enthalten. Die Transferregeln von INTERLIS sorgen dafür, dass die Daten dennoch gemäss dem Modell des nationalen Tourismusverbandes gelesen werden können, ohne dass das Leseprogramm wegen der zusätzlichen Daten aus dem Takt gerät. Bedingung ist nur, dass das Modell, gemäss dem die Daten erstellt wurden, eine Erweiterung jenes Modells ist, das der Empfänger der Daten benutzt. Das Ilistaler Modell muss also das Modell des nationalen Tourismusverbandes erweitern.
+Die Ilistaler haben die Daten mit allen Erweiterungen gemäss dem Ilistaler Modell geschickt. XTF 2.4 enthält keine Alias-Tabelle mehr. Darum muss NatTourSys aus den Modellen wissen, dass eine IhBBergbahn eine Bergbahn ist. So kann es die gemeinsamen Eigenschaften lesen und die zusätzlichen Angaben übergehen.
 
 [.small]
 <<_erben_wird_mode>> erläutert näher, wofür Erweiterungen nützlich sind. <<_die_ilistaler_daten_unterwegs>> befasst sich mit den Details des Datentransfers.

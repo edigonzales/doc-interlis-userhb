@@ -8,8 +8,8 @@ Es wird empfohlen, das Beispiel-Datenmodell nur grob zu überfliegen und dann <<
 
 [source, interlis]
 ----
-!! Das nachfolgende Modell ist in der Version 2.3 von INTERLIS geschrieben.
-INTERLIS 2.3;
+!! Das nachfolgende Modell ist in der Version 2.4 von INTERLIS geschrieben.
+INTERLIS 2.4;
 
 !! Das nationale Grundlagen-Modell umfasst keine Daten, sondern definiert
 !! lediglich einige Typen und Einheiten, damit sich andere Modelle darauf
@@ -99,7 +99,7 @@ Das Modell für Gebäudeadressen wird nicht abgedruckt, denn es würde mehrere S
 
 [source, interlis]
 ----
-INTERLIS 2.3; <1>
+INTERLIS 2.4; <1>
 MODEL Adressen AT "http://www.interlis.ch/models/ahland"
   VERSION "2008-01" =
   
@@ -120,7 +120,7 @@ END Adressen.
 
 [source, interlis]
 ----
-INTERLIS 2.3;
+INTERLIS 2.4;
 CONTRACTED MODEL NatTour AT "http://www.interlis.ch/models/ahland"
   VERSION "2008-01" =
 
@@ -273,8 +273,8 @@ CONTRACTED MODEL NatTour AT "http://www.interlis.ch/models/ahland"
     END Verkaufsstelle;
 
     CLASS Saison =
-      Anfang: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
-      Ende: FORMAT INTERLIS.XMLDate "1900-1-1" .. "2299-12-31";
+      Anfang: FORMAT INTERLIS.XMLDate "1900-01-01" .. "2299-12-31";
+      Ende: FORMAT INTERLIS.XMLDate "1900-01-01" .. "2299-12-31";
     END Saison;
 
     ASSOCIATION Verkauf = <14>
@@ -311,15 +311,15 @@ END NatTour.
 
 [source, interlis]
 ----
-INTERLIS 2.3;
+INTERLIS 2.4;
 CONTRACTED MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
   VERSION "2008-01" =
 
 !! Um dieses Modell zu implementieren, muss ein Programmpaket <1>
 !! die Funktion AhlandToWGS84 unterstuetzen. Dies kann nicht
 !! einfach vorausgesetzt werden, sondern ist vertraglich mit
-!! dem Hersteller zu vereinbaren. Die Notwendigkeit eines solchen
-!! Kontrakts wird mit CONTRACTED angemerkt.
+!! dem Hersteller zu vereinbaren. Das Schluesselwort CONTRACTED
+!! hat in INTERLIS 2.4 keine Wirkung mehr.
 
   IMPORTS UNQUALIFIED INTERLIS;
   IMPORTS Units, CoordSys, Ahland, Adressen, NatTour;

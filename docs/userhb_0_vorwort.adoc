@@ -1,7 +1,7 @@
 [preface]
 == Modellieren raumbezogener Daten
 
-Eine Einführung unter Berücksichtigung von UML und INTERLIS (auf INTERLIS 2.3 angepasste und ergänzte Ausgabe)
+Eine Einführung unter Berücksichtigung von UML und INTERLIS (auf INTERLIS 2.4 angepasste und ergänzte Ausgabe)
 
 _Herausgeber:_ Koordination, Geo-Information und Services (KOGIS) c/o swisstopo, Bundesamt für Landestopografie Seftigenstrasse 264, CH – 3084 Wabern, www.kogis.ch
 
