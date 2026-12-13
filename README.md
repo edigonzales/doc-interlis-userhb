@@ -48,3 +48,9 @@ Die Prüfung vergleicht die abgedruckten Werte, Attribute und Reihenfolge
 mit dem Datensatz. Sie vergleicht auch X und Y der 3D-Stationen mit der
 2D-Linie und testet einen abweichenden Endpunkt. Die vollständige
 Gleichheit der Punkte einschliesslich Höhe bleibt ungeprüft.
+
+## Arbeitsunterlagen zur Migration
+
+Unter [spec/](spec/README.md) stehen die [14 Befunde](spec/P1-BEFUNDE.md),
+die [Forumsentwürfe](spec/P1-FORUM.md) und der separate
+[Compilervergleich](spec/tests/README.md). Biblios publiziert nur das Handbuch unter `docs/`.
