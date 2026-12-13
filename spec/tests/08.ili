@@ -1,0 +1,16 @@
+INTERLIS 2.4;
+MODEL Probe AT "https://example.org" VERSION "1" =
+  IMPORTS UNQUALIFIED INTERLIS;
+  STRUCTURE Zeitdauer (ABSTRACT) =
+  END Zeitdauer;
+  STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
+    Minuten: 0 .. 9999 [min];
+    CONTINUOUS SUBDIVISION Sekunden: 0.00 .. 59.99 CIRCULAR [s];
+  END ZeitdauerInMinuten;
+  TOPIC T =
+    DOMAIN ZeitdauerinMinSec = FORMAT BASED ON ZeitdauerInMinuten ( Minuten ":" Sekunden );
+    CLASS Rennzeit =
+      Laufzeit: FORMAT ZeitdauerinMinSec "0:30.00" .. "3:30.00";
+    END Rennzeit;
+  END T;
+END Probe.

@@ -1,0 +1,18 @@
+INTERLIS 2.4;
+CONTRACTED MODEL Probe AT "https://example.org" VERSION "1" =
+  IMPORTS Units;
+  UNIT Taler EXTENDS INTERLIS.MONEY;
+  DOMAIN Punkt = COORD 0.00 .. 100.00 [INTERLIS.m], 0.00 .. 100.00 [INTERLIS.m];
+  FUNCTION Multiply (A: NUMERIC; B: NUMERIC): NUMERIC;
+  TOPIC T =
+    CLASS Verkauf =
+      Name: TEXT*100;
+      Weg: POLYLINE WITH (STRAIGHTS) VERTEX Punkt;
+      Gebiet: SURFACE WITH (STRAIGHTS) VERTEX Punkt WITHOUT OVERLAPS > 0.01;
+      Distanz: 0.00 .. 1000.00 [INTERLIS.m];
+      Anzahl: 1 .. 100;
+      Preis: 0.00 .. 999.99 [Taler];
+      Betrag: 0.00 .. 99999.99 [Taler] := Multiply(Anzahl, Preis);
+    END Verkauf;
+  END T;
+END Probe.

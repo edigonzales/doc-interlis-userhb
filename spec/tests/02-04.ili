@@ -1,0 +1,19 @@
+INTERLIS 2.4;
+CONTRACTED MODEL Probe AT "https://example.org" VERSION "1" =
+  DOMAIN
+    K2 = COORD 0 .. 100, 0 .. 100;
+    K3 = COORD 0 .. 100, 0 .. 100, 0 .. 100;
+    Linie = POLYLINE WITH (STRAIGHTS) VERTEX K2;
+  FUNCTION Transform (P: K2): K3;
+
+  TOPIC T =
+    CLASS Bahn =
+      Lage: K3;
+      Verlauf: Linie;
+    END Bahn;
+    VIEW Endpunkt INSPECTION OF Trassee ~ Bahn -> Verlauf;
+    = MANDATORY CONSTRAINT
+      Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT -> Lage;
+    END Endpunkt;
+  END T;
+END Probe.

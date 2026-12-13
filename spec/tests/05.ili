@@ -1,0 +1,52 @@
+INTERLIS 2.4;
+MODEL NatTour AT "https://example.org" VERSION "1" =
+  DOMAIN Punkt = COORD 0.00 .. 100.00, 0.00 .. 100.00;
+  TOPIC Bergbahnen =
+    CLASS Bergbahn =
+      LageTalstation: Punkt;
+      LageBergstation: Punkt;
+    END Bergbahn;
+  END Bergbahnen;
+  TOPIC Billette =
+    DEPENDS ON Bergbahnen;
+    CLASS Tarifbereich (ABSTRACT) =
+    END Tarifbereich;
+    CLASS TarifbereichExplizit EXTENDS Tarifbereich =
+    END TarifbereichExplizit;
+    CLASS Billettart =
+    END Billettart;
+    ASSOCIATION =
+      Tarifbereich -- {1} Tarifbereich;
+      Billettart -- {*} Billettart;
+    END;
+    ASSOCIATION Gueltigkeit (ABSTRACT) =
+      Bergbahn (EXTERNAL) -- {*} NatTour.Bergbahnen.Bergbahn;
+      Tarifbereich -- {*} Tarifbereich;
+    END Gueltigkeit;
+    ASSOCIATION GueltigkeitExplizit EXTENDS Gueltigkeit =
+      Tarifbereich (EXTENDED) -- TarifbereichExplizit;
+    END GueltigkeitExplizit;
+  END Billette;
+END NatTour.
+
+CONTRACTED MODEL IlisTour AT "https://example.org" VERSION "1" =
+  IMPORTS NatTour;
+  DOMAIN Gebiet = SURFACE WITH (STRAIGHTS) VERTEX NatTour.Punkt WITHOUT OVERLAPS > 0.01;
+  FUNCTION InSurface (Lage: NatTour.Punkt; Gegend: Gebiet): BOOLEAN;
+  TOPIC IhBBergbahnen EXTENDS NatTour.Bergbahnen =
+    CLASS TarifbereichInGegend EXTENDS NatTour.Billette.Tarifbereich =
+      Gegend: Gebiet;
+    END TarifbereichInGegend;
+    VIEW BergbahnenInGegend
+      JOIN OF Bb ~ NatTour.Bergbahnen.Bergbahn, T ~ TarifbereichInGegend;
+      WHERE InSurface(Bb -> LageTalstation, T -> Gegend)
+        AND InSurface(Bb -> LageBergstation, T -> Gegend);
+    =
+    END BergbahnenInGegend;
+    ASSOCIATION GueltigkeitInGegend EXTENDS NatTour.Billette.Gueltigkeit
+      DERIVED FROM BiG ~ BergbahnenInGegend =
+      Bergbahn (EXTENDED) -- Bergbahn := BiG -> Bb;
+      Tarifbereich (EXTENDED) -- TarifbereichInGegend := BiG -> T;
+    END GueltigkeitInGegend;
+  END IhBBergbahnen;
+END IlisTour.

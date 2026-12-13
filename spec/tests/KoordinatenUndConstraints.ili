@@ -1,0 +1,43 @@
+INTERLIS 2.4;
+
+!! Minimaler Kontext fuer die Lehrbeispiele aus Kapitel 4.2 und 6.14.
+MODEL KoordinatenUndConstraints AT "https://www.interlis.ch"
+  VERSION "2026-12-05" =
+
+  DOMAIN
+    LandesKoord = COORD 0.00 .. 100.00, 0.00 .. 100.00;
+    LandesKoord3 EXTENDS LandesKoord =
+      COORD 0.00 .. 100.00, 0.00 .. 100.00, 0.00 .. 100.00;
+    Trassee = POLYLINE WITH (STRAIGHTS) VERTEX LandesKoord3;
+
+  TOPIC National =
+    CLASS Bergbahn =
+      LageTalstation: LandesKoord;
+      LageBergstation: LandesKoord;
+    END Bergbahn;
+  END National;
+
+  TOPIC Ilistal EXTENDS National =
+    CLASS Bergbahn (EXTENDED) =
+      LageTalstation (EXTENDED): LandesKoord3;
+      LageBergstation (EXTENDED): LandesKoord3;
+      Trasseeverlauf: Trassee;
+    END Bergbahn;
+
+    CLASS Mast =
+      Lage: LandesKoord3;
+    END Mast;
+
+    CLASS BodenunabhaengigeBahn EXTENDS Bergbahn =
+      EXISTENCE CONSTRAINT
+        Trasseeverlauf REQUIRED IN
+          Mast:Lage OR
+          Bergbahn:LageTalstation OR
+          Bergbahn:LageBergstation;
+    END BodenunabhaengigeBahn;
+
+    CLASS Skilift EXTENDS BodenunabhaengigeBahn =
+    END Skilift;
+  END Ilistal;
+
+END KoordinatenUndConstraints.
