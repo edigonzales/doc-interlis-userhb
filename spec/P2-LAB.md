@@ -1,5 +1,18 @@
 # P2 · INTERLIS Lab im Lesefluss
 
+## Umsetzung vom 28. Dezember 2026
+
+Die [lokale Vorschau](../README.md) führt die beiden Experimente mit dem echten
+WASM-Compiler aus. Der folgende Entwurf bleibt als Planungsstand erhalten.
+Bei der Umsetzung haben sich diese Punkte konkretisiert.
+
+- Die eingebundenen Kapitel verwenden das Attribut `thoth-lab` für die interaktive HTML-Ausgabe. Die Module werden nur auf Seiten mit Lab eingebunden. Die fünf freien Übungen verwenden das Makro in ihren einzelnen Quelldateien.
+- [prepare-labs.py](../scripts/prepare-labs.py) packt die Varianten, den eindeutigen Ersetzungstext, die Anzeige und alle Quellen in je eine JSON-Datei. Das Portal braucht zur Laufzeit keinen Zugriff auf andere Repositories. Der Ausschnitt für Bergbahnen endet vor dem Topic Billette. Beide Rollenvarianten prüfen nur das Modell.
+- Für das Pflichtfeld in Übung 2 fehlt in der getesteten Projektion eine eindeutige Typangabe zur Pflicht. Eine isolierte Unterklasse versucht deshalb, Name optional zu verfeinern. Nur die spezifische Ablehnung der Lockerung am eingefügten Attribut bestätigt das Lernziel. Der Entwurf der lernenden Person bleibt unverändert.
+- Die Browserprobe in `interlis-lab-web-component/scripts/browser.cjs` prüft die Experimente, schnelle Wechsel, blockiertes WASM mit erneutem Versuch, die Lesefassung ohne JavaScript und die fünf Übungen mit je drei Eingaben. Sie lief lokal in Chromium gegen die gerenderten Seiten. PDF und DOCX wurden gebaut. Eine unabhängige redaktionelle Abnahme steht aus.
+
+## Ursprünglicher Entwurf
+
 Planungsstand 28. Dezember 2026, nach P1.1. Die [Bedienprobe](P2-Tramlinie.html) lässt sich lokal im Browser öffnen. Sie zeigt die drei vorab geprüften Fälle aus Kapitel 5.2. Die Anbindung an den Compiler gehört zur Umsetzung.
 
 ## Was die Leserinnen und Leser erleben sollen

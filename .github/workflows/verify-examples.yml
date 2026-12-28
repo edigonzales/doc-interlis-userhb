@@ -31,6 +31,8 @@ jobs:
           chmod +x compiler/cli/bin/interlis-compiler
           unzip -q ili2c-5.6.9.zip -d ili2c
           unzip -q ilivalidator-1.15.0.zip -d ilivalidator
+      - name: Lab-Quellen mit dem Handbuch abgleichen
+        run: python3 scripts/prepare-labs.py "$RUNNER_TEMP/interlis/refhb24" --check
       - name: Lehrbeispiele und Modelle mit interlis-java prüfen
         run: |
           INTERLIS_COMPILER="$RUNNER_TEMP/interlis/compiler/cli/bin/interlis-compiler" \

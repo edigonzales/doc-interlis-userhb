@@ -306,6 +306,12 @@ END NatTour.
 <13> Beziehungsklassen, siehe xref:_beziehungen_mit_attributen[xrefstyle=short]
 <14> Mehrgliedrige Beziehungsklassen, siehe xref:_mehrgliedrige_beziehungen[xrefstyle=short]
 
+ifdef::thoth-lab[]
+++++
+<interlis-lab src="labs/bergbahnen/lab.json" label="Ausprobieren · Betreiberinnen im Ausschnitt Bergbahnen"></interlis-lab>
+++++
+endif::[]
+
 
 ==== IlisTour.ili – Das Ilistaler Tourismus-Modell
 

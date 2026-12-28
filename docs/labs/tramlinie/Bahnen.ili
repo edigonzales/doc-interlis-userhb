@@ -1,0 +1,12 @@
+INTERLIS 2.4;
+MODEL Bahnen AT "https://example.org" VERSION "1" =
+  TOPIC Netz =
+    CLASS Bahn =
+      Name: TEXT*100;
+    END Bahn;
+
+    CLASS Tramlinie EXTENDS Bahn =
+      Name (EXTENDED): TEXT*5;
+    END Tramlinie;
+  END Netz;
+END Bahnen.
