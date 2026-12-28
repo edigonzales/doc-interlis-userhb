@@ -85,6 +85,8 @@ In der Grafik wird die minimale und maximale Zahl der zulässigen anderen Objekt
 [#fig5]
 image::userhb_fig5.png[]
 
+web-component::interlis-cardinality[]
+
 ==== Bergbahnen, Bahngesellschaften und Abonnements haben Eigenschaften
 
 Selbstverständlich ist es für die geplante Anwendung nötig, dass eine Bergbahn, eine Bahngesellschaft, usw. detaillierter beschrieben wird. Eine Gesellschaft wird einen Namen und (bei Bahnen typisch) eine Kurzbezeichnung haben (z.B. Ilishornbahnen, IhB).
