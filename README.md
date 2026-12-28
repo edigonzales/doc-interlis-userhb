@@ -9,10 +9,10 @@ Benötigt werden Java 25, Python 3 und die INTERLIS-2.4-Standardmodelle
 `Units.ili` und `CoordSys.ili` von
 [models.interlis.ch](https://models.interlis.ch/refhb24/).
 
-Mit dem [interlis-java-Compiler](https://github.com/edigonzales/interlis-java) läuft die Prüfung so.
+Mit dem [INTERLIS Compiler](https://github.com/edigonzales/interlis-compiler) läuft die Prüfung so.
 
 ```sh
-INTERLIS_COMPILER=/pfad/zum/compiler/cli/bin/interlis-compiler \
+INTERLIS_COMPILER=../interlis-compiler/interlis-compiler-cli/build/install/interlis-compiler/bin/interlis-compiler \
 STANDARD_MODELS24=/pfad/zu/refhb24 \
 ./scripts/verify-examples.sh
 ```
@@ -24,9 +24,10 @@ Anmerkungsnummern. Die Prüfung vergleicht den Abdruck und kompiliert die
 Modelle mit ihren Abhängigkeiten sowie als Gesamtbestand.
 
 **Der Modellverbund ist nicht freigegeben.** Ahland und Adressen bestehen.
-Bei NatTour und IlisTour bleiben wie unter 2.3 unter anderem die
-Kardinalität von Dauer, der Ergebnistyp von Multiply und die Verfeinerung
-der Stationskoordinaten offen. Die Prüfung endet mit Fehlerstatus.
+Seit P1.1 bleibt die Pflichtangabe bei `Dauer` erhalten. Mit interlis-compiler
+`9b96c4ee` scheitert NatTour noch am Ergebnistyp von Multiply. In IlisTour
+kommen acht Diagnosen zu Koordinaten und Vererbung hinzu. Die Gesamtprüfung
+endet mit Fehlerstatus.
 
 Für den separaten Vergleich mit ili2c und ilivalidator gilt folgender Aufruf.
 
@@ -37,8 +38,13 @@ STANDARD_MODELS24=/pfad/zu/refhb24 \
 ./scripts/verify-examples.sh
 ```
 
-ili2c 5.6.9 bricht bei Dauer ab. Damit kann ilivalidator 1.15.0 weder
+ili2c 5.6.9 akzeptiert NatTour. In IlisTour scheitert die Verfeinerung
+der beiden Stationskoordinaten. Damit kann ilivalidator 1.15.0 weder
 den Transfer noch den Negativtest zur Bahnart abschliessend prüfen.
+
+**Hinweis zu Daten aus früheren Fassungen** · In NatTour heisst der
+Aufzählwert jetzt `Luftseilbahn` statt `Lufseilbahn`. Bei der Übernahme
+betroffener Daten muss der Wert angepasst werden.
 
 Die XML-Beispiele in 4.3 und 8.2 sind Ausschnitte. Der technische Datensatz
 unter `examples/xtf24` ergänzt die Betreiberin mit ihrer Bahngesellschaft
@@ -52,5 +58,5 @@ Gleichheit der Punkte einschliesslich Höhe bleibt ungeprüft.
 ## Arbeitsunterlagen zur Migration
 
 Unter [spec/](spec/README.md) stehen die [14 Befunde](spec/P1-BEFUNDE.md),
-die [Forumsentwürfe](spec/P1-FORUM.md) und der separate
+die [Forumsdiskussionen und Entwürfe](spec/P1-FORUM.md) und der separate
 [Compilervergleich](spec/tests/README.md). Biblios publiziert nur das Handbuch unter `docs/`.

@@ -2,6 +2,8 @@
 
 Am 13. Dezember 2026 mit Java 25, interlis-java 0.2.0-SNAPSHOT (ed7a729, Build 49) und ili2c 5.6.9 (bf16026) ausgeführt. Referenz ist der Handbuchstand 0ce5fcb. Der [Workflow](../../.github/workflows/verify-examples.yml) nennt Bezugsquellen und Prüfsummen. Units für 2.3 liegt im Verzeichnis standard der ili2c-Distribution. Für 2.4 dient [Units.ili](https://models.interlis.ch/refhb24/Units.ili).
 
+Am 28. Dezember 2026 für P1.1 (`756d192`) mit interlis-compiler `9b96c4ee` und ili2c 5.6.9 wiederholt. Die 52 Vorlagen sind bytegleich mit den generierten Vorlagen aus `c4b64f1`. Alle 208 Aufrufe lieferten das bisherige Annahme- bzw. Ablehnungsmuster. Die Tabellenüberschrift interlis-java bezeichnet den früheren Projektnamen.
+
 ## Lokal wiederholen
 
 Mit Python 3.9 oder neuer im Projektverzeichnis ausführen. Die vier Pfade an die Installation anpassen.
@@ -14,7 +16,7 @@ STANDARD_MODELS24=/pfad/refhb24 \
 python3 spec/tests/run.py
 ```
 
-[run.py](run.py) erzeugt je 52 vollständige Modelle für 2.3 und 2.4 in einem temporären Verzeichnis. Es verwendet [Koordinaten](02-04.ili), [Tarifbereiche](05.ili), [Funktionen](06.ili), [Rennzeiten](08.ili), die [frühere kombinierte Probe](KoordinatenUndConstraints.ili) und kleine eingebettete Modelle. Für 9 und 10 werden die Originalblöcke aus den Kapiteln 6.14 und 6.17 mit Hilfsdefinitionen ergänzt. Geänderte Kapitel können daher das Ergebnis ändern. Für den historischen Vergleich den Inhalt von 0ce5fcb heranziehen.
+[run.py](run.py) erzeugt je 52 vollständige Modelle für 2.3 und 2.4 in einem temporären Verzeichnis. Es verwendet [Koordinaten](02-04.ili), [Tarifbereiche](05.ili), [Funktionen](06.ili), [Rennzeiten](08.ili), die [frühere kombinierte Probe](KoordinatenUndConstraints.ili) und kleine eingebettete Modelle. Für 9 und 10 werden die Originalblöcke aus den Kapiteln 6.14 und 6.17 mit Hilfsdefinitionen ergänzt. Seit P1.1 sind bei 09b und 10 die korrigierten Blöcke die Positivproben. Der Generator stellt die ursprünglichen Fehler gezielt wieder her. Für den historischen Vergleich von Prüfskript und Kapiteln dient `c4b64f1`.
 
 Die Ausgabe enthält Sprachversion, Fall, Werkzeug und Exitcode, bei Ablehnung die Diagnose. Ein erfolgreicher Skriptlauf bedeutet, dass der Vergleich durchgelaufen ist. Einzelne Ablehnungen sind beabsichtigt. Keine CI-Freigabe, keine Auswertung von Transferdaten. Die Proben für 11, 12a, 13 und 14 sind redaktionelle oder Transferfragen und werden in den [Befunden](../P1-BEFUNDE.md) behandelt.
 
