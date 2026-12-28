@@ -13,3 +13,7 @@ Biblios liest nur `docs/`. Die Proben sind unabhängig von den [Handbuchbeispiel
 ## P2 · INTERLIS Lab
 
 Der [Umsetzungsplan](P2-LAB.md) beschreibt den neuen Einstieg in Kapitel 5.2, die fünf Übungen und die technische Integration. Die [Bedienprobe](P2-Tramlinie.html) zeigt die vorgesehenen Zustände ohne Compiler.
+
+## P2.1 · Generische Web Components
+
+Der [Architektur- und Umsetzungsplan](P2-WEB-COMPONENTS.md) trennt die Publikation mit Thoth vom Lab und der gemeinsamen WASM-Laufzeit.
