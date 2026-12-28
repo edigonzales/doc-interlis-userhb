@@ -20,4 +20,4 @@ Der [Architektur- und Umsetzungsplan](P2-WEB-COMPONENTS.md) trennt die Publikati
 
 ## P3 · Interaktive Pilotkapitel
 
-Der [Plan für drei Pilotkapitel](P3-PILOTKAPITEL.md) beschreibt die Versuche zu Kardinalitäten, Vererbung und Konsistenzbedingungen sowie deren Abnahme.
+Der [Umsetzungs- und Prüfbericht für drei Pilotkapitel](P3-PILOTKAPITEL.md) beschreibt die Versuche zu Kardinalitäten, Vererbung und Konsistenzbedingungen sowie deren Abnahme.

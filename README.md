@@ -61,13 +61,14 @@ Unter [spec/](spec/README.md) stehen die [14 Befunde](spec/P1-BEFUNDE.md),
 die [Forumsdiskussionen und Entwürfe](spec/P1-FORUM.md) und der separate
 [Compilervergleich](spec/tests/README.md). Biblios publiziert nur das Handbuch unter `docs/`.
 
-## P2 · Im Browser ausprobieren
+## P3 · Im Browser ausprobieren
 
-In Kapitel 5.2 lässt sich die Namenslänge einer Tramlinie ändern, in 4.2 die
-Kardinalität der Betreiberin. Die interaktiven Elemente sind optional. Über «Klassen anzeigen»
-lässt sich in 5.2 die Vererbung des ursprünglichen Tramlinienmodells betrachten.
-Diagramm und Lab teilen sich einen Compiler im Browser. Die Änderung der
-Namenslänge im Lab betrifft nur das Experiment.
+In Kapitel 2.2 lassen sich die Verbindungen zwischen Bergbahnen und Gesellschaften
+ändern. Kapitel 4.2 zeigt die zugehörigen Rollen im Modell. In Kapitel 5.2
+passt sich das Klassendiagramm der gewählten Namenslänge an. In Kapitel 6.14
+lassen sich die beiden Aussagen der Windbedingung einzeln nachvollziehen.
+Die Versuche in 2.2 und 6.14 funktionieren auch ohne WASM. Der Buchtext bleibt
+ohne JavaScript lesbar.
 
 Für die Vorschau mit benachbarten Checkouts und Java 25 einmal die Abhängigkeiten
 vorbereiten. Nach Änderungen am Lab oder Dienst den dritten Befehl wiederholen.
@@ -80,7 +81,7 @@ vorbereiten. Nach Änderungen am Lab oder Dienst den dritten Befehl wiederholen.
 ```
 
 [Handbuch 2.4](http://localhost:8091/userhb/ili24/) ·
-[P2.1 und Prüfstand](spec/P2-WEB-COMPONENTS.md)
+[P3 und Prüfstand](spec/P3-PILOTKAPITEL.md)
 
 Die fünf Editorübungen liegen separat in learn_interlis_guru. Mit
 `../learn_interlis_guru/scripts/serve.sh 8092` starten.

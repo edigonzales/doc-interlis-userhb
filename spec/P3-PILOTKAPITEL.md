@@ -1,6 +1,37 @@
 # P3 · Drei interaktive Kapitel im Ilistal
 
-**Planungsstand auf ili24 nach [P2.1](P2-WEB-COMPONENTS.md) · Noch nicht umgesetzt**
+**Lokal umgesetzt auf ili24 nach [P2.1](P2-WEB-COMPONENTS.md)**
+
+## Prüfstand
+
+Lab 2.1.0, Diagramm 1.1.0 und Runtime 1.0.0 verwenden das bestehende Thoth.
+Das Portal prüft die Buchformel und die Rollenvarianten bei der Vorbereitung.
+Die Browserprobe prüft zusätzlich die beiden Rollen in der Compilerprojektion.
+Das Diagramm erhält die Projektion der jeweiligen Lab-Sitzung über einen
+benannten Slot und ein Ereignis. Für 101 erscheint ausschliesslich die
+Rückmeldung zur abgelehnten Variante.
+
+* Im Lab-Repository mit laufender [Vorschau](../README.md) zuerst
+  `node scripts/pilots.cjs` ausführen. Die Probe prüft beide Fensterbreiten,
+  Tastatureingaben, alle Kombinationen, schnelle Wechsel, zwei getrennte
+  Tramlinienversuche, die Zahl der Kompilierungen, den gemeinsamen Worker,
+  die Lesefassung und die 2.3-Seite.
+* Mit den Lernseiten zusätzlich `node scripts/browser.cjs` ausführen.
+  Die fünf Übungen, das blockierte WASM und der erneute Versuch wurden geprüft.
+  In interlis-web prüft `node components/browser.cjs` den eigenständigen
+  Diagrammmodus und die Wiederherstellung des Workers.
+* Portal, Lernseiten, PDF und DOCX wurden lokal gebaut. Die Druckausgaben
+  enthalten die drei Lehrtexte ohne Makros. Die Browserprobe bestand auch
+  nach Installation aus dem gemeinsamen Archiv der beiden Websites.
+* Für den Abgleich mit `scripts/prepare-labs.py --check` wurden die durch
+  SHA-256 festgelegten Standardmodelle aus dem bisherigen Lab-Paket verwendet.
+  Die lokale Spiegelkopie von CoordSys.ili hatte einen anderen Stand.
+  Alle Beispielmodelle und Lab-Quelldaten blieben unverändert.
+
+Ausstehend sind die didaktische Erprobung durch eine unbeteiligte Person,
+die externe Bereitstellung des Archivs und die entfernte CI. Die Frage zur
+alternativen Windstruktur bleibt offen. Der folgende Plan dokumentiert die
+fachlichen Ziele und Abnahmekriterien.
 
 Die Leserinnen und Leser sollen nach jedem Versuch eine Frage aus dem Buch in eigenen Worten beantworten können. Alle drei Versuche sind freiwillig. Text, Abbildungen und Modellbeispiele bleiben für sich verständlich. Der erste Durchgang umfasst genau einen Versuch je Kapitel.
 
