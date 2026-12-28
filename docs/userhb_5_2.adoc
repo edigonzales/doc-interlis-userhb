@@ -8,11 +8,9 @@ Aber eine Tramlinie mit hundert Buchstaben? Hier reichen fünf Zeichen definitiv
 [#fig27]
 image::userhb_fig27.png[]
 
-ifdef::thoth-lab[]
-++++
-<interlis-lab src="labs/tramlinie/lab.json" label="Ausprobieren · Die Länge des Namens"></interlis-lab>
-++++
-endif::[]
+web-component::interlis-lab[src="labs/tramlinie/lab.json",label="Ausprobieren · Die Länge des Namens"]
+
+web-component::interlis-diagram[src="labs/tramlinie/Bahnen.ili"]
 
 Die präzisierte, verfeinerte Angabe muss mit der übernommenen verträglich sein. Beispielsweise darf die maximal erlaubte Namenslänge bei der Tramlinie nicht länger als bei der allgemeinen Bahn sein.
 

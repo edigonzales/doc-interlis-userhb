@@ -2,6 +2,28 @@
 
 Planungsgrundlage ist der [P2-Stand](P2-LAB.md) mit Handbuch d2b03f0, Lab d4cac8e, Thoth 3bbdd92 und Lernseiten 7da9478. Die folgenden Schnittstellen sind Vorschläge. Die Umstellung erfolgt vor dem Ausbau der Pilotkapitel.
 
+## Umsetzung und Prüfstand
+
+Die Schritte A bis D sind lokal umgesetzt. Für E erzeugt das Portal ein
+prüfsummengesichertes Archiv. Die beiden Websites verwenden dieselbe
+`components.lock.json`. Der Bezug aus einer öffentlichen Paketablage und
+ein unabhängiges Review stehen aus.
+
+* Das Portal erzeugt `web-components.yml` mit `root` und `elements` auf oberster
+  Ebene. Modulpfade enthalten einen Fingerabdruck der Browserdateien.
+* Lab 2.0.0 und Diagramm 1.0.0 importieren bei Bedarf dieselbe Dienst-URL.
+  Der Dienst 1.0.0 nutzt das Compilerprotokoll 3.1. Jede Prüfung öffnet
+  eine eigene, kurzlebige Sitzung. Abbruch verwirft laufende Ergebnisse.
+  Das Diagramm liest die Datei Bahnen.ili aus dem Handbuch.
+* Die isolierte Browserprobe in `interlis-web/components/browser.cjs`
+  zählt Worker und Initialisierungen, prüft gleichnamige Quellen, Abbruch,
+  Entfernen und Wiederherstellung. Die Lab-Probe in `scripts/browser.cjs`
+  prüft die beiden Experimente und fünf Übungen mit dem echten Compiler.
+* Lokal geprüft wurden die Portal- und Lernseiten, ein frischer Aufbau
+  mit dem Archiv, Änderungen an Aufgabe und Modul im Serve-Modus,
+  HTML, PDF, DOCX, Katalog 2 und die Rückkehr zum bisherigen Tramlinienbeispiel.
+  Die ursprüngliche Planung folgt zur Einordnung.
+
 ## Ziel und Zuständigkeiten
 
 Eine Redaktion kann eine neue Komponente einbinden, ohne Thoth zu kompilieren oder zu veröffentlichen. Auf derselben Buchseite können zwei Labs und ein Diagramm jeweils unabhängig arbeiten. Die erste Compileranfrage startet einen Worker. Ein reines Anzeigeelement benötigt keinen Compiler.

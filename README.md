@@ -64,20 +64,23 @@ die [Forumsdiskussionen und Entwürfe](spec/P1-FORUM.md) und der separate
 ## P2 · Im Browser ausprobieren
 
 In Kapitel 5.2 lässt sich die Namenslänge einer Tramlinie ändern, in 4.2 die
-Kardinalität der Betreiberin. Die interaktiven Elemente sind optional. Für
-die erste lokale Vorschau werden die benachbarten Checkouts interlis-web
-(477cd34), interlis-lab-web-component (Lab 1), thoth und docs_interlis_guru
-benötigt. Bei bereits gebautem Biblios mit Lab 1 genügt der letzte Befehl.
+Kardinalität der Betreiberin. Die interaktiven Elemente sind optional. Über «Klassen anzeigen»
+lässt sich in 5.2 die Vererbung des ursprünglichen Tramlinienmodells betrachten.
+Diagramm und Lab teilen sich einen Compiler im Browser. Die Änderung der
+Namenslänge im Lab betrifft nur das Experiment.
+
+Für die Vorschau mit benachbarten Checkouts und Java 25 einmal die Abhängigkeiten
+vorbereiten. Nach Änderungen am Lab oder Dienst den dritten Befehl wiederholen.
 
 ```sh
 (cd ../interlis-web && npm ci --prefix interlis-wasm-teavm && ./gradlew "-PnodeExecutable=$(command -v node)" prepareBrowserHarness)
-(cd ../interlis-lab-web-component && npm ci && npm run build)
-(cd ../thoth && ./gradlew :thoth-biblios:fatJar -PinterlisLabDist=../interlis-lab-web-component/dist)
+(cd ../interlis-lab-web-component && npm ci)
+(cd ../docs_interlis_guru && ./scripts/prepare-local.sh)
 (cd ../docs_interlis_guru && java -Dthoth.work.dir=.thoth/cache-local -jar ../thoth/thoth-biblios/build/libs/*-all.jar serve --config biblios.local.yml --use-local-working-tree --port 8091)
 ```
 
 [Handbuch 2.4](http://localhost:8091/userhb/ili24/) ·
-[Plan und Prüfstand](spec/P2-LAB.md)
+[P2.1 und Prüfstand](spec/P2-WEB-COMPONENTS.md)
 
 Die fünf Editorübungen liegen separat in learn_interlis_guru. Mit
 `../learn_interlis_guru/scripts/serve.sh 8092` starten.
