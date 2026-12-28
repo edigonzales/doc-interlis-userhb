@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de-CH">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tramlinie · Bedienprobe für Kapitel 5.2</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; background:#faf9f5; color:#192e38; font:17px/1.55 system-ui,sans-serif }
+main { max-width:760px; margin:auto; padding:clamp(18px,5vw,52px) 20px }
+header { display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; padding-bottom:14px; border-bottom:1px solid #c5cfcb; color:#46636a; font-size:14px }
+h1,p.book { font-family:Georgia,serif }
+h1 { font-size:clamp(29px,5vw,42px); line-height:1.16; font-weight:normal; margin:28px 0 14px }
+p.book { font-size:20px; margin:15px 0 }
+figure { margin:24px 0 }
+img { display:block; width:100%; height:auto; border:1px solid #d7deda }
+figcaption,small { display:block; margin-top:9px; font-size:14px; color:#455f66 }
+details { margin:23px 0; background:white; border:1px solid #ccd9d5; border-left:4px solid #006960; border-radius:5px }
+summary { padding:15px 20px; color:#00635d; font-weight:650; cursor:pointer }
+summary:hover { background:#edf6f3 }
+section { padding:6px 20px 18px }
+h2 { margin:0 0 14px; line-height:1.35; font-size:21px }
+fieldset { padding:0; margin:0; border:none; min-width:0 }
+legend { padding:0; font-size:14px; margin-bottom:8px }
+.options { display:flex; gap:7px; flex-wrap:wrap }
+label { cursor:pointer; position:relative }
+input { position:absolute; opacity:0; width:1px; height:1px }
+label span { display:block; border:1px solid #99afa9; border-radius:6px; text-align:center; min-width:72px; padding:8px 16px; font-weight:600; font-variant-numeric:tabular-nums }
+input:checked + span { background:#00635d; color:white; border-color:#00635d }
+input:focus-visible + span,summary:focus-visible { outline:3px solid #1d5db8; outline-offset:3px }
+pre { background:#f1f5f4; margin:16px 0 0; padding:13px 15px; font:15px/1.65 ui-monospace,monospace; white-space:pre-wrap; overflow-wrap:anywhere }
+b { color:#005d63 }
+mark { padding:1px 3px; border-radius:3px; color:#00493f; background:#c6ebdc; font-weight:bold }
+#result { padding:13px 15px; background:#e5f4ed; color:#104e40; font-size:16px }
+#result strong { display:block; margin-bottom:3px }
+#experiment[data-error] :is(mark,#result) { background:#fbece4; color:#8b3614 }
+section details { border:none; margin:12px 0 0; font-size:15px }
+section summary { padding:6px 0 }
+section details pre { margin-top:6px }
+footer { border-top:1px solid #c5cfcb; margin-top:26px; padding-top:12px; font-size:14px; color:#455f66 }
+@media (max-width:480px){main { padding:18px 12px } section {padding:6px 12px 14px} summary {padding:14px 12px} pre {font-size:14px;padding:10px} label span {min-width:60px;padding:8px 12px} }
+</style>
+<main>
+<header><strong>INTERLIS 2.4 · Benutzerhandbuch</strong><span>Entwurf · Kapitel 5.2</span></header>
+<h1>Ererbtes verfeinern</h1>
+<p class="book">Aber eine Tramlinie mit hundert Buchstaben? Hier reichen fünf Zeichen definitiv aus.</p>
+<figure>
+<img src="../docs/images/userhb_fig27.png" alt="Bahn mit Name TEXT*100 und den Unterklassen Bergbahn und Tramlinie. Die Tramlinie verfeinert Name zu TEXT*5.">
+<figcaption>Abb. 27 · Die Tramlinie schränkt die Länge des Namens ein.</figcaption>
+</figure>
+<details id="experiment" open>
+<summary>Ausprobieren · Die Länge des Namens</summary>
+<section>
+<h2>Wie lang darf der Name der Tramlinie sein?</h2>
+<fieldset>
+<legend>Maximale Zeichenzahl der Tramlinie</legend>
+<div class="options">
+<label><input type="radio" name="length" value="5" checked><span>5</span></label>
+<label><input type="radio" name="length" value="100"><span>100</span></label>
+<label><input type="radio" name="length" value="101"><span>101</span></label>
+</div>
+</fieldset>
+<pre><b>Bahn</b>
+  Name: TEXT*100;
+<b>Tramlinie</b>
+  Name (EXTENDED): TEXT*<mark>5</mark>;</pre>
+<div id="result" role="status" aria-atomic="true"><strong>Zulässig · enger gefasst</strong><span>Jeder Name mit höchstens fünf Zeichen passt auch in die Bahn.</span></div>
+<details>
+<summary>Ganzes Modell ansehen</summary>
+<small>Auszug aus Abbildung 27 mit den beiden Klassen des Versuchs und einem Modellrahmen.</small>
+<pre>INTERLIS 2.4;
+MODEL Bahnen AT "https://example.org"
+  VERSION "1" =
+  TOPIC Netz =
+    CLASS Bahn =
+      Name: TEXT*100;
+    END Bahn;
+
+    CLASS Tramlinie EXTENDS Bahn =
+      Name (EXTENDED): TEXT*<mark>5</mark>;
+    END Tramlinie;
+  END Netz;
+END Bahnen.</pre>
+</details>
+</section>
+</details>
+<p class="book">Die präzisierte, verfeinerte Angabe muss mit der übernommenen verträglich sein. Beispielsweise darf die maximal erlaubte Namenslänge bei der Tramlinie nicht länger als bei der allgemeinen Bahn sein.</p>
+<footer>Bedienprobe für P2 · Gekürzter Buchausschnitt mit drei vorab geprüften Ergebnissen. Hier läuft kein Compiler.</footer>
+</main>
+<script>
+const cases = {
+  5: ['Zulässig · enger gefasst','Jeder Name mit höchstens fünf Zeichen passt auch in die Bahn.'],
+  100: ['Zulässig · gleiche Grenze','Die Tramlinie lässt genau so viele Zeichen zu wie die Bahn. Die Grenze darf gleich bleiben.'],
+  101: ['Unzulässig · Grenze überschritten','Ein Name mit 101 Zeichen würde zur Tramlinie passen, wäre für die Bahn aber ein Zeichen zu lang.']
+};
+function update() {
+  const value = document.querySelector('input:checked').value;
+  document.querySelectorAll('mark').forEach(element => element.textContent = value);
+  document.querySelector('#experiment').toggleAttribute('data-error', value === '101');
+  const [title, explanation] = cases[value];
+  document.querySelector('#result strong').textContent = title;
+  document.querySelector('#result span').textContent = explanation;
+}
+document.querySelector('fieldset').addEventListener('change', update);
+update();
+</script>
+</html>
