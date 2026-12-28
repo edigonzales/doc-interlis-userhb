@@ -94,7 +94,7 @@ Zeitdauern gibt es nicht nur für Billette. Die Ilistaler veranstalten jeden Fre
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
-  Minuten: 0 .. 9999.99 [min];
+  Minuten: 0 .. 9999 [min];
   Sekunden: 0.00 .. 59.99 [s];
 END ZeitdauerInMinuten;
 ----
@@ -104,8 +104,8 @@ Damit der Zusammenhang zwischen Minuten und Sekunden ausgedrückt werden kann, b
 [source, interlis]
 ----
 STRUCTURE ZeitdauerInMinuten EXTENDS Zeitdauer =
-  Minuten: 0 .. 9999.99 [min];
-  CONTINOUS SUBDIVISION Sekunden: 0.00 .. 59.99 [s];
+  Minuten: 0 .. 9999 [min];
+  CONTINUOUS SUBDIVISION Sekunden: 0.00 .. 59.99 [s];
 END ZeitdauerInMinuten;
 ----
 
@@ -125,7 +125,7 @@ DOMAIN ZeitdauerinMinSec = FORMAT BASED ON ZeitdauerInMinuten
 CLASS Rennzeit =
   Vorname: TEXT*50;
   Name: TEXT*50;
-  Laufzeit: FORMAT ZeitdauerinMinSec "0:30" .. "3:30";
+  Laufzeit: FORMAT ZeitdauerinMinSec "0:30.00" .. "3:30.00";
 END Rennzeit;
 ----
 

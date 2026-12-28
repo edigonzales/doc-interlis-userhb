@@ -7,7 +7,7 @@ Wir erinnern uns, dass die Ilishornbahnen für die einzelnen Bergbahnen jeweils 
 [source, interlis]
 ----
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [oC];
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
   Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
   Wartezeit: ZeitdauerInMinuten;
@@ -29,7 +29,7 @@ Eine Konsistenzbedingung wird in der Regel mit einer Formel beschrieben, deren A
 [source, interlis]
 ----
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [oC];
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
   Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
   Wartezeit: ZeitdauerInMinuten;
@@ -48,10 +48,10 @@ Windet es, sind zwingend Windrichtung und Windgeschwindigkeit vorhanden.
 STRUCTURE Windangabe =
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
   Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
-END Wind;
+END Windangabe;
 
 CLASS Zustandsmeldung =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [oC];
   Wind: Windangabe;
   Wartezeit: ZeitdauerInMinuten;
   Erfasst: MANDATORY ZeitpunktMEZ;

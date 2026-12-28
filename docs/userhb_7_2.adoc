@@ -26,24 +26,24 @@ Die eigentliche Leistung der Funktion wird nur als Erläuterung zwischen !! ange
 
 [source, interlis]
 ----
-CONTRACTED MODEL IlisTour AT http://www.interlis.ch/models/ahland
+CONTRACTED MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
   VERSION "2008-01" =
   ... 
-END IlisTour;
+END IlisTour.
 ----
 
 Will man die Anzahl der Funktionen möglichst gering halten, müssen sie möglichst allgemein formuliert werden. Zum Beispiel könnte statt TALERToEUR eine allgemein verwendbare Funktion für die Division definiert werden.
 
 [source, interlis]
 ----
-FUNCTION Division (Dividend: NUMERIC, Divisor: NUMERIC): NUMERIC;
+FUNCTION Division (Dividend: NUMERIC; Divisor: NUMERIC): NUMERIC;
 ----
 
 Allerdings vergibt man sich dabei auch wieder Kontrollmöglichkeiten, denn es besteht keine Gewissheit, dass die erste Angabe ein Betrag in der Landeswährung ist. Mit der nachfolgenden Form ist dies hingegen gewährleistet.
 
 [source, interlis]
 ----
-FUNCTION ToCurrency (Taler: NUMERIC [Ahland.Taler],
+FUNCTION ToCurrency (Taler: NUMERIC [Ahland.Taler];
                      Wechselkurs: NUMERIC [Ahland.Taler]):
                     NUMERIC [MONEY];
 ----

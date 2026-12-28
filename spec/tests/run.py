@@ -104,8 +104,9 @@ REFSYSTEM BASKET TimeSystems ~ INTERLIS.TIMESYSTEMS
     chapter = (HERE.parents[1] / "docs/userhb_6_14.adoc").read_text(encoding="utf-8")
     blocks = re.findall(r'\[source, interlis\]\n----\n(.*?)\n----', chapter, re.S)
     wind = next(b for b in blocks if b.startswith("STRUCTURE Windangabe")).split("CLASS Zustandsmeldung")[0]
-    yield "09b", model("IMPORTS UNQUALIFIED Units;\n" + wind)
-    yield "09b-ende", model("IMPORTS UNQUALIFIED Units;\n" + replace(wind, "END Wind;", "END Windangabe;"))
+    correct = model("IMPORTS UNQUALIFIED Units;\n" + wind)
+    yield "09b", replace(correct, "END Windangabe;", "END Wind;")
+    yield "09b-ende", correct
     context = """TYPE MODEL Ahland AT "https://example.org" VERSION "1" =
   UNIT Taler EXTENDS INTERLIS.MONEY;
   DOMAIN LandesKoord3 = COORD 0 .. 100, 0 .. 100, 0 .. 100;
@@ -128,11 +129,11 @@ END Ahland.
         "END Bergbahn;\nVIEW Pruefung INSPECTION OF Trassee ~ Bergbahn -> Trasseeverlauf;\n= MANDATORY CONSTRAINT"))
 
     tickets = (HERE.parents[1] / "docs/userhb_6_17.adoc").read_text(encoding="utf-8")
-    ticket = re.search(r'CLASS Billettart =.*?END Bergbahn;', tickets, re.S).group()
+    ticket = re.search(r'STRUCTURE Billettart =.*?END Bergbahn;', tickets, re.S).group()
     example = fragment("STRUCTURE Zeitdauer = END Zeitdauer;\n"
                        "STRUCTURE Bezeichnung = Name: TEXT; END Bezeichnung;\n" + ticket)
-    yield "10", example
-    yield "10-struktur", replace(example, "CLASS Billettart", "STRUCTURE Billettart")
+    yield "10", replace(example, "STRUCTURE Billettart", "CLASS Billettart")
+    yield "10-struktur", example
     syntax = model("FUNCTION Division (Dividend: NUMERIC; Divisor: NUMERIC): NUMERIC;")
     yield "12-kontrolle", syntax
     yield "12b-uri", replace(syntax, '"https://example.org"', 'https://example.org')

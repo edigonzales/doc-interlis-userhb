@@ -7,7 +7,7 @@ Kurz vor der Ilisegg ziehen sich die Leute auf dem Sessellift vom Ilistäli die 
 [source, interlis]
 ----
 CLASS Wetter =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [oC];
   Windrichtung: MANDATORY (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
   Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
 END Wetter;
@@ -33,7 +33,7 @@ Mit Struktur verwandte Begriffe sind: Datentyp, strukturierter Datentyp, ...
 [source, interlis]
 ----
 CLASS Wetter =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [oC];
   Wind: Windangabe;
 END Wetter;
 

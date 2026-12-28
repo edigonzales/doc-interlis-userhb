@@ -72,4 +72,4 @@ Identifikationen mit xAHTOUIHB beginnen sollen, ganz wie es der nationale Touris
 Objektidentifikationen beginnen mit einem Ländercode gemäss ISO 3166 (ch für die Schweiz, fr für Frankreich, etc.) und sechs weiteren Zeichen, die von einer zuständigen, zentralen Stelle eindeutig vergeben werden. Die restlichen acht Zeichen vergibt das Computersystem automatisch.
 
 [.small]
-Anhang D des INTERLIS-Referenzhandbuchs erklärt die Vergabe von Objektidentifkationen.
+Anhang F des INTERLIS-Referenzhandbuchs beschreibt einen Vorschlag für den Aufbau von Objektidentifikationen.

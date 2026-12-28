@@ -14,7 +14,7 @@ In INTERLIS 2 schreibt man zum Beispiel:
 [source, interlis]
 ----
 CLASS Wetter =
-  Temperatur: MANDATORY –50 .. 50 [oC];
+  Temperatur: MANDATORY -50 .. 50 [oC];
   Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
   Windgeschwindigkeit: MANDATORY 0 .. 200 [kmh];
 END Wetter;

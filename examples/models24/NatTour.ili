@@ -60,7 +60,7 @@ CONTRACTED MODEL NatTour AT "http://www.interlis.ch/models/ahland"
       !! Die genaue Art der Bergbahn.
       Art: (Zahnradbahn,
             Standseilbahn, 
-            Lufseilbahn, 
+            Luftseilbahn,
             Skilift, 
             Sessellift, 
             Gondelbahn);
@@ -97,7 +97,7 @@ CONTRACTED MODEL NatTour AT "http://www.interlis.ch/models/ahland"
     !! (fuer Saisonpaesse).
 
     STRUCTURE ZeitdauerImplizit EXTENDS Ahland.ZeitdauerImplizit =
-      Dauer (EXTENDED): (Saison);
+      Dauer (EXTENDED): MANDATORY (Saison);
     END ZeitdauerImplizit;
 
     !! Ein Bereich, in dem eine bestimmte Billettart gueltig

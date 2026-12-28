@@ -112,7 +112,7 @@ Für die Billettkontrolle muss man bei jeder Bergbahn wissen, welche Billettarte
 
 [source, interlis]
 ----
-CLASS Billettart =
+STRUCTURE Billettart =
   Namen: BAG {1..*} OF Bezeichnung;
   Preis: 0.00 .. 5000.00 [Ahland.Taler];
   Gueltigkeitsdauer: Zeitdauer;
