@@ -10,7 +10,7 @@ image::userhb_fig27.png[]
 
 web-component::interlis-lab[src="labs/tramlinie/lab.json",label="Ausprobieren · Die Länge des Namens"]
 
-web-component::interlis-diagram[src="labs/tramlinie/Bahnen.ili"]
+web-component::interlis-diagram[data-mode="projection"]
 
 Die präzisierte, verfeinerte Angabe muss mit der übernommenen verträglich sein. Beispielsweise darf die maximal erlaubte Namenslänge bei der Tramlinie nicht länger als bei der allgemeinen Bahn sein.
 
