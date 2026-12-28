@@ -17,3 +17,7 @@ Der [Umsetzungsplan](P2-LAB.md) beschreibt den neuen Einstieg in Kapitel 5.2, di
 ## P2.1 · Generische Web Components
 
 Der [Architektur- und Umsetzungsplan](P2-WEB-COMPONENTS.md) trennt die Publikation mit Thoth vom Lab und der gemeinsamen WASM-Laufzeit.
+
+## P3 · Interaktive Pilotkapitel
+
+Der [Plan für drei Pilotkapitel](P3-PILOTKAPITEL.md) beschreibt die Versuche zu Kardinalitäten, Vererbung und Konsistenzbedingungen sowie deren Abnahme.
