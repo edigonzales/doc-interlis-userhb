@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="678" height="339" viewBox="0 0 678 339" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="542.4px" height="271.2px" viewBox="0 0 678 339" font-family="Arial, sans-serif" fill="black" text-anchor="middle" stroke-linejoin="round">
   <title>Drei Bergbahnen und zwei Tarifbereiche</title>
   <desc>Beide Stationen der linken Bahn liegen nur im linken Tarifbereich, die der mittleren Bahn in beiden und die der rechten Bahn nur im rechten Tarifbereich.</desc>
   <!-- Die Geometrien zone0, zone1 und bahn0 bis bahn2 auch in Abb. 63 nachführen. -->
   <defs>
-  <path d="M24 144C41 97 165 149 290 101S478 106 453 183C432 235 245 317 168 317C64 317 -6 223 24 144Z" stroke="#275682" stroke-width="2.4" fill="#DCEEFF" stroke-dasharray="8 6" id="zone0" fill-opacity=".52"/>
-  <path d="M257 36C308 18 431 44 543 20S664 45 650 176S627 306 557 298C456 279 267 356 290 269C326 183 174 56 257 36Z" stroke="#137777" stroke-width="2.4" fill="#DEF4F1" stroke-dasharray="8 6" id="zone1" fill-opacity=".52"/>
+  <path d="M24 144C41 97 165 149 290 101S478 106 453 183C432 235 245 317 168 317C64 317 -6 223 24 144Z" stroke="black" stroke-width="2.4" fill="#E0E0E0" stroke-dasharray="8 6" id="zone0" fill-opacity=".52"/>
+  <path d="M257 36C308 18 431 44 543 20S664 45 650 176S627 306 557 298C456 279 267 356 290 269C326 183 174 56 257 36Z" stroke="#333333" stroke-width="2.4" fill="#BBBBBB" stroke-dasharray="8 6" id="zone1" fill-opacity=".52"/>
   <g id="bahn0">
-  <path d="M61 197L123 245L221 255" stroke="#20364B" stroke-width="3.4" fill="none"/>
-  <circle cx="61.00" cy="197.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <circle cx="221.00" cy="255.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  <path d="M61 197L123 245L221 255" stroke="black" stroke-width="3.4" fill="none"/>
+  <circle cx="61.00" cy="197.00" r="6" fill="black" stroke="none" stroke-width="1.6"/>
+  <circle cx="221.00" cy="255.00" r="6" fill="black" stroke="none" stroke-width="1.6"/>
   </g>
   <g id="bahn1">
-  <path d="M326 221Q395 177 367 117" stroke="#20364B" stroke-width="3.4" fill="none"/>
-  <circle cx="326.00" cy="221.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <circle cx="367.00" cy="117.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  <path d="M326 221Q395 177 367 117" stroke="black" stroke-width="3.4" fill="none"/>
+  <circle cx="326.00" cy="221.00" r="6" fill="black" stroke="none" stroke-width="1.6"/>
+  <circle cx="367.00" cy="117.00" r="6" fill="black" stroke="none" stroke-width="1.6"/>
   </g>
   <g id="bahn2">
-  <path d="M535 57C616 74 465 206 600 167" stroke="#20364B" stroke-width="3.4" fill="none"/>
-  <circle cx="535.00" cy="57.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <circle cx="600.00" cy="167.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  <path d="M535 57C616 74 465 206 600 167" stroke="black" stroke-width="3.4" fill="none"/>
+  <circle cx="535.00" cy="57.00" r="6" fill="black" stroke="none" stroke-width="1.6"/>
+  <circle cx="600.00" cy="167.00" r="6" fill="black" stroke="none" stroke-width="1.6"/>
   </g>
   </defs>
   <use href="#zone0"/>

@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="165" viewBox="0 0 450 165" font-family="Arial, sans-serif" font-size="18" fill="#20364B" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="360px" height="132px" viewBox="0 0 450 165" font-family="Arial, sans-serif" font-size="18" fill="black" text-anchor="middle">
   <title>Konvertierung in das INTERLIS-Format</title>
   <desc>Ein Konverter wandelt eine systemspezifische Datei in eine systemneutrale INTERLIS-Datei um.</desc>
-  <path d="M30 5h78l22 22v98h-100Z" fill="white" stroke="#275682" stroke-width="2"/>
-  <path d="M108 5v22h22Z" fill="#F3F8FF" stroke="#275682" stroke-width="2"/>
-  <path d="M318 5h78l22 22v98h-100Z" fill="white" stroke="#275682" stroke-width="2"/>
-  <path d="M396 5v22h22Z" fill="#F3F8FF" stroke="#275682" stroke-width="2"/>
-  <rect x="308" y="65" width="102" height="34" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <path d="M30 5h78l22 22v98h-100Z" fill="white" stroke="black" stroke-width="2"/>
+  <path d="M108 5v22h22Z" fill="#F2F2F2" stroke="black" stroke-width="2"/>
+  <path d="M318 5h78l22 22v98h-100Z" fill="white" stroke="black" stroke-width="2"/>
+  <path d="M396 5v22h22Z" fill="#F2F2F2" stroke="black" stroke-width="2"/>
+  <rect x="308" y="65" width="102" height="34" rx="3" fill="#F2F2F2" stroke="black" stroke-width="1.7"/>
   <text x="359" y="88" font-size="16" font-weight="bold">INTERLIS</text>
   <text x="225" y="56" font-size="18" font-weight="bold">Konverter</text>
-  <path d="M154 72H278V65L298 75L278 85V78H154Z" fill="#0366D6" stroke="#0366D6" stroke-width="1"/>
+  <path d="M154 72H278V65L298 75L278 85V78H154Z" fill="#444444" stroke="#444444" stroke-width="1"/>
   <text x="81" y="154" font-size="18">Systemspezifisch</text>
   <text x="369" y="154" font-size="18">Systemneutral</text>
 </svg>

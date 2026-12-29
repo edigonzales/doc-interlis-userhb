@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="407" height="192" viewBox="0 0 407 192" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+<svg xmlns="http://www.w3.org/2000/svg" width="325.6px" height="153.6px" viewBox="0 0 407 192" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
   <title>Gondelbahn spezialisiert Bergbahn und ist geordnet mit Gondel verbunden. Jede Gondel hat eine Nummer.</title>
-  <g transform="translate(17 4)">
-    <rect width="120" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="60" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  <g transform="translate(27 4)">
+    <rect width="100" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="50" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
   </g>
-  <g transform="translate(4 132)">
-    <rect width="146" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="73" y="24" text-anchor="middle" font-size="17" font-weight="bold">Gondelbahn</text>
+  <g transform="translate(22 132)">
+    <rect width="110" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="55" y="24" text-anchor="middle" font-size="17" font-weight="bold">Gondelbahn</text>
   </g>
-  <path d="M77 40l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
-  <path d="M77 56V132 M150 150H282" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M77 40l-9 16h18Z" stroke="black" stroke-width="1.2" fill="white"/>
+  <path d="M77 56V132 M132 150H282" stroke="black" stroke-width="1.2" fill="none"/>
   <text x="203" y="174" text-anchor="middle" font-size="16">{geordnet}</text>
   <g transform="translate(282 116)">
-    <rect width="120" height="70" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="120" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="120" height="70" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="120" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="60" y="24" text-anchor="middle" font-size="17" font-weight="bold">Gondel</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Nummer</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Nummer</text>
   </g>
 </svg>

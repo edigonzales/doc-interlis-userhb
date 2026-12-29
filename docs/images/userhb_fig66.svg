@@ -1,74 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="724" height="544" viewBox="0 0 724 544" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="579.2px" height="435.2px" viewBox="0 0 724 544" font-family="Arial, sans-serif" fill="black" text-anchor="middle" stroke-linejoin="round">
   <title>Vier Kreisbögen mit gleichem Radius</title>
   <desc>Zwei Kreise mit Radius r schneiden sich in A und B. Der Hilfspunkt H wählt jeweils den kurzen oder langen Bogen eines der beiden Kreise aus.</desc>
   <!-- Pro Gruppe zwei Kreise mit Radius 94. Mittelpunkte (±63, 0), Schnittpunkte (0, ±√(94² − 63²)), alles um −0,22 rad gedreht. -->
-  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="black"/></marker></defs>
   <g transform="translate(181 136)">
-  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="-61.48" cy="13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M-61.48 13.75L-124.38 -56.11" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="-61.48" cy="13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M-61.48 13.75L-124.38 -56.11" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="-81.93" y="-25.18" font-size="17" font-style="italic">r</text>
-  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="61.48" cy="-13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M61.48 -13.75L-1.42 -83.60" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="61.48" cy="-13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M61.48 -13.75L-1.42 -83.60" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="41.03" y="-52.68" font-size="17" font-style="italic">r</text>
-  <path d="M-15.22 -68.08A94 94 0 0 0 15.22 68.08" stroke="#0366D6" stroke-width="3.8" fill="none"/>
-  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <path d="M-15.22 -68.08A94 94 0 0 0 15.22 68.08" stroke="#444444" stroke-width="3.8" fill="none"/>
+  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="-15.22" y="-63.08" font-size="15" font-weight="bold">A</text>
-  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="15.22" y="73.08" font-size="15" font-weight="bold">B</text>
-  <circle cx="-30.25" cy="6.77" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="-30.25" cy="6.77" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="-30.25" y="11.77" font-size="15" font-weight="bold">H</text>
   </g>
   <g transform="translate(543 136)">
-  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="-61.48" cy="13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M-61.48 13.75L-124.38 -56.11" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="-61.48" cy="13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M-61.48 13.75L-124.38 -56.11" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="-81.93" y="-25.18" font-size="17" font-style="italic">r</text>
-  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="61.48" cy="-13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M61.48 -13.75L-1.42 -83.60" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="61.48" cy="-13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M61.48 -13.75L-1.42 -83.60" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="41.03" y="-52.68" font-size="17" font-style="italic">r</text>
-  <path d="M-15.22 -68.08A94 94 0 1 1 15.22 68.08" stroke="#0366D6" stroke-width="3.8" fill="none"/>
-  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <path d="M-15.22 -68.08A94 94 0 1 1 15.22 68.08" stroke="#444444" stroke-width="3.8" fill="none"/>
+  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="-15.22" y="-63.08" font-size="15" font-weight="bold">A</text>
-  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="15.22" y="73.08" font-size="15" font-weight="bold">B</text>
-  <circle cx="153.22" cy="-34.26" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="153.22" cy="-34.26" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="153.22" y="-29.26" font-size="15" font-weight="bold">H</text>
   </g>
   <g transform="translate(181 408)">
-  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="-61.48" cy="13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M-61.48 13.75L-124.38 -56.11" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="-61.48" cy="13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M-61.48 13.75L-124.38 -56.11" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="-81.93" y="-25.18" font-size="17" font-style="italic">r</text>
-  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="61.48" cy="-13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M61.48 -13.75L-1.42 -83.60" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="61.48" cy="-13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M61.48 -13.75L-1.42 -83.60" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="41.03" y="-52.68" font-size="17" font-style="italic">r</text>
-  <path d="M-15.22 -68.08A94 94 0 0 1 15.22 68.08" stroke="#0366D6" stroke-width="3.8" fill="none"/>
-  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <path d="M-15.22 -68.08A94 94 0 0 1 15.22 68.08" stroke="#444444" stroke-width="3.8" fill="none"/>
+  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="-15.22" y="-63.08" font-size="15" font-weight="bold">A</text>
-  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="15.22" y="73.08" font-size="15" font-weight="bold">B</text>
-  <circle cx="30.25" cy="-6.77" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="30.25" cy="-6.77" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="30.25" y="-1.77" font-size="15" font-weight="bold">H</text>
   </g>
   <g transform="translate(543 408)">
-  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="-61.48" cy="13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M-61.48 13.75L-124.38 -56.11" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="-61.48" cy="13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M-61.48 13.75L-124.38 -56.11" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="-81.93" y="-25.18" font-size="17" font-style="italic">r</text>
-  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="61.48" cy="-13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>
-  <path d="M61.48 -13.75L-1.42 -83.60" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <circle cx="61.48" cy="-13.75" r="94" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="61.48" cy="-13.75" r="3.6" fill="black" stroke="none" stroke-width="1.6"/>
+  <path d="M61.48 -13.75L-1.42 -83.60" stroke="black" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
   <text x="41.03" y="-52.68" font-size="17" font-style="italic">r</text>
-  <path d="M-15.22 -68.08A94 94 0 1 0 15.22 68.08" stroke="#0366D6" stroke-width="3.8" fill="none"/>
-  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <path d="M-15.22 -68.08A94 94 0 1 0 15.22 68.08" stroke="#444444" stroke-width="3.8" fill="none"/>
+  <circle cx="-15.22" cy="-68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="-15.22" y="-63.08" font-size="15" font-weight="bold">A</text>
-  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="15.22" cy="68.08" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="15.22" y="73.08" font-size="15" font-weight="bold">B</text>
-  <circle cx="-153.22" cy="34.26" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <circle cx="-153.22" cy="34.26" r="12" fill="white" stroke="black" stroke-width="1.8"/>
   <text x="-153.22" y="39.26" font-size="15" font-weight="bold">H</text>
   </g>
 </svg>

@@ -13,6 +13,7 @@ cd "$(dirname "$0")/../figures"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 java -Djava.awt.headless=true -jar "$jar" -charset UTF-8 -failfast2 -tsvg -nometadata -o "$tmp" [0-9]*.puml
+python3 ../scripts/format-uml.py "$tmp"/*.svg
 for source in [0-9]*.puml; do
     svg=${source%.puml}.svg
     target=../docs/images/userhb_fig$svg

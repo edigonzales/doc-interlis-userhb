@@ -3,16 +3,31 @@ hide circle
 hide empty members
 skinparam shadowing false
 skinparam backgroundColor transparent
-skinparam classBackgroundColor #F3F8FF
-skinparam classBorderColor #275682
-skinparam classBorderThickness 1.5
-skinparam ArrowColor #263E56
-skinparam ArrowThickness 1.5
+skinparam classBackgroundColor white
+skinparam classBorderColor black
+skinparam classBorderThickness 1.2
+skinparam ArrowColor black
+skinparam ArrowThickness 1.2
 skinparam defaultFontName SansSerif
-skinparam defaultFontColor #20364B
+skinparam defaultFontColor black
 skinparam defaultFontSize 17
 skinparam classFontStyle bold
 skinparam classAttributeIconSize 0
-skinparam ArrowFontSize 18
-skinparam nodesep 56
-skinparam ranksep 85
+skinparam ArrowFontSize 16
+skinparam nodesep 78
+skinparam ranksep 95
+skinparam roundCorner 0
+<style>
+classDiagram {
+  class {
+    MinimumWidth 100
+    FontName Monospaced
+    FontSize 15
+    header {
+      FontName SansSerif
+      FontSize 17
+      FontStyle bold
+    }
+  }
+}
+</style>

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="712" height="211" viewBox="0 0 712 211" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+<svg xmlns="http://www.w3.org/2000/svg" width="569.6px" height="168.8px" viewBox="0 0 712 211" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
   <title>Jede Bergbahn hat genau eine Betreiberin. Bahnen und Tarifbereiche sowie Bahngesellschaften und Billettarten stehen in Viele-zu-viele-Beziehungen. Jede Billettart hat einen Tarifbereich.</title>
-  <g transform="translate(266 4)">
-    <rect width="180" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="90" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
+  <g transform="translate(278 4)">
+    <rect width="156" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="78" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
   </g>
-  <path d="M319 40V89H64V155 M393 40V89H650V155 M124 173H283 M429 173H594" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M319 40V89H64V155 M393 40V89H650V155 M114 173H299 M413 173H600" stroke="black" stroke-width="1.2" fill="none"/>
   <text x="248" y="62" text-anchor="middle" font-size="16">Betreiberin</text>
   <text x="331" y="62" text-anchor="middle" font-size="16">1</text>
   <text x="381" y="66" text-anchor="middle" font-size="20">*</text>
@@ -13,17 +13,17 @@
   <text x="77" y="150" text-anchor="middle" font-size="20">*</text>
   <text x="605" y="146" text-anchor="middle" font-size="16">Billettart</text>
   <text x="663" y="150" text-anchor="middle" font-size="20">*</text>
-  <g transform="translate(4 155)">
-    <rect width="120" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="60" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  <g transform="translate(14 155)">
+    <rect width="100" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="50" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
   </g>
-  <g transform="translate(283 155)">
-    <rect width="146" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="73" y="24" text-anchor="middle" font-size="17" font-weight="bold">Tarifbereich</text>
+  <g transform="translate(299 155)">
+    <rect width="114" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="57" y="24" text-anchor="middle" font-size="17" font-weight="bold">Tarifbereich</text>
   </g>
-  <g transform="translate(594 155)">
-    <rect width="112" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="56" y="24" text-anchor="middle" font-size="17" font-weight="bold">Billettart</text>
+  <g transform="translate(600 155)">
+    <rect width="100" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="50" y="24" text-anchor="middle" font-size="17" font-weight="bold">Billettart</text>
   </g>
   <text x="158" y="163" text-anchor="middle" font-size="14">Bergbahn</text>
   <text x="242" y="163" text-anchor="middle" font-size="14">Tarifbereich</text>

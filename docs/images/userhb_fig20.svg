@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="232" height="251" viewBox="0 0 232 251" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+<svg xmlns="http://www.w3.org/2000/svg" width="185.6px" height="200.8px" viewBox="0 0 232 251" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
   <title>Die Sicht Bahnzustand leitet InBetrieb, Betriebsschluss und Wartezeit aus IhBBergbahn ab.</title>
-  <g transform="translate(34 4)">
-    <rect width="164" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="82" y="24" text-anchor="middle" font-size="17" font-weight="bold">IhBBergbahn</text>
+  <g transform="translate(57 4)">
+    <rect width="118" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="59" y="24" text-anchor="middle" font-size="17" font-weight="bold">IhBBergbahn</text>
   </g>
-  <path d="M116 40V116" stroke="#20364B" stroke-width="1.8" fill="none" stroke-dasharray="6 5"/>
-  <path d="M108 55L116 40L124 55" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M116 40V116" stroke="black" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+  <path d="M108 55L116 40L124 55" stroke="black" stroke-width="1.2" fill="none"/>
   <g transform="translate(4 116)">
-    <rect width="224" height="130" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="224" height="52" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="224" height="130" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="224" height="52" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="112" y="18" text-anchor="middle" font-size="13" letter-spacing="1">«SICHT»</text>
   <text x="112" y="40" text-anchor="middle" font-size="17" font-weight="bold">Bahnzustand</text>
-    <text x="9" y="74" font-family="monospace" font-size="15">+InBetrieb: (ja, nein)</text>
-    <text x="9" y="96" font-family="monospace" font-size="15">+Betriebsschluss</text>
-    <text x="9" y="118" font-family="monospace" font-size="15">+Wartezeit</text>
+    <text x="9" y="74" font-family="JetBrains Mono, monospace" font-size="15">+InBetrieb: (ja, nein)</text>
+    <text x="9" y="96" font-family="JetBrains Mono, monospace" font-size="15">+Betriebsschluss</text>
+    <text x="9" y="118" font-family="JetBrains Mono, monospace" font-size="15">+Wartezeit</text>
   </g>
 </svg>

@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="262" viewBox="0 0 620 262" font-family="Arial,sans-serif" font-size="18" fill="#20364b">
+<svg xmlns="http://www.w3.org/2000/svg" width="496px" height="209.6px" viewBox="0 0 620 262" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
 <title>Verfeinerung des Namens in Tramlinie</title>
-<g stroke="#38566e" stroke-width="2" fill="white">
-<path d="M169 160V130H475V160 M310 130V106 M310 86L298 106H322Z"/>
-<path d="M195 10H425V86H195Z M6 160H332V252H6Z M346 160H604V228H346Z"/>
-<path fill="#e9f3ff" d="M195 10H425V46H195Z M6 160H332V196H6Z M346 160H604V196H346Z"/>
+<g stroke="black" stroke-width="1.2" fill="white">
+<path d="M169 160V130H475V160 M310 130V96 M310 80l-9 16h18Z"/>
+<path d="M206 10H414V80H206Z M18 160H320V252H18Z M340 160H610V230H340Z"/>
+<path fill="white" d="M206 10H414V46H206Z M18 160H320V196H18Z M340 160H610V196H340Z"/>
 </g>
-<g text-anchor="middle" font-weight="bold"><text x="310" y="35">Bahn</text><text x="169" y="185">Bergbahn</text><text x="475" y="185">Tramlinie</text></g>
-<g font-family="monospace" font-size="16">
-<text x="208" y="71">+Name: TEXT*100</text><text x="15" y="218">+LageTalstation: LandesKoord</text><text x="15" y="241">+LageBergstation: LandesKoord</text>
-<text x="356" y="218" fill="#0366d6" font-weight="bold">+Name (EXTENDED): TEXT*5</text></g></svg>
+<g text-anchor="middle" font-weight="bold"><text x="310" y="34">Bahn</text><text x="169" y="184">Bergbahn</text><text x="475" y="184">Tramlinie</text></g>
+<g font-family="JetBrains Mono, monospace" font-size="15">
+<text x="215" y="68">+Name: TEXT*100</text><text x="27" y="218">+LageTalstation: LandesKoord</text><text x="27" y="240">+LageBergstation: LandesKoord</text>
+<text x="349" y="218" fill="black" font-weight="bold">+Name (EXTENDED): TEXT*5</text></g></svg>

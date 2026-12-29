@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="584" height="196" viewBox="0 0 584 196" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+<svg xmlns="http://www.w3.org/2000/svg" width="467.2px" height="156.8px" viewBox="0 0 584 196" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
   <title>Die Beziehungsklasse Anteil hält den prozentualen Anteil einer Bahngesellschaft an einer Billettart fest.</title>
   <g transform="translate(222 4)">
-    <rect width="140" height="70" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="140" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="140" height="70" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="140" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="70" y="24" text-anchor="middle" font-size="17" font-weight="bold">Anteil</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Anteil</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Anteil</text>
   </g>
-  <g transform="translate(4 133)">
-    <rect width="180" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="90" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
+  <g transform="translate(16 133)">
+    <rect width="156" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="78" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
   </g>
   <g transform="translate(462 116)">
-    <rect width="118" height="70" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="118" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="118" height="70" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="118" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="59" y="24" text-anchor="middle" font-size="17" font-weight="bold">Billettart</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Preis</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Preis</text>
   </g>
-  <path d="M184 151H462" stroke="#20364B" stroke-width="1.8" fill="none"/>
-  <path d="M292 74V151" stroke="#20364B" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+  <path d="M172 151H462" stroke="black" stroke-width="1.2" fill="none"/>
+  <path d="M292 74V151" stroke="black" stroke-width="1.2" fill="none" stroke-dasharray="7 5"/>
   <text x="197" y="144" text-anchor="middle" font-size="20">*</text>
   <text x="449" y="144" text-anchor="middle" font-size="20">*</text>
   <text x="234" y="174" text-anchor="middle" font-size="16">Beteiligter</text>

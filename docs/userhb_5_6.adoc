@@ -19,7 +19,7 @@ Sollten die Ilistaler also auf ihre Sonderwünsche verzichten? Oder alle Daten d
 
 .Der nationale Tourismusverband ist nicht bereit, sein Modell an die Ilistaler Spezialwünsche anzupassen. Dank der Vererbung können die Ilistaler dennoch ihre Daten erfassen: Ihr Thema `Bergbahnen` übernimmt alles vom nationalen Thema Bergbahnen, erweitert es aber um eine Objektklasse `IhBBergbahn` mit zusätzlichen Eigenschaften.
 [#fig29]
-image::userhb_fig29.svg[Das Thema Bergbahnen von IlisTour erweitert NatTour.Bergbahnen. IhBBergbahn ergänzt Bergbahn um Trasseeverlauf und WandererSchlittler.,pdfwidth=92%]
+image::userhb_fig29.svg[Das Thema Bergbahnen von IlisTour erweitert NatTour.Bergbahnen. IhBBergbahn ergänzt Bergbahn um Trasseeverlauf und WandererSchlittler.]
 
 Dank der Vererbung liess sich der Konflikt auflösen. Die Bahnen werden im Ilistal als `IhBBergbahn` erfasst, inklusive aller Zusätze. Nachdem `IhBBergbahn` eine Unterklasse von `Bergbahn` (gemäss Nationalverband) ist, kann jede `IhBBergbahn` auch als normale Bergbahn gelesen werden. Die Ilistaler können ihre Daten unverändert schicken, wenn das Programm des nationalen Verbands diese Vererbung kennt.
 

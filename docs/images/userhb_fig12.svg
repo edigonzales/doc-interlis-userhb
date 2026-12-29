@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="586" viewBox="0 0 660 586" font-family="Arial, sans-serif" font-size="18" fill="#20364B" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="528px" height="468.8px" viewBox="0 0 660 586" font-family="Source Sans 3, sans-serif" font-size="18" fill="black" text-anchor="middle">
   <title>Abhängigkeiten der Tourismusmodelle</title>
   <desc>IlisTour verwendet NatTour, die nationalen Grundlagen von Ahland und die allgemeinen Grundlagen. NatTour verwendet alle vier Grundlagen. Amtliche Vermessung und Gebäudeadressen verwenden die nationalen und die allgemeinen Grundlagen. Ahland verwendet die allgemeinen Grundlagen.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
-      <path d="M0 0L10 5L0 10Z" fill="#20364B"/>
+      <path d="M0 0L10 5L0 10Z" fill="black"/>
     </marker>
   </defs>
-  <path d="M227 19v-15h42v15Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
-  <rect x="227" y="19" width="206" height="65" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <path d="M227 19v-15h42v15Z" fill="white" stroke="black" stroke-width="1.2"/>
+  <rect x="227" y="19" width="206" height="65" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="330" y="46" font-size="18" font-weight="bold">Allgemeine</text>
   <text x="330" y="69" font-size="18">Grundlagen</text>
-  <path d="M227 148v-15h42v15Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
-  <rect x="227" y="148" width="206" height="65" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <path d="M227 148v-15h42v15Z" fill="white" stroke="black" stroke-width="1.2"/>
+  <rect x="227" y="148" width="206" height="65" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="330" y="175" font-size="18" font-weight="bold">Nationale Grundlagen</text>
   <text x="330" y="198" font-size="18">Ahland</text>
-  <path d="M57 276v-15h42v15Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
-  <rect x="57" y="276" width="181" height="65" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <path d="M57 276v-15h42v15Z" fill="white" stroke="black" stroke-width="1.2"/>
+  <rect x="57" y="276" width="181" height="65" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="147.5" y="303" font-size="18" font-weight="bold">Amtliche</text>
   <text x="147.5" y="326" font-size="18">Vermessung</text>
-  <path d="M422 276v-15h42v15Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
-  <rect x="422" y="276" width="181" height="65" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <path d="M422 276v-15h42v15Z" fill="white" stroke="black" stroke-width="1.2"/>
+  <rect x="422" y="276" width="181" height="65" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="512.5" y="315" font-size="18" font-weight="bold">Gebäudeadressen</text>
-  <path d="M220 397v-15h42v15Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
-  <rect x="220" y="397" width="220" height="65" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <path d="M220 397v-15h42v15Z" fill="white" stroke="black" stroke-width="1.2"/>
+  <rect x="220" y="397" width="220" height="65" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="330" y="424" font-size="18" font-weight="bold">Tourismus National</text>
   <text x="330" y="447" font-size="18">(NatTour)</text>
-  <path d="M220 515v-15h42v15Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
-  <rect x="220" y="515" width="220" height="65" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <path d="M220 515v-15h42v15Z" fill="white" stroke="black" stroke-width="1.2"/>
+  <rect x="220" y="515" width="220" height="65" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="330" y="542" font-size="18" font-weight="bold">Tourismus Ilistal</text>
   <text x="330" y="565" font-size="18">(IlisTour)</text>
   <!-- Nationale und allgemeine Grundlagen -->
-  <path d="M330 148V84" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M130 276V116H274V84" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M166 276V238H272V213" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M530 276V116H386V84" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M494 276V238H388V213" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M330 148V84" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M130 276V116H274V84" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M166 276V238H272V213" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M530 276V116H386V84" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M494 276V238H388V213" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
   <!-- NatTour -->
-  <path d="M283 397V368H148V341" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M310 397V213" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M357 397V364H522V341" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M397 397V380H639V98H413V84" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M283 397V368H148V341" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M310 397V213" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M357 397V364H522V341" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M397 397V380H639V98H413V84" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
   <!-- IlisTour -->
-  <path d="M330 515V462" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
-  <path d="M287 515V484H20V98H247V84" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M330 515V462" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M287 515V484H20V98H247V84" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
   <path d="M466 389V351H351V213" fill="none" stroke="white" stroke-width="8"/>
-  <path d="M380 515V478H466V351H351V213" fill="none" stroke="#20364B" stroke-width="1.8" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+  <path d="M380 515V478H466V351H351V213" fill="none" stroke="black" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
 </svg>

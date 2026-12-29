@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="478" viewBox="0 0 630 478" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+<svg xmlns="http://www.w3.org/2000/svg" width="504px" height="382.4px" viewBox="0 0 630 478" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
   <title>Das Thema Bergbahnen von IlisTour erweitert NatTour.Bergbahnen. IhBBergbahn ergänzt Bergbahn um Trasseeverlauf und WandererSchlittler.</title>
-  <path d="M4 36v-32h290v32Z" stroke="#275682" stroke-width="1.8" fill="#F3F8FF"/>
+  <path d="M4 36v-32h290v32Z" stroke="black" stroke-width="1.2" fill="white"/>
   <text x="149" y="26" text-anchor="middle" font-size="17" font-weight="bold">«THEMA» NatTour.Bergbahnen</text>
-  <path d="M4 36h622v255h-622Z" stroke="#275682" stroke-width="1.8" fill="none"/>
-  <path d="M30 361v-32h284v32Z" stroke="#275682" stroke-width="1.8" fill="#F3F8FF"/>
+  <path d="M4 36h622v255h-622Z" stroke="black" stroke-width="1.2" fill="none"/>
+  <path d="M30 361v-32h284v32Z" stroke="black" stroke-width="1.2" fill="white"/>
   <text x="172" y="351" text-anchor="middle" font-size="17" font-weight="bold">«THEMA» IlisTour.Bergbahnen</text>
-  <path d="M30 361h570v110h-570Z" stroke="#275682" stroke-width="1.8" fill="none"/>
+  <path d="M30 361h570v110h-570Z" stroke="black" stroke-width="1.2" fill="none"/>
   <g transform="translate(207 50)">
-    <rect width="208" height="70" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="208" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="208" height="70" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="208" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="104" y="24" text-anchor="middle" font-size="17" font-weight="bold" font-style="italic">Bahn</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Name: TEXT*100</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Name: TEXT*100</text>
   </g>
-  <path d="M311 120l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
-  <path d="M311 136V145 M169 145H470 M169 145V166 M470 145V166" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M311 120l-9 16h18Z" stroke="black" stroke-width="1.2" fill="white"/>
+  <path d="M311 136V145 M169 145H470 M169 145V166 M470 145V166" stroke="black" stroke-width="1.2" fill="none"/>
   <g transform="translate(18 166)">
-    <rect width="302" height="92" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="302" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="302" height="92" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="302" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="151" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+LageTalstation: LandesKoord</text>
-    <text x="9" y="80" font-family="monospace" font-size="15">+LageBergstation: LandesKoord</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+LageTalstation: LandesKoord</text>
+    <text x="9" y="80" font-family="JetBrains Mono, monospace" font-size="15">+LageBergstation: LandesKoord</text>
   </g>
   <g transform="translate(339 166)">
-    <rect width="270" height="70" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="270" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="270" height="70" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="270" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="135" y="24" text-anchor="middle" font-size="17" font-weight="bold">Tramlinie</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Name (EXTENDED): TEXT*5</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Name (EXTENDED): TEXT*5</text>
   </g>
-  <path d="M169 274V313H349V374 M430 307V361" stroke="#20364B" stroke-width="1.8" fill="none"/>
-  <path d="M169 258l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
-  <path d="M430 291l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M169 274V313H349V374 M430 307V361" stroke="black" stroke-width="1.2" fill="none"/>
+  <path d="M169 258l-9 16h18Z" stroke="black" stroke-width="1.2" fill="white"/>
+  <path d="M430 291l-9 16h18Z" stroke="black" stroke-width="1.2" fill="white"/>
   <g transform="translate(78 374)">
-    <rect width="466" height="92" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="466" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="466" height="92" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="466" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="233" y="24" text-anchor="middle" font-size="17" font-weight="bold">IhBBergbahn</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Trasseeverlauf: Linie</text>
-    <text x="9" y="80" font-family="monospace" font-size="15">+WandererSchlittler: (ungeeignet, geeignet)</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Trasseeverlauf: Linie</text>
+    <text x="9" y="80" font-family="JetBrains Mono, monospace" font-size="15">+WandererSchlittler: (ungeeignet, geeignet)</text>
   </g>
 </svg>

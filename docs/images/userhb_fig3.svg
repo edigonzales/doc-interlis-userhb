@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="CLASS" height="114px" preserveAspectRatio="none" style="width:202px;height:114px;" version="1.1" viewBox="0 0 202 114" width="202px" zoomAndPan="magnify"><defs/><g><!--class Bahngesellschaft--><g class="entity" data-entity="Bahngesellschaft" data-source-line="2" data-uid="ent0002" id="entity_Bahngesellschaft"><rect fill="#F3F8FF" height="30.0215" rx="2.5" ry="2.5" style="stroke:#275682;stroke-width:1.5;" width="154.5923" x="25" y="12"/><text fill="#20364B" font-family="sans-serif" font-size="17" font-weight="bold" lengthAdjust="spacing" textLength="148.5923" x="28" y="33.4355">Bahngesellschaft</text></g><!--class Bergbahn--><g class="entity" data-entity="Bergbahn" data-source-line="3" data-uid="ent0003" id="entity_Bergbahn"><rect fill="#F3F8FF" height="30.0215" rx="2.5" ry="2.5" style="stroke:#275682;stroke-width:1.5;" width="89.1987" x="6" y="78"/><text fill="#20364B" font-family="sans-serif" font-size="17" font-weight="bold" lengthAdjust="spacing" textLength="83.1987" x="9" y="99.4355">Bergbahn</text></g><!--class Billettart--><g class="entity" data-entity="Billettart" data-source-line="4" data-uid="ent0004" id="entity_Billettart"><rect fill="#F3F8FF" height="30.0215" rx="2.5" ry="2.5" style="stroke:#275682;stroke-width:1.5;" width="81.645" x="113.5" y="78"/><text fill="#20364B" font-family="sans-serif" font-size="17" font-weight="bold" lengthAdjust="spacing" textLength="75.645" x="116.5" y="99.4355">Billettart</text></g><g class="link" data-entity-1="Bahngesellschaft" data-entity-2="Bergbahn" data-uid="lnk5" id="link_Bahngesellschaft_Bergbahn"><path d="M90.9595,42.2037 C82.3422,52.8096 70.6177,67.2397 62.0082,77.836" fill="none" style="stroke:#263E56;stroke-width:1.5;"/></g><g class="link" data-entity-1="Bahngesellschaft" data-entity-2="Billettart" data-uid="lnk6" id="link_Bahngesellschaft_Billettart"><path d="M114.0405,42.2037 C122.6578,52.8096 134.3823,67.2397 142.9918,77.836" fill="none" style="stroke:#263E56;stroke-width:1.5;"/></g><g class="link" data-entity-1="Bergbahn" data-entity-2="Billettart" data-uid="lnk7" id="link_Bergbahn_Billettart"><path d="M95.1875,93 C101.2114,93 107.2354,93 113.2593,93" fill="none" style="stroke:#263E56;stroke-width:1.5;"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" contentStyleType="text/css" data-diagram-type="CLASS" height="92.8px" version="1.1" viewBox="0 0 230 116" width="184px" zoomAndPan="magnify">
+  <defs />
+  <g>
+    <g class="link" data-entity-1="Bahngesellschaft" data-entity-2="Bergbahn" data-uid="lnk5" id="link_Bahngesellschaft_Bergbahn">
+      <path d="M101.906,42.2037 C92.1287,52.8096 78.8259,67.2397 69.0574,77.836" fill="none" style="stroke:#000000;stroke-width:1.2;" />
+    </g>
+    <g class="link" data-entity-1="Bahngesellschaft" data-entity-2="Billettart" data-uid="lnk6" id="link_Bahngesellschaft_Billettart">
+      <path d="M128.094,42.2037 C137.8713,52.8096 151.1741,67.2397 160.9426,77.836" fill="none" style="stroke:#000000;stroke-width:1.2;" />
+    </g>
+    <g class="link" data-entity-1="Bergbahn" data-entity-2="Billettart" data-uid="lnk7" id="link_Bergbahn_Billettart">
+      <path d="M106.2422,93 C112.1534,93 118.0645,93 123.9757,93" fill="none" style="stroke:#000000;stroke-width:1.2;" />
+    </g>
+    <g class="entity" data-entity="Bahngesellschaft" data-source-line="2" data-uid="ent0002" id="entity_Bahngesellschaft">
+      <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="156" x="37" y="9" />
+      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="115" y="33" text-anchor="middle">Bahngesellschaft</text>
+    </g>
+    <g class="entity" data-entity="Bergbahn" data-source-line="3" data-uid="ent0003" id="entity_Bergbahn">
+      <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="100" x="6" y="75" />
+      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="56" y="99" text-anchor="middle">Bergbahn</text>
+    </g>
+    <g class="entity" data-entity="Billettart" data-source-line="4" data-uid="ent0004" id="entity_Billettart">
+      <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="100" x="124" y="75" />
+      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="174" y="99" text-anchor="middle">Billettart</text>
+    </g>
+  </g>
+</svg>

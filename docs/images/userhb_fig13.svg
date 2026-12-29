@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="CLASS" height="231px" preserveAspectRatio="none" style="width:188px;height:231px;" version="1.1" viewBox="0 0 188 231" width="188px" zoomAndPan="magnify"><defs/><g><!--class Bergbahn--><g class="entity" data-entity="Bergbahn" data-source-line="2" data-uid="ent0002" id="entity_Bergbahn"><rect fill="#F3F8FF" height="98.0859" rx="2.5" ry="2.5" style="stroke:#275682;stroke-width:1.5;" width="157.521" x="15" y="12"/><text fill="#20364B" font-family="sans-serif" font-size="17" font-weight="bold" lengthAdjust="spacing" textLength="83.1987" x="52.1611" y="33.4355">Bergbahn</text><line style="stroke:#275682;stroke-width:1.5;" x1="16" x2="171.521" y1="42.0215" y2="42.0215"/><text fill="#20364B" font-family="sans-serif" font-size="17" lengthAdjust="spacing" textLength="71.3535" x="21" y="62.457">+Namen</text><text fill="#20364B" font-family="sans-serif" font-size="17" lengthAdjust="spacing" textLength="133.7671" x="21" y="82.4785">+LageTalstation</text><text fill="#20364B" font-family="sans-serif" font-size="17" lengthAdjust="spacing" textLength="145.521" x="21" y="102.5">+LageBergstation</text></g><!--class IhBBergbahn--><g class="entity" data-entity="IhBBergbahn" data-source-line="7" data-uid="ent0003" id="entity_IhBBergbahn"><rect fill="#F3F8FF" height="78.0645" rx="2.5" ry="2.5" style="stroke:#275682;stroke-width:1.5;" width="175.8491" x="6" y="146"/><text fill="#20364B" font-family="sans-serif" font-size="17" font-weight="bold" lengthAdjust="spacing" textLength="110.7075" x="38.5708" y="167.4355">IhBBergbahn</text><line style="stroke:#275682;stroke-width:1.5;" x1="7" x2="180.8491" y1="176.0215" y2="176.0215"/><text fill="#20364B" font-family="sans-serif" font-size="17" lengthAdjust="spacing" textLength="133.2109" x="12" y="196.457">+Trasseeverlauf</text><text fill="#20364B" font-family="sans-serif" font-size="17" lengthAdjust="spacing" textLength="163.8491" x="12" y="216.4785">+WandererSchlittler</text></g><g class="link" data-entity-1="Bergbahn" data-entity-2="IhBBergbahn" data-uid="lnk4" id="link_Bergbahn_IhBBergbahn"><polygon fill="none" points="94,110.2176,88,128.2176,100,128.2176,94,110.2176" style="stroke:#263E56;stroke-width:1;"/><path d="M94,128.2176 C94,140.0731 94,134.603 94,145.9055" fill="none" style="stroke:#263E56;stroke-width:1.5;"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" contentStyleType="text/css" data-diagram-type="CLASS" height="204.8px" version="1.1" viewBox="0 0 200 256" width="160px" zoomAndPan="magnify">
+  <defs />
+  <g transform="translate(2 17)">
+    <g class="link" data-entity-1="Bergbahn" data-entity-2="IhBBergbahn" data-uid="lnk4" id="link_Bergbahn_IhBBergbahn">
+      <polygon fill="none" points="98,102 89,118 107,118" style="stroke:black;stroke-width:1.2;" />
+      <path d="M98 118V142" fill="none" style="stroke:#000000;stroke-width:1.2;" />
+    </g>
+    <g class="entity" data-entity="Bergbahn" data-source-line="2" data-uid="ent0002" id="entity_Bergbahn">
+      <rect fill="#FFFFFF" height="114" style="stroke:#000000;stroke-width:1.2;" width="162" x="17" y="-12" />
+      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="98" y="12" text-anchor="middle">Bergbahn</text>
+      <line style="stroke:#000000;stroke-width:1.2;" x1="17" x2="179" y1="24" y2="24" />
+      <text fill="#000000" font-family="JetBrains Mono, monospace" font-size="15" x="26" y="46">+Namen</text>
+      <text fill="#000000" font-family="JetBrains Mono, monospace" font-size="15" x="26" y="68">+LageTalstation</text>
+      <text fill="#000000" font-family="JetBrains Mono, monospace" font-size="15" x="26" y="90">+LageBergstation</text>
+    </g>
+    <g class="entity" data-entity="IhBBergbahn" data-source-line="7" data-uid="ent0003" id="entity_IhBBergbahn">
+      <rect fill="#FFFFFF" height="92" style="stroke:#000000;stroke-width:1.2;" width="190" x="3" y="142" />
+      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="98" y="166" text-anchor="middle">IhBBergbahn</text>
+      <line style="stroke:#000000;stroke-width:1.2;" x1="3" x2="193" y1="178" y2="178" />
+      <text fill="#000000" font-family="JetBrains Mono, monospace" font-size="15" x="12" y="200">+Trasseeverlauf</text>
+      <text fill="#000000" font-family="JetBrains Mono, monospace" font-size="15" x="12" y="222">+WandererSchlittler</text>
+    </g>
+  </g>
+</svg>

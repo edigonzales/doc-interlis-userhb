@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="346" viewBox="0 0 760 346" font-family="Arial,sans-serif" font-size="16" fill="#20364b">
+<svg xmlns="http://www.w3.org/2000/svg" width="608px" height="276.8px" viewBox="0 0 760 346" font-family="Arial,sans-serif" font-size="16" fill="black">
 <title>Blick vom Ilishorn zum Krummhorn und Drehung von Achse 2 nach Achse 1</title>
-<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#0366d6"/></marker></defs>
-<g stroke="#38566e" stroke-width="1.6" stroke-linejoin="round">
-<path fill="#f4f9ff" d="M22 321 226 56H738L534 321Z"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#444444"/></marker></defs>
+<g stroke="black" stroke-width="1.6" stroke-linejoin="round">
+<path fill="#F5F5F5" d="M22 321 226 56H738L534 321Z"/>
 <path fill="none" stroke-width="4" d="M22 321H534L738 56"/>
 <path fill="white" d="M122 260 156 204 174 201 198 166 237 166 270 130 360 280 303 285 251 266 213 247 175 260Z"/>
-<path fill="#c4ddf6" d="M270 130 302 176 327 225 360 280 320 271 295 228Z M270 130 251 266 213 247 241 180Z M198 166 213 247 175 260Z"/>
+<path fill="#BBBBBB" d="M270 130 302 176 327 225 360 280 320 271 295 228Z M270 130 251 266 213 247 241 180Z M198 166 213 247 175 260Z"/>
 <path fill="white" d="M400 139Q410 102 450 78L461 40 499 69 508 114 531 131 472 155 435 154Z"/>
-<path fill="#c4ddf6" d="M461 40Q497 87 435 154L472 155 531 131 508 114 499 69Z"/>
+<path fill="#BBBBBB" d="M461 40Q497 87 435 154L472 155 531 131 508 114 499 69Z"/>
 <path fill="none" stroke-dasharray="4 4" d="M270 130 461 40 M423 279 514 236"/>
 </g>
 <g font-weight="bold"><text x="186" y="126">Ilishorn</text><text x="404" y="29">Krummhorn</text></g>
-<g fill="none" stroke="#0366d6" stroke-width="2.4" marker-end="url(#arrow)">
+<g fill="none" stroke="#444444" stroke-width="2.4" marker-end="url(#arrow)">
 <path d="M423 279H547"/><path d="M423 279 498 194"/><path d="M423 279V180"/><path d="M458 239A53 53 0 0 1 476 279"/></g>
 <text x="443" y="302">LandesKoord/1</text><text x="505" y="195">LandesKoord/2</text><text x="357" y="174">LandesKoord/3</text></svg>

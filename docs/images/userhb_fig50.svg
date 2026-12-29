@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="598" height="165" viewBox="0 0 598 165" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+<svg xmlns="http://www.w3.org/2000/svg" width="478.4px" height="132px" viewBox="0 0 598 165" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
   <title>Assoziation zwischen Bergbahn und Tarifbereich, Aggregation bei der Bahngesellschaft und Komposition bei der Bergbahn mit ihren Masten.</title>
-  <g transform="translate(16 4)">
-    <rect width="140" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="70" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  <g transform="translate(36 4)">
+    <rect width="100" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="50" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
   </g>
-  <g transform="translate(14 125)">
-    <rect width="144" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="72" y="24" text-anchor="middle" font-size="17" font-weight="bold">Tarifbereich</text>
+  <g transform="translate(29 125)">
+    <rect width="114" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="57" y="24" text-anchor="middle" font-size="17" font-weight="bold">Tarifbereich</text>
   </g>
-  <path d="M86 40V125" stroke="#20364B" stroke-width="1.8" fill="none"/>
-  <g transform="translate(209 4)">
-    <rect width="180" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="90" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
+  <path d="M86 40V125" stroke="black" stroke-width="1.2" fill="none"/>
+  <g transform="translate(221 4)">
+    <rect width="156" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="78" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
   </g>
-  <g transform="translate(227 125)">
-    <rect width="144" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="72" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  <g transform="translate(249 125)">
+    <rect width="100" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="50" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
   </g>
-  <path d="M299 40V125" stroke="#20364B" stroke-width="1.8" fill="none"/>
-  <g transform="translate(442 4)">
-    <rect width="140" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="70" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  <path d="M299 40V125" stroke="black" stroke-width="1.2" fill="none"/>
+  <g transform="translate(462 4)">
+    <rect width="100" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="50" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
   </g>
-  <g transform="translate(440 125)">
-    <rect width="144" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="72" y="24" text-anchor="middle" font-size="17" font-weight="bold">Mast</text>
+  <g transform="translate(462 125)">
+    <rect width="100" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="50" y="24" text-anchor="middle" font-size="17" font-weight="bold">Mast</text>
   </g>
-  <path d="M512 40V125" stroke="#20364B" stroke-width="1.8" fill="none"/>
-  <path d="M299 40l-7 11 7 11 7 -11Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
-  <path d="M512 40l-7 11 7 11 7 -11Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <path d="M512 40V125" stroke="black" stroke-width="1.2" fill="none"/>
+  <path d="M299 40l-7 11 7 11 7 -11Z" stroke="black" stroke-width="1.2" fill="white"/>
+  <path d="M512 40l-7 11 7 11 7 -11Z" stroke="black" stroke-width="1.2" fill="black"/>
 </svg>

@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="532" height="309" viewBox="0 0 532 309" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+<svg xmlns="http://www.w3.org/2000/svg" width="425.6px" height="247.2px" viewBox="0 0 532 309" font-family="Source Sans 3, sans-serif" font-size="17" fill="black">
   <title>Jeder Verkauf ist mit genau einer Verkaufsstelle, einer Saison und einer Billettart verbunden. Zu jeder davon kann es viele Verkäufe geben.</title>
   <g transform="translate(193 4)">
-    <rect width="146" height="92" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="146" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="146" height="92" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="146" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="73" y="24" text-anchor="middle" font-size="17" font-weight="bold">Verkauf</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Anzahl</text>
-    <text x="9" y="80" font-family="monospace" font-size="15">+Betrag</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Anzahl</text>
+    <text x="9" y="80" font-family="JetBrains Mono, monospace" font-size="15">+Betrag</text>
   </g>
   <g transform="translate(4 122)">
-    <rect width="160" height="70" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="160" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="160" height="70" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="160" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="80" y="24" text-anchor="middle" font-size="17" font-weight="bold">Verkaufsstelle</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Name</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Name</text>
   </g>
   <g transform="translate(399 122)">
-    <rect width="128" height="92" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="128" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+    <rect width="128" height="92" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="128" height="36" fill="white" stroke="black" stroke-width="1.2"/>
   <text x="64" y="24" text-anchor="middle" font-size="17" font-weight="bold">Saison</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Anfang</text>
-    <text x="9" y="80" font-family="monospace" font-size="15">+Ende</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Anfang</text>
+    <text x="9" y="80" font-family="JetBrains Mono, monospace" font-size="15">+Ende</text>
   </g>
-  <g transform="translate(200 235)">
-    <rect width="132" height="70" fill="white" stroke="#275682" stroke-width="1.6"/>
-    <rect width="132" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
-  <text x="66" y="24" text-anchor="middle" font-size="17" font-weight="bold">Billettart</text>
-    <text x="9" y="58" font-family="monospace" font-size="15">+Preis</text>
+  <g transform="translate(207 235)">
+    <rect width="118" height="70" fill="white" stroke="black" stroke-width="1.2"/>
+    <rect width="118" height="36" fill="white" stroke="black" stroke-width="1.2"/>
+  <text x="59" y="24" text-anchor="middle" font-size="17" font-weight="bold">Billettart</text>
+    <text x="9" y="58" font-family="JetBrains Mono, monospace" font-size="15">+Preis</text>
   </g>
-  <path d="M223 96V154H164 M309 96V154H399 M266 96V235" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M223 96V154H164 M309 96V154H399 M266 96V235" stroke="black" stroke-width="1.2" fill="none"/>
   <text x="211" y="119" text-anchor="middle" font-size="20">*</text>
   <text x="254" y="119" text-anchor="middle" font-size="20">*</text>
   <text x="321" y="119" text-anchor="middle" font-size="20">*</text>

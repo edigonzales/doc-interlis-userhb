@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="353" viewBox="0 0 720 353"
-     font-family="Arial, sans-serif" text-anchor="middle" fill="#20364B"
+<svg xmlns="http://www.w3.org/2000/svg" width="576px" height="282.4px" viewBox="0 0 720 353"
+     font-family="Arial, sans-serif" text-anchor="middle" fill="black"
      stroke-linecap="round" stroke-linejoin="round">
   <title>Die sechs Bahnen am Ilishorn</title>
   <desc>Die Standseilbahn führt von Ilisdorf zum Ilishorn, die Gondelbahn von Ilisbad
@@ -7,8 +7,8 @@
     In Ilisdorf und Ilisbad gibt es je einen Ponylift.</desc>
 
   <!-- Silhouette und Geländekanten -->
-  <g stroke="#59748A" stroke-width="1.6">
-    <path fill="#F3F8FF" d="M29 261
+  <g stroke="#666666" stroke-width="1.6">
+    <path fill="#F2F2F2" d="M29 261
       C114 231 109 153 158 133
       C221 120 264 110 321 43
       Q405 53 413 79 Q418 92 483 92
@@ -19,29 +19,29 @@
       Q460 294 444 314 Q384 314 311 287
       Q280 288 271 304 Q199 311 105 299
       Q30 297 29 261Z"/>
-    <path fill="#DCEEFF" d="M321 43 Q405 53 413 79 Q418 92 483 92
+    <path fill="#E0E0E0" d="M321 43 Q405 53 413 79 Q418 92 483 92
       Q419 105 393 165 C336 162 293 186 258 181
       Q350 125 321 43Z"/>
-    <path fill="#E6F1FA" d="M483 92 Q473 128 497 134
+    <path fill="#EAEAEA" d="M483 92 Q473 128 497 134
       C561 132 577 175 636 208 Q704 245 701 297
       C619 220 583 237 525 175Z"/>
-    <path fill="#DCEEFF" d="M393 165 C436 174 408 276 444 314
+    <path fill="#E0E0E0" d="M393 165 C436 174 408 276 444 314
       Q384 314 311 287 L298 232 Q295 212 303 196
       Q347 170 393 165Z"/>
     <path fill="none" d="M258 181 C266 218 230 273 271 304
       M258 181 C260 204 272 199 275 224
 
       M393 165 Q423 149 448 154 Q472 159 497 134"/>
-    <path fill="#DEF4F1" d="M62 292 C83 288 92 273 111 283
+    <path fill="#BBBBBB" d="M62 292 C83 288 92 273 111 283
       C129 294 180 280 188 303 Q190 338 163 341
       C90 345 12 331 12 312 Q13 301 62 292Z"/>
-    <path fill="#DEF4F1" d="M560 292 C564 271 604 287 628 280
+    <path fill="#BBBBBB" d="M560 292 C564 271 604 287 628 280
       Q658 274 681 302 C695 329 645 318 597 326
       Q565 332 560 292Z"/>
   </g>
 
   <!-- Die sechs Trassen sind unabhängig von den Geländelinien bearbeitbar. -->
-  <g fill="none" stroke="#0366D6" stroke-width="4.5">
+  <g fill="none" stroke="#444444" stroke-width="4.5">
     <path id="standseilbahn" d="M133 284
       C195 271 238 240 192 241
       C133 242 168 210 202 215
@@ -54,7 +54,7 @@
     <path id="ponylift-ilisdorf" d="M110 277 Q122 273 133 262 T159 249"/>
     <path id="ponylift-ilisbad" d="M567 275 C555 275 560 262 545 260"/>
   </g>
-  <g fill="white" stroke="#0366D6" stroke-width="2.5">
+  <g fill="white" stroke="#444444" stroke-width="2.5">
     <circle cx="133" cy="284" r="4"/><circle cx="327" cy="63" r="4"/>
     <circle cx="347" cy="57" r="4"/><circle cx="451" cy="100" r="4"/>
     <circle cx="328" cy="299" r="4"/><circle cx="430" cy="110" r="4"/>
@@ -69,7 +69,7 @@
     <text x="325" y="328">Ilistäli</text>
     <text x="620" y="308">Ilisbad</text>
   </g>
-  <g font-size="17" fill="#20364B" font-weight="bold">
+  <g font-size="17" fill="black" font-weight="bold">
     <text x="195" y="160">Standseilbahn</text>
     <text x="364" y="115">Skilift</text>
     <text x="355" y="208">Sessellift</text>

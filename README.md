@@ -88,7 +88,9 @@ oder ihren Pfad mit `PLANTUML_JAR` angeben.
 ./scripts/generate-figures.sh
 ```
 
-Die erzeugten SVG-Dateien unter `docs/images/` zusammen mit den Quellen
+Das Skript benötigt Python ab 3.9. `scripts/format-uml.py` passt die
+Klassenkästen an das Raster der übrigen Abbildungen an. Die SVG-Dateien
+unter `docs/images/` zusammen mit den Quellen
 versionieren. Zur Anzeige genügt Biblios. Abb. 4 ist direkt als SVG
 gezeichnet, damit der in der Legende erwähnte Knick erhalten bleibt.
 Die Positionen der Klassen entsprechen Abb. 5.
@@ -101,6 +103,28 @@ Für alle übrigen SVGs ist die Datei in `docs/images/` selbst die Quelle.
 Bei den Beziehungsdiagrammen sind die Positionen der Rollen, Kardinalitäten
 und Pfeilspitzen dort ausdrücklich festgelegt. Die INTERLIS-Beispiele zu
 Abb. 26–28, 48, 49, 51 und 52 stehen als Quelltext im jeweiligen Kapitel.
+
+### Massstab und Schrift
+
+Die SVGs verwenden Schwarz, Weiss und Grautöne. Bei einer `viewBox` von
+`0 0 500 200` erhält das SVG `width="400px" height="160px"`. Damit entspricht
+eine Zeicheneinheit 0,8 CSS-Pixeln bzw. 0,6 Punkt im PDF. Die Breite im
+Bildverweis offen lassen. Kleine Diagramme behalten so ihre natürliche Grösse.
+Bei breiten Diagrammen zuerst die Anordnung optimieren und erst bei Bedarf
+die gesamte Zeichnung proportional verkleinern.
+
+Für UML gelten folgende Masse in Zeicheneinheiten.
+
+- Weisse Kästen mit eckigen Ecken und schwarzen Linien der Stärke 1,2.
+- Mindestbreite 100. Dieselbe Klasse mit demselben Inhalt gleich breit zeichnen.
+- Kopf 36 hoch, bei einem Stereotyp 52. Klassennamen in Source Sans 3,
+  fett, Grösse 17, zentriert.
+- Attribute linksbündig in JetBrains Mono, Grösse 15, mit 9 Einheiten
+  Rand und 22 Einheiten Zeilenabstand. Pro Zeichen 9 Einheiten einplanen.
+
+Die gemeinsame PDF-Vorlage und die Prüfung der gedruckten Masse liegen
+im Portalprojekt `docs_interlis_guru` unter `pdf/userhb/` und
+`scripts/check-handbook-pdf.py`.
 
 Zusammengesetzte Abbildungen verwenden einen offenen Block mit der Rolle
 `figure`, dessen Titel den AsciiDoc-Zähler `{counter:figure-number}` fortsetzt.
