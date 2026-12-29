@@ -1,8 +1,9 @@
 === Formate zum Datenaustausch
 
 Alle Daten müssen irgendwann in einem bestimmten Format gespeichert werden, damit sie gelagert und zwischen Softwarepaketen ausgetauscht werden können.
-Neuere Austauschformate sind alle auf der _Extensible Markup Language_ (XML) aufgebaut, einem Format, das wegen seinem extrem einfachen Aufbau, der Verwandtschaft mit HTML (dem Format von Webseiten) und der Abstammung von SGML (einem früher häufig benutzten Format) grosse Verbreitung gefunden hat.
 
-Beispielsweise ist die _Geographic Markup Language_ (GML) ein fest definierter XML-Dialekt, der von OpenGIS, einem Herstellerkonsortium von GIS-Software, propagiert wird. Dagegen schreibt INTERLIS keinen bestimmten XML-Dialekt vor, sondern gibt Regeln, anhand derer das Austauschformat automatisch aus dem jeweiligen Datenmodell abgeleitet wird.
+Für den Austausch von Geodaten stehen verschiedene Formate zur Verfügung. Die vom Open Geospatial Consortium (OGC) standardisierte https://www.ogc.org/standards/gml/[_Geography Markup Language_] (GML) beispielsweise baut auf der _Extensible Markup Language_ (XML) auf. Ein anderes verbreitetes Austauschformat, https://www.rfc-editor.org/rfc/rfc7946.html[GeoJSON], verwendet die _JavaScript Object Notation_ (JSON).
 
-An sich ist die Frage des Datenformats sekundär: Solange zu übertragende Daten auf ähnlichen Modellen aufbauen, ist es mit geringem Aufwand möglich, die Daten von einem Format in ein anderes umzuwandeln.
+Auch das Transferformat von INTERLIS 2 (XTF) beruht auf XML. INTERLIS legt allgemeine Regeln fest, nach denen sich das konkrete Transferformat automatisch aus dem jeweiligen Datenmodell ableiten lässt.
+
+Erinnern wir uns an den Ponylift. Was bedeutet eine Zeitangabe von fünf Minuten? So lange dauert die Fahrt? Oder muss man so lange anstehen? Auch wenn sich eine Zahl problemlos von einem Format in ein anderes übertragen lässt, müssen sich die Beteiligten darüber einig sein, was sie bedeutet. Darum kommt dem Datenmodell beim Datenaustausch eine so wichtige Rolle zu.
