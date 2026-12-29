@@ -69,7 +69,7 @@
     <text x="325" y="328">Ilistäli</text>
     <text x="620" y="308">Ilisbad</text>
   </g>
-  <g font-size="17" fill="#20364B" stroke="white" stroke-width="4" paint-order="stroke">
+  <g font-size="17" fill="#20364B" font-weight="bold">
     <text x="195" y="160">Standseilbahn</text>
     <text x="364" y="115">Skilift</text>
     <text x="355" y="208">Sessellift</text>
