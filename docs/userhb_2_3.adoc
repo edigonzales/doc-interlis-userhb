@@ -22,17 +22,17 @@ Ein Datenmodell ist nicht eine isolierte Beschreibung, sondern kann auf bereits 
 Im Sinne des Aufbauens verwandte Begriffe zu Datenmodell sind: Module, Pakete, Packages, ...
 ****
 
-.Das Ilistaler Tourismus-Datenmodell (IlisTour) braucht nicht alles selbst zu definieren. Stattdessen baut es auf anderen Modellen auf: Es verwendet Teile des nationalen Tourismus-Modells (NatTour), der nationalen Grundlagen von Ahland, der amtlichen Vermessung, der Gebäudeadressen sowie allgemeine Grundlagen. Die gestrichelte Linie mit gefülltem Pfeil steht für die Abhängigkeit. Häufig wird die allgemeine Grundlage wie hier oben, der Spezialfall unten gezeichnet. Die umgekehrte Schreibweise ist jedoch ebenfalls verbreitet.
+.Das Ilistaler Tourismus-Datenmodell (`IlisTour`) braucht nicht alles selbst zu definieren. Stattdessen baut es auf anderen Modellen auf: Es verwendet Teile des nationalen Tourismus-Modells (`NatTour`), der nationalen Grundlagen von Ahland, der amtlichen Vermessung, der Gebäudeadressen sowie allgemeine Grundlagen. Die gestrichelte Linie mit gefülltem Pfeil steht für die Abhängigkeit. Häufig wird die allgemeine Grundlage wie hier oben, der Spezialfall unten gezeichnet. Die umgekehrte Schreibweise ist jedoch ebenfalls verbreitet.
 [#fig12]
 image::userhb_fig12.svg[IlisTour verwendet NatTour, die nationalen Grundlagen von Ahland und die allgemeinen Grundlagen. NatTour verwendet alle vier Grundlagen. Amtliche Vermessung und Gebäudeadressen verwenden die nationalen und die allgemeinen Grundlagen. Ahland verwendet die allgemeinen Grundlagen.]
 
 ==== Ilistal geht weiter als der nationale Verband
 
-Das Modell des nationalen Tourismusverbandes wollen die Ilistaler aber nicht einfach so nutzen, wie es ist. Damit man eine bildliche Darstellung machen kann, muss doch bei jeder Bergbahn auch der Trasseeverlauf beschrieben sein. Zudem möchte man festhalten, ob die Bahn durch Wanderer und Schlittler benutzbar ist, wann sie in Betrieb ist und wie lange die aktuelle Wartezeit ist. Es wäre nahe liegend, eine eigene Klasse für die Ilistaler Bergbahnen zu definieren. Sollen dabei die Attribute der Klasse Bergbahn des nationalen Verbandes wiederholt werden? Und da gibt es noch die Beziehung zwischen Bergbahnen und Tarifbereichen. Was würde eine eigene Klasse für diese Beziehung heissen?
+Das Modell des nationalen Tourismusverbandes wollen die Ilistaler aber nicht einfach so nutzen, wie es ist. Damit man eine bildliche Darstellung machen kann, muss doch bei jeder Bergbahn auch der Trasseeverlauf beschrieben sein. Zudem möchte man festhalten, ob die Bahn durch Wanderer und Schlittler benutzbar ist, wann sie in Betrieb ist und wie lange die aktuelle Wartezeit ist. Es wäre nahe liegend, eine eigene Klasse für die Ilistaler Bergbahnen zu definieren. Sollen dabei die Attribute der Klasse `Bergbahn` des nationalen Verbandes wiederholt werden? Und da gibt es noch die Beziehung zwischen Bergbahnen und Tarifbereichen. Was würde eine eigene Klasse für diese Beziehung heissen?
 
 Zum Glück gibt es für solche Fälle die Vererbung.
 
-.Eine IhBBergbahn ist eine spezielle Bergbahn mit zusätzlichen Attributen: Trasseeverlauf sowie Benutzbarkeit für Wanderer und Schlittler. Die ausgezogene Linie mit weisser Pfeilspitze bezeichnet die Spezialisierung.
+.Eine `IhBBergbahn` ist eine spezielle Bergbahn mit zusätzlichen Attributen: Trasseeverlauf sowie Benutzbarkeit für Wanderer und Schlittler. Die ausgezogene Linie mit weisser Pfeilspitze bezeichnet die Spezialisierung.
 [#fig13]
 image::userhb_fig13.svg[IhBBergbahn erbt Namen und Stationslagen von Bergbahn und ergänzt Trasseeverlauf und WandererSchlittler.]
 
@@ -44,37 +44,37 @@ Die Klasse der Ilistaler IhB-Bergbahn ist eine **Erweiterung** der Klasse der Be
 Mit Erweiterung verwandte Begriffe sind: Spezialisierung, Subklasse, ...
 ****
 
-Wäre es nun richtig, in der Klasse IhBBergbahn gleich auch die Attribute Betriebszeit und aktuelle Wartezeit aufzunehmen? Wäre die Betriebszeit direkt ein Attribut von IhBBergbahn, könnte für jede Bahn genau eine, typischerweise die aktuelle Betriebszeit festgehalten werden. Der Betriebsleiter legt aber die Betriebszeiten jeweils zu Saisonbeginn fest: In der Vorsaison sind einzelne Lifte noch nicht in Betrieb, andere haben Mittagspause; über die Weihnachtstage ist voller Betrieb von 9 bis 15.30 Uhr; ab Mitte Februar – wenn die Tage länger werden – wird die Betriebszeit schrittweise bis 16.30 ausgedehnt. Je nach Schnee- und Wetterverhältnissen wird dann der Betrieb einzelner Bahnen vorübergehend stillgelegt.
+Wäre es nun richtig, in der Klasse `IhBBergbahn` gleich auch die Attribute Betriebszeit und aktuelle Wartezeit aufzunehmen? Wäre die Betriebszeit direkt ein Attribut von `IhBBergbahn`, könnte für jede Bahn genau eine, typischerweise die aktuelle Betriebszeit festgehalten werden. Der Betriebsleiter legt aber die Betriebszeiten jeweils zu Saisonbeginn fest: In der Vorsaison sind einzelne Lifte noch nicht in Betrieb, andere haben Mittagspause; über die Weihnachtstage ist voller Betrieb von 9 bis 15.30 Uhr; ab Mitte Februar – wenn die Tage länger werden – wird die Betriebszeit schrittweise bis 16.30 ausgedehnt. Je nach Schnee- und Wetterverhältnissen wird dann der Betrieb einzelner Bahnen vorübergehend stillgelegt.
 
 .Betriebszeiten sind neu als eigenständige Objekte definiert.
 [#fig14]
 image::userhb_fig14.svg[IhBBergbahn erbt von Bergbahn. Zu jeder IhBBergbahn gehören beliebig viele Betriebszeiten, Betriebsentscheide und Zustandsmeldungen. Jeder Eintrag gehört zu genau einer Bahn.]
 
 Legt man zudem noch fest, dass eine bestimmte Betriebszeit für verschiedene Bahnen gelten kann, kann der Erfassungsaufwand noch weiter gesenkt werden. Bei den Wartezeiten macht dies natürlich keinen Sinn. Eine zu einem bestimmten Zeitpunkt beobachtete Wartezeit muss derjenigen Bahn zugeordnet werden, bei der entsprechend gewartet werden muss.
-Warum hält man die Wartezeit also nicht direkt auf der IhBBergbahn fest? Folgende Gründe sprechen dagegen:
+Warum hält man die Wartezeit also nicht direkt auf der `IhBBergbahn` fest? Folgende Gründe sprechen dagegen:
 
-* Dank der Speicherung der Wartezeiten als eigenständige Objekte können sie zu einem späteren Zeitpunkt (z.B. für Statistiken) ausgewertet werden.
-* Der Änderungsrhythmus und die Zuständigkeit für die Werte sind ganz anders als bei den Attributen der IhBBergbahn-Klasse.
+* Dank der Speicherung der Wartezeiten als eigenständige Objekte können sie zu einem späteren Zeitpunkt (z. B. für Statistiken) ausgewertet werden.
+* Der Änderungsrhythmus und die Zuständigkeit für die Werte sind ganz anders als bei den Attributen der Klasse `IhBBergbahn`.
 
 [NOTE]
 ====
 Bei den Eigenschaften, die auf den ersten Blick einer Klasse zugeordnet werden, muss immer genau überlegt werden, ob dies wirklich korrekt ist, oder ob sie besser in selbständige, über Beziehungen zugeordnete Klassen verschoben werden.
 ====
 
-Bei diesen Überlegungen ist der tatsächliche Sachverhalt und nicht die Nutzung z.B. für Darstellungen massgebend. Wichtig sind aber auch die organisatorischen Verhältnisse. Wer ist für die Nachführung der Daten zuständig? In welchen Rhythmus werden sie nachgeführt?
+Bei diesen Überlegungen ist der tatsächliche Sachverhalt und nicht die Nutzung z. B. für Darstellungen massgebend. Wichtig sind aber auch die organisatorischen Verhältnisse. Wer ist für die Nachführung der Daten zuständig? In welchen Rhythmus werden sie nachgeführt?
 
 Im Modell des nationalen Verbandes sind die einzelnen Bergbahngesellschaften für die Nachführung ihrer Daten verantwortlich. Das Ilistaler Modell möchte – was die Bergbahnen betrifft – das Modell des nationalen Verbandes zwar nutzen, es aber für die Ilishorn-Bergbahnen erweitern.
 
 [.keypoint]
 ****
-Datenmodelle werden in **Themen** gegliedert, um den organisatorischen Verhältnissen (z.B. unterschiedliche Verantwortlichkeiten und Nachführungsrhythmen) gerecht zu werden.
+Datenmodelle werden in **Themen** gegliedert, um den organisatorischen Verhältnissen (z. B. unterschiedliche Verantwortlichkeiten und Nachführungsrhythmen) gerecht zu werden.
 ****
 
-Das Ilistaler Modell erweitert darum das vom nationalen Verband vorgegebene Thema Bergbahnen zu IhBBergbahnen. In dieser lokalen Erweiterung ist definiert, dass die Klasse IhBBergbahn die Klasse Bergbahn spezialisiert und um zusätzliche Attribute erweitert.
+Das Ilistaler Modell erweitert darum das vom nationalen Verband vorgegebene Thema `Bergbahnen` zu `IhBBergbahnen`. In dieser lokalen Erweiterung ist definiert, dass die Klasse `IhBBergbahn` die Klasse `Bergbahn` spezialisiert und um zusätzliche Attribute erweitert.
 
-Da die Betriebszeiten, die Betriebsentscheide und die Zustandsmeldungen teilweise durch verschiedene Stellen, vor allem aber in völlig anderem Rhythmus erfasst werden, werden sie je in eigenen Themen (IhBPlanung, IhBBetrieb, IhBAktuell) definiert.
+Da die Betriebszeiten, die Betriebsentscheide und die Zustandsmeldungen teilweise durch verschiedene Stellen, vor allem aber in völlig anderem Rhythmus erfasst werden, werden sie je in eigenen Themen (`IhBPlanung`, `IhBBetrieb`, `IhBAktuell`) definiert.
 
-.Das Ilistaler Modell (IlisTour) erweitert das Modell des nationalen Tourismus-Verbands (NatTour). IlisTour erbt das Thema Bergbahnen von NatTour, erweitert die Klasse Bergbahn zu IhBBergbahn und fügt weitere Themen für Planung, Betrieb und Aktuelles an.
+.Das Ilistaler Modell (`IlisTour`) erweitert das Modell des nationalen Tourismus-Verbands (`NatTour`). `IlisTour` erbt das Thema `Bergbahnen` von `NatTour`, erweitert die Klasse `Bergbahn` zu `IhBBergbahn` und fügt weitere Themen für Planung, Betrieb und Aktuelles an.
 [#fig15]
 image::userhb_fig15.svg[IlisTour.IhBBergbahnen erweitert NatTour.Bergbahnen. Die Klasse IhBBergbahn spezialisiert Bergbahn und verbindet Betriebszeit, Betriebsentscheid und Zustandsmeldung mit der Bahn.]
 
@@ -91,11 +91,11 @@ Zusätzlich möchten die Ilistaler auch Pisten und Gasthäuser beschreiben. Sie 
 [#fig16]
 image::userhb_fig16.svg[IlisTour verbindet Piste mit Pistenzustand. Gasthaus ist mit Hauseingang aus dem Modell Gebaeudeadressen verbunden.]
 
-Besonders bei den Gasthäusern stellen sich wieder Fragen. Wie soll z.B. der Schnellimbiss INTERLUNCH bildlich dargestellt werden? Man weiss zwar, dass er an der Dorfstrasse 27 liegt. Aber damit kann man kein Symbol auf dem Plan platzieren! Die Lösung liegt in der Nutzung der Gebäudeadressen. Dort gibt es eine Klasse Hauseingang, die auch ein Lageattribut (in Landeskoordinaten) aufweist. In der Klasse Gasthaus wird darum gar keine Adresse geführt, sondern eine Beziehung zum Hauseingang definiert. Konkret wird das Objekt, welches dem Hotel Sonne entspricht, mit dem Hauseingang-Objekt verbunden, das die Dorfstrasse 27 beschreibt.
+Besonders bei den Gasthäusern stellen sich wieder Fragen. Wie soll z. B. der Schnellimbiss INTERLUNCH bildlich dargestellt werden? Man weiss zwar, dass er an der Dorfstrasse 27 liegt. Aber damit kann man kein Symbol auf dem Plan platzieren! Die Lösung liegt in der Nutzung der Gebäudeadressen. Dort gibt es eine Klasse Hauseingang, die auch ein Lageattribut (in Landeskoordinaten) aufweist. In der Klasse Gasthaus wird darum gar keine Adresse geführt, sondern eine Beziehung zum Hauseingang definiert. Konkret wird das Objekt, welches dem Hotel Sonne entspricht, mit dem Hauseingang-Objekt verbunden, das die Dorfstrasse 27 beschreibt.
 
 ==== Wie implementieren die Ilistaler ihre Spezialitäten?
 
-Ein Konzept regelt die Anforderungen, nicht aber die Implementation. In der Implementation ist man grundsätzlich frei. Die Ilishornbahnen haben sich für ein standardisiertes Programmpaket (LiftSys) entschieden, das allerdings nur Daten gemäss dem erweiterten Modell behandeln kann. Es ist aber ohne weiteres zulässig, auf die Klasse Bergbahn zu verzichten und deren Attribute gleich in der Klasse IhBBergbahn einzufügen.
+Ein Konzept regelt die Anforderungen, nicht aber die Implementation. In der Implementation ist man grundsätzlich frei. Die Ilishornbahnen haben sich für ein standardisiertes Programmpaket (LiftSys) entschieden, das allerdings nur Daten gemäss dem erweiterten Modell behandeln kann. Es ist aber ohne weiteres zulässig, auf die Klasse `Bergbahn` zu verzichten und deren Attribute gleich in der Klasse `IhBBergbahn` einzufügen.
 
 .Das Programmpaket für den Ilistaler Tourismus braucht sich nur grob ans konzeptuelle Modell zu halten. Es kann zum Beispiel intern zwei Objektklassen zu einer einzigen zusammenfassen. Wichtig ist nur, dass das Paket in der Lage ist, die Daten in jenem Format zu liefern, das dem konzeptuellen Modell entspricht.
 [#fig17]
@@ -105,7 +105,7 @@ Analog zur Behandlung der Klassen gemäss Konzept stellen sich verschiedene weit
 
 ==== Wie schicken die Ilistaler ihre Daten an den nationalen Tourismusverband?
 
-Nachdem das LiftSys-Programmpaket eingerichtet und die Daten erfasst sind, stellt sich wieder die Frage, wie die Daten dem nationalen Verband übermittelt werden können. Dieser will natürlich nicht alle Daten, sondern nur diejenigen, die ihn interessieren. Der nationale Verband ist z.B. weder an Pisten noch an der Eignung für Wanderer und Schlittler interessiert.
+Nachdem das LiftSys-Programmpaket eingerichtet und die Daten erfasst sind, stellt sich wieder die Frage, wie die Daten dem nationalen Verband übermittelt werden können. Dieser will natürlich nicht alle Daten, sondern nur diejenigen, die ihn interessieren. Der nationale Verband ist z. B. weder an Pisten noch an der Eignung für Wanderer und Schlittler interessiert.
 
 [.keypoint]
 ****
@@ -119,7 +119,7 @@ Die Ilistaler wollen darum dem nationalen Verband die Daten der Themen Bergbahne
 Bei einem **modellbasierten Transfer** gibt es nicht ein ganz bestimmtes **Transferformat**. Vielmehr richtet sich das Format nach dem Datenmodell.
 ****
 
-Jede Modellierungsmethode (z.B. INTERLIS, oder die Definitionen, mit denen ein bestimmtes Programmpaket eingerichtet wird) stellt bestimmte Ausdrucksmittel (Objektklassen, Attribute, Typen, Beziehungen, Tabellen, Kolonnen, usw.) zur Verfügung. Für jedes solche Ausdrucksmittel wird unabhängig vom konkreten Datenmodell geregelt, welche Wirkungen es auf den Transfer hat. Von einem konkreten Transferformat, also der genauen Reihenfolge der Zeichen, welche die jeweiligen Daten repräsentieren, kann man somit erst sprechen, wenn das zugehörige Datenmodell bekannt ist. Ja, das Transferformat ergibt sich direkt aus dem Datenmodell.
+Jede Modellierungsmethode (z. B. INTERLIS, oder die Definitionen, mit denen ein bestimmtes Programmpaket eingerichtet wird) stellt bestimmte Ausdrucksmittel (Objektklassen, Attribute, Typen, Beziehungen, Tabellen, Kolonnen, usw.) zur Verfügung. Für jedes solche Ausdrucksmittel wird unabhängig vom konkreten Datenmodell geregelt, welche Wirkungen es auf den Transfer hat. Von einem konkreten Transferformat, also der genauen Reihenfolge der Zeichen, welche die jeweiligen Daten repräsentieren, kann man somit erst sprechen, wenn das zugehörige Datenmodell bekannt ist. Ja, das Transferformat ergibt sich direkt aus dem Datenmodell.
 
 Wäre LiftSys in der Lage, das interne Datenmodell direkt gemäss dem konzeptuellen Datenmodell aufzubauen, und würde es zusätzlich die Umsetzung der Daten in Transferdateien gemäss den Spezifikationen von INTERLIS unterstützen, wäre alles kein Problem.
 Die Transferdateien könnten genau so einfach erstellt werden wie mit dem Testprogramm des Verbandes.
@@ -161,10 +161,10 @@ Die Umlaute gehören zum erlaubten Zeichenvorrat von INTERLIS. Aber bei der Konv
 
 [.keypoint]
 ****
-Polymorphes Lesen erlaubt, dass die Daten gemäss einem «reduzierten» Modell, d.h. einem Modell, das zusätzliche Erweiterungen noch nicht kennt, gelesen werden können.
+Polymorphes Lesen erlaubt, dass die Daten gemäss einem «reduzierten» Modell, d. h. einem Modell, das zusätzliche Erweiterungen noch nicht kennt, gelesen werden können.
 ****
 
-Die Ilistaler haben die Daten mit allen Erweiterungen gemäss dem Ilistaler Modell geschickt. XTF 2.4 enthält keine Alias-Tabelle mehr. Darum muss NatTourSys aus den Modellen wissen, dass eine IhBBergbahn eine Bergbahn ist. So kann es die gemeinsamen Eigenschaften lesen und die zusätzlichen Angaben übergehen.
+Die Ilistaler haben die Daten mit allen Erweiterungen gemäss dem Ilistaler Modell geschickt. XTF 2.4 enthält keine Alias-Tabelle mehr. Darum muss NatTourSys aus den Modellen wissen, dass eine `IhBBergbahn` eine Bergbahn ist. So kann es die gemeinsamen Eigenschaften lesen und die zusätzlichen Angaben übergehen.
 
 [.small]
 <<_erben_wird_mode>> erläutert näher, wofür Erweiterungen nützlich sind. <<_die_ilistaler_daten_unterwegs>> befasst sich mit den Details des Datentransfers.

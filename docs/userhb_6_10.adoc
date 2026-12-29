@@ -55,13 +55,13 @@ CLASS Windmesser =
 END Windmesser;
 ----
 
-Das Attribut Wind umfasst also sechs Elemente (Messwerte je mit Windrichtung und Windgeschwindigkeit). Mit LIST OF wird ausgesagt, dass die Reihenfolge relevant ist (z.B. der neuste Wert zuerst). Wäre die Reihenfolge nicht relevant, würde man BAG OF schreiben. Ähnlich wie bei den Beziehungen kann angegeben werden, wie viele Elemente minimal und maximal aufgeführt sein können.
+Das Attribut `Wind` umfasst also sechs Elemente (Messwerte je mit Windrichtung und Windgeschwindigkeit). Mit `LIST OF` wird ausgesagt, dass die Reihenfolge relevant ist (z. B. der neuste Wert zuerst). Wäre die Reihenfolge nicht relevant, würde man `BAG OF` schreiben. Ähnlich wie bei den Beziehungen kann angegeben werden, wie viele Elemente minimal und maximal aufgeführt sein können.
 
 ==== Strukturen und Klassen
 
 Strukturen und (Objekt-)Klassen sind einander formal sehr ähnlich. Sachlich bestehen aber erhebliche Unterschiede. Eine Klasse (Bahngesellschaft, Windmesser) beschreibt, wie Objekte  aufgebaut sind. Eine Struktur beschreibt, wie kompliziertere Eigenschaften von Objekten (Windangabe) aufgebaut sind. Eine Struktur dient also dem gleichen Zweck wie ein Wertebereich, nämlich der Beschreibung wie ein Attribut aufgebaut ist. Manchmal bedarf es nur dann einer Struktur, wenn die Eigenschaft detaillierter beschrieben werden soll, während bei einfacher Beschreibung die Angabe eines Wertebereichs genügt (vgl. <<_wie_ticken_die_ilistaler_modellierung_von_zeit>>).
 
-Die Instanzen von Klassen sind Objekte mit einer Eigenständigkeit (Ilishornbahnen, Windmesser auf der Ilisegg). Die Instanzen von Strukturen sind Strukturelemente  (Wind mit 180 km/h aus NE). Der Wert eines Strukturattributes kann genau ein Strukturelement oder eine Menge von Strukturelementen (BAG OF, LIST OF) umfassen.
+Die Instanzen von Klassen sind Objekte mit einer Eigenständigkeit (Ilishornbahnen, Windmesser auf der Ilisegg). Die Instanzen von Strukturen sind Strukturelemente (Wind mit 180 km/h aus NE). Der Wert eines Strukturattributes kann genau ein Strukturelement oder eine Menge von Strukturelementen (`BAG OF`, `LIST OF`) umfassen.
 
 [.keypoint]
 ****
@@ -74,7 +74,7 @@ Für gewisse Fälle ist es nötig, dass zur Beschreibung einer Eigenschaft auf e
 
 ==== Linien sind spezielle Strukturen
 
-Das Attribut Verlauf der Piste (vgl. <<_einfache_konzeptuelle_sicht_einer_linie>>) ist als AhlandLinie, diese als POLYLINE definiert. Eine POLYLINE kann man als eine Menge von Linienstücken verstehen (vgl. <<_linienstücke>>). Die Definition als POLYLINE ist also nur eine abgekürzte Schreibweise für eine geordnete Menge von Strukturen, wobei die Strukturelemente einer bestimmten Strukturdefinition entsprechen:
+Das Attribut `Verlauf` der Piste (vgl. <<_einfache_konzeptuelle_sicht_einer_linie>>) ist als `AhlandLinie`, diese als `POLYLINE` definiert. Eine `POLYLINE` kann man als eine Menge von Linienstücken verstehen (vgl. <<_linienstücke>>). Die Definition als `POLYLINE` ist also nur eine abgekürzte Schreibweise für eine geordnete Menge von Strukturen, wobei die Strukturelemente einer bestimmten Strukturdefinition entsprechen:
 
 [source, interlis]
 ----

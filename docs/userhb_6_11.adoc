@@ -19,7 +19,7 @@ Es ist ja tatsächlich keine grosse Sache, ein Kästchen auf Papier um einige Ze
 
 ==== Sprachabhängige Bezeichnungen als Strukturelemente
 
-Besser ist es daher, wenn die konkrete Sprache gar nicht im Datenmodell vorkommt. In der folgenden neuen Version weist eine Bahngesellschaft eine Menge von Bahnbezeichnungen auf. Da der Umgang mit mehreren Sprachen ein häufiges Anliegen ist, erbt die Struktur Bahnbezeichnung die Grundstruktur Bezeichnung, welche die Sprache und einen Text umfasst.
+Besser ist es daher, wenn die konkrete Sprache gar nicht im Datenmodell vorkommt. In der folgenden neuen Version weist eine Bahngesellschaft eine Menge von Bahnbezeichnungen auf. Da der Umgang mit mehreren Sprachen ein häufiges Anliegen ist, erbt die Struktur `Bahnbezeichnung` die Grundstruktur `Bezeichnung`, welche die Sprache und einen Text umfasst.
 
 [source, interlis]
 ----
@@ -55,7 +55,7 @@ Um Bezeichnungen in einer anderen Sprache hinzuzufügen, sind nur neue Daten zu 
 
 Wer kennt schon die Sprachabkürzung für das Rätoromanische? rr? rm! Im Rahmen des nationalen Verbandes ist es klar, welche Sprachen für die Bezeichnungen der Bahngesellschaften in Frage kommen. Bei der Erfassung einer Bahn ist in der Regel nur eine Abkürzung zu beachten. Die kann man sich gut merken, weshalb der nationale Tourismusverband sein Modell wie oben beschrieben aufgebaut hat.
 
-Wäre dies nicht der Fall gewesen, hätte man ein Modell gewählt, bei dem die Sprachen eigentliche Objekte sind. Das Sprachobjekt würde die Abkürzung und z.B. den Namen je als Text in der eigenen Sprache und in englisch enthalten.
+Wäre dies nicht der Fall gewesen, hätte man ein Modell gewählt, bei dem die Sprachen eigentliche Objekte sind. Das Sprachobjekt würde die Abkürzung und z. B. den Namen je als Text in der eigenen Sprache und in englisch enthalten.
 
 .In dieser Variante verweist die (Sprach)Bezeichnung (eine Struktur) auf die Sprache (eine normale Objektklasse).
 [#fig46]

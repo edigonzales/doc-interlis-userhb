@@ -53,11 +53,11 @@ Lage: COORD 480000 .. 850000.00 [m] {AhlandSys[1]},
              60000 .. 320000.00 [m] {AhlandSys[2]};
 ----
 
-Die erste Dimension der Koordinate entspricht der ersten Achse des Koordinatensystems mit Namen «AhlandSys», die zweite Dimension der zweiten Achse des gleichen Systems.
+Die erste Dimension der Koordinate entspricht der ersten Achse des Koordinatensystems mit Namen `AhlandSys`, die zweite Dimension der zweiten Achse des gleichen Systems.
 
 ==== Angaben zum Koordinatensystem – Metadaten
 
-Ist «AhlandSys» ein kartesisches, ein ellipsoidisches System? Wie heissen die Achsen? Gibt es Zusammenhänge (z.B. Kartenprojektionen) zu anderen Koordinatensystemen? All diese Angaben können selbst wieder mittels Daten beschrieben werden. Damit klar ist, wie diese Daten strukturiert sind, wird dafür ebenfalls ein Datenmodell formuliert. Ein solches Modell heisst Metamodell, die zugehörigen Daten Metadaten, weil sie dazu dienen, die eigentlichen Daten zu beschreiben.
+Ist `AhlandSys` ein kartesisches, ein ellipsoidisches System? Wie heissen die Achsen? Gibt es Zusammenhänge (z. B. Kartenprojektionen) zu anderen Koordinatensystemen? All diese Angaben können selbst wieder mittels Daten beschrieben werden. Damit klar ist, wie diese Daten strukturiert sind, wird dafür ebenfalls ein Datenmodell formuliert. Ein solches Modell heisst Metamodell, die zugehörigen Daten Metadaten, weil sie dazu dienen, die eigentlichen Daten zu beschreiben.
 
 [.small]
 Die Daten zu einem Metamodell sind in einem anderen, formaleren Sinn «meta» als Angaben zu Herkunft oder Preis (vgl. <<_standardisierte_datenmodelle>>). Für beides ist jedoch unglücklicherweise dieselbe Bezeichnung verbreitet.
@@ -79,7 +79,7 @@ REFSYSTEM BASKET CoordSystems ~ CoordSys.CoordsysTopic
   OBJECTS OF GeoCartesian2D: AhlandSys;
 ----
 
-Sie haben auf der Grundlage des allgemeinen Modells für Koordinatensysteme (CoordSys) ihr Landessystem präzis definiert. Für die Lage wurde dafür in den entsprechenden Daten ein Objekt der Klasse GeoCartesian2D mit dem Namen AhlandSys eingetragen. Die Existenz dieses Dateneintrags wird mittels OBJECTS OF im Modell angemerkt. Das Koordinatensystem „AhlandSys“ ist damit im Modell verfügbar. Bei der Anwendung des Systems muss der Name des Metadatenbestands (CoordSystems) nur erwähnt werden, wenn im aktuellen Modellierungsteil mehrere solche Metadatenbestände definiert sind.
+Sie haben auf der Grundlage des allgemeinen Modells für Koordinatensysteme (`CoordSys`) ihr Landessystem präzis definiert. Für die Lage wurde dafür in den entsprechenden Daten ein Objekt der Klasse `GeoCartesian2D` mit dem Namen `AhlandSys` eingetragen. Die Existenz dieses Dateneintrags wird mittels `OBJECTS OF` im Modell angemerkt. Das Koordinatensystem `AhlandSys` ist damit im Modell verfügbar. Bei der Anwendung des Systems muss der Name des Metadatenbestands (`CoordSystems`) nur erwähnt werden, wenn im aktuellen Modellierungsteil mehrere solche Metadatenbestände definiert sind.
 
 [source, interlis]
 ----

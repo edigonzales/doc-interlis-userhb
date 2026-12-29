@@ -27,4 +27,4 @@ CLASS IhBBergbahn =
 END IhBBergbahn;
 ----
 
-Internet-Adressen haben aber nichts mit einem Schweizer Kanton zu tun – oder wenn schon, dann allenfalls mit Genf, wo am CERN der erste Web-Browser entwickelt wurde. URI ist schlicht die Abkürzung von Uniform Resource Identifier. Die meist für Web-Seiten benutzten Uniform Resource Locators (URLs) sind spezielle URIs.
+Internet-Adressen haben aber nichts mit einem Schweizer Kanton zu tun – oder wenn schon, dann allenfalls mit Genf, wo am CERN der erste Web-Browser entwickelt wurde. `URI` ist schlicht die Abkürzung von Uniform Resource Identifier. Die meist für Webseiten benutzten Uniform Resource Locators (URLs) sind spezielle URIs.

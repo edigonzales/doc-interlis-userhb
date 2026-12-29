@@ -12,7 +12,7 @@ CLASS Billettart =
 END Billettart;
 ----
 
-Immer wenn die Daten im System präsentiert oder als Daten für das WebSys bereitgestellt werden, werden die Euro- und Dollarpreise neu aus den Preisen in der Landeswährung berechnet. Die Berechnung erfolgt durch die beiden Funktionen TALERtoEUR bzw. TALERtoUSD. Aber woher soll das LiftSys im Speziellen, aber auch irgendein anderes System wissen, was diese Funktion leisten soll?
+Immer wenn die Daten im System präsentiert oder als Daten für das WebSys bereitgestellt werden, werden die Euro- und Dollarpreise neu aus den Preisen in der Landeswährung berechnet. Die Berechnung erfolgt durch die beiden Funktionen `TALERtoEUR` bzw. `TALERtoUSD`. Aber woher soll das LiftSys im Speziellen, aber auch irgendein anderes System wissen, was diese Funktion leisten soll?
 
 Die wichtigste Information besteht aus konzeptueller Sicht in der Tatsache, dass die beiden Fremdwährungspreise nicht als eigenständige Daten behandelt, sondern aus dem Talerpreis abgeleitet werden. Dafür reicht es aus, für eine bestimmte Funktion den Namen und ihre Parameter festzulegen.
 
@@ -22,7 +22,7 @@ FUNCTION TALERtoEUR (Taler: NUMERIC [Ahland.Taler]): NUMERIC [EUR]
                      !! Umrechnung in Euro !!;
 ----
 
-Die eigentliche Leistung der Funktion wird nur als Erläuterung zwischen !! angegeben. Die Implementation bleibt Sache der Systeme. Solche Definitionen sollen auf wenige Basismodelle beschränkt sein, denn sie müssen mit den Herstellern der Systeme vereinbart werden. In INTERLIS 2.4 können Funktionen auch ohne Kontrakt definiert werden. Das Schlüsselwort `CONTRACTED` im folgenden Beispiel ist weiterhin zulässig und hat keine Wirkung mehr.
+Die eigentliche Leistung der Funktion wird nur als Erläuterung zwischen `!!` angegeben. Die Implementation bleibt Sache der Systeme. Solche Definitionen sollen auf wenige Basismodelle beschränkt sein, denn sie müssen mit den Herstellern der Systeme vereinbart werden. In INTERLIS 2.4 können Funktionen auch ohne Kontrakt definiert werden. Das Schlüsselwort `CONTRACTED` im folgenden Beispiel ist weiterhin zulässig und hat keine Wirkung mehr.
 
 [source, interlis]
 ----
@@ -58,7 +58,7 @@ PARAMETER
   USDKurs: 0.000 .. 5.000 [Ahland.Taler];
 
 CLASS Billettart =
-  Name: Text * 100;
+  Name: TEXT*100;
   Preis_TALER: 0.00 .. 5000.00 [Ahland.Taler];
   Preis_EUR: 0 .. 4000 [EUR] := ToCurrency (Preis_TALER, PARAMETER EURKurs);
   Preis_USD: 0 .. 4000 [USD] := ToCurrency (Preis_TALER, PARAMETER USDKurs);

@@ -4,7 +4,7 @@ Hundert Zeichen für den Namen einer Bahn mögen im allgemeinen Fall ja angemess
 
 Aber eine Tramlinie mit hundert Buchstaben? Hier reichen fünf Zeichen definitiv aus.
 
-.{figure-caption} {counter:figure-number}. Für den Namen einer Tramlinie reichen fünf Zeichen aus: Der Typ der Eigenschaft «Name» wird von der Unterklasse verfeinert (präzisiert). Dasselbe in der Schreibweise von INTERLIS.
+.{figure-caption} {counter:figure-number}. Für den Namen einer Tramlinie reichen fünf Zeichen aus: Der Typ der Eigenschaft `Name` wird von der Unterklasse verfeinert (präzisiert). Dasselbe in der Schreibweise von INTERLIS.
 [#fig27.figure]
 --
 image::userhb_fig27.svg[Bergbahn und Tramlinie erben von Bahn. Tramlinie verkürzt den Namen auf fünf Zeichen.]

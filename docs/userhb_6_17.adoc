@@ -2,7 +2,7 @@
 
 ==== Allgemeines
 
-Wenn im Rahmen der Modellierung von Sichten gesprochen wird, ist natürlich nicht die Aussicht vom Ilishorn mit dem schönen Blick auf das Krummhorn gemeint. Und doch gibt es eine Ähnlichkeit zwischen den beiden Arten von Sichten. Auf der topographischen Karte sind das Ilishorn, das Krummhorn und all die weiteren Berge, Täler und Dörfer eingezeichnet und dabei die Höhe mit Zahlen und Höhenschichtlinien verdeutlicht. Die Karte zeigt die Aussicht vom Ilishorn nicht direkt. Sie enthält aber die nötigen Angaben, aus denen geübte Kartenleser die Aussicht vom Ilishorn ableiten. Auf Grund der Karte ist klar, dass der Spitz, der links hinter dem Krummhorn hervorschaut, der «Schwarze Zahn» ist.
+Wenn im Rahmen der Modellierung von Sichten gesprochen wird, ist natürlich nicht die Aussicht vom Ilishorn mit dem schönen Blick auf das Krummhorn gemeint. Und doch gibt es eine Ähnlichkeit zwischen den beiden Arten von Sichten. Auf der topografischen Karte sind das Ilishorn, das Krummhorn und all die weiteren Berge, Täler und Dörfer eingezeichnet und dabei die Höhe mit Zahlen und Höhenschichtlinien verdeutlicht. Die Karte zeigt die Aussicht vom Ilishorn nicht direkt. Sie enthält aber die nötigen Angaben, aus denen geübte Kartenleser die Aussicht vom Ilishorn ableiten. Auf Grund der Karte ist klar, dass der Spitz, der links hinter dem Krummhorn hervorschaut, der «Schwarze Zahn» ist.
 
 In der Analogie entsprechen die Objektklassen, Strukturen und Beziehungen eines Modells der Karte. Sie sind ein sachgerechtes Abbild der Realität, ohne dass ein bestimmter Verwendungszweck vorgegeben ist. Die Sichten eines Modells entsprechen der Aussicht vom Ilishorn. Sie unterstützen einen bestimmten Verwendungszweck. Sie nehmen dazu auf die Grundlagen oder andere Sichten Bezug und formen sie so um, dass der Verwendungszweck möglichst gut unterstützt werden kann.
 
@@ -27,7 +27,7 @@ Der detaillierte Trasseeverlauf interessiert vielleicht nicht, wohl aber die Lä
 Die wesentlichste Eigenschaft einer Sicht ist ihr **Bildungsgesetz**. Es legt fest, wie aus den Ausgangsobjekten abgeleitete Sichtobjekte entstehen.
 ****
 
-Beispielsweise ist die Sicht «PersonMitAltersangabe» von der Objektklasse «Person» abgeleitet, der so genannten Basis. Eine einzelne PersonMitAltersangabe trägt dieselben Eigenschaften (ALL OF) mit genau denselben Werten wie die ursprüngliche Person. Zusätzlich fügt die Sicht aber noch eine weitere Eigenschaft «Alter» hinzu. Das Alter bestimmt sich (:=) aus der Differenz von Jahrgang und laufendem Jahr.
+Beispielsweise ist die Sicht `PersonMitAltersangabe` von der Objektklasse `Person` abgeleitet, der so genannten Basis. Eine einzelne `PersonMitAltersangabe` trägt dieselben Eigenschaften (`ALL OF`) mit genau denselben Werten wie die ursprüngliche Person. Zusätzlich fügt die Sicht aber noch eine weitere Eigenschaft `Alter` hinzu. Das Alter bestimmt sich (`:=`) aus der Differenz von Jahrgang und laufendem Jahr.
 
 [source, interlis]
 ----
@@ -40,19 +40,19 @@ VIEW PersonMitAltersangabe
 END PersonMitAltersangabe;
 ----
 
-In diesem Beispiel gibt es für jedes Objekt der Basisklasse genau ein virtuelles Sicht-Objekt, also zu jeder Person eine entsprechende PersonMitAltersangabe.
+In diesem Beispiel gibt es für jedes Objekt der Basisklasse genau ein virtuelles Sicht-Objekt, also zu jeder Person eine entsprechende `PersonMitAltersangabe`.
 
 [.keypoint]
 ****
-Das einfachste Bildungsgesetz einer Sicht ist die **Projektion (PROJECTION)**. Sie baut auf der Basis auf, übernimmt einzelne (oder auch alle) Attribute in einer beliebigen Reihenfolge und kann weitere, abgeleitete Attribute beifügen. Sie dient damit vor allem dazu, Attribute der bisherigen Objekte in eine nutzungsfreundliche Form zu bringen.
+Das einfachste Bildungsgesetz einer Sicht ist die **Projektion** (`PROJECTION`). Sie baut auf der Basis auf, übernimmt einzelne (oder auch alle) Attribute in einer beliebigen Reihenfolge und kann weitere, abgeleitete Attribute beifügen. Sie dient damit vor allem dazu, Attribute der bisherigen Objekte in eine nutzungsfreundliche Form zu bringen.
 ****
 
-Der nationale Tourismusverband hat eine abstrakte Klasse «Tarifbereich» definiert. Im Ilistal will man jedoch nicht einzeln aufzählen, welche Bahnen an welchem Tarifbereich teilnehmen.
-Stattdessen gibt es dort räumlich umgrenzte Tarifbereiche, die im Modell mit der Klasse «TarifbereichInGegend» beschrieben sind. Diese Klasse besitzt eine Eigenschaft «Gegend» für das geographisch umgrenzte Gültigkeitsgebiet.
+Der nationale Tourismusverband hat eine abstrakte Klasse `Tarifbereich` definiert. Im Ilistal will man jedoch nicht einzeln aufzählen, welche Bahnen an welchem Tarifbereich teilnehmen.
+Stattdessen gibt es dort räumlich umgrenzte Tarifbereiche, die im Modell mit der Klasse `TarifbereichInGegend` beschrieben sind. Diese Klasse besitzt eine Eigenschaft `Gegend` für das geografisch umgrenzte Gültigkeitsgebiet.
 
-Eine Bahn, deren Tal- und Bergstation innerhalb der Gegend eines solchen räumlichen Tarifbereichs liegt, akzeptiert automatisch dessen Billette.
+Eine Bahn, deren Tal- und Bergstation innerhalb der Gegend eines solchen räumlichen Tarifbereichs liegen, akzeptiert automatisch dessen Billette.
 
-.Welche Bergbahn liegt in der Gegend von welchem Tarifbereich? Die Ilistaler interessieren sich für alle Paare aus Bergbahn Bb und TarifbereichInGegend T, bei denen zwei Bedingungen gelten: Die Talstation von Bb muss in der Gegend von T liegen, und ebenso muss auch die Bergstation von Bb in der Gegend von T liegen.
+.Welche Bergbahn liegt in der Gegend von welchem Tarifbereich? Die Ilistaler interessieren sich für alle Paare aus `Bergbahn` (Kürzel `Bb`) und `TarifbereichInGegend` (Kürzel `T`), bei denen zwei Bedingungen gelten: Die Talstation von `Bb` muss in der Gegend von `T` liegen, und ebenso muss auch die Bergstation von `Bb` in der Gegend von `T` liegen.
 [#fig62]
 image::userhb_fig62.svg[Beide Stationen der linken Bahn liegen nur im linken Tarifbereich, die der mittleren Bahn in beiden und die der rechten Bahn nur im rechten Tarifbereich.]
 
@@ -60,7 +60,7 @@ Aber welche Bergbahn liegt nun konkret in der Gegend von welchem Tarifbereich? A
 
 [.keypoint]
 ****
-Das wohl wichtigste Bildungsgesetz einer Sicht ist die **Verbindung (JOIN)**. Sie verbindet mehrere Basisobjekte zu einem Sichtobjekt. Die Verbindung ist insbesondere als Basis für abgeleitete Beziehungen von Bedeutung.
+Das wohl wichtigste Bildungsgesetz einer Sicht ist die **Verbindung** (`JOIN`). Sie verbindet mehrere Basisobjekte zu einem Sichtobjekt. Die Verbindung ist insbesondere als Basis für abgeleitete Beziehungen von Bedeutung.
 ****
 
 [source, interlis]
@@ -74,12 +74,12 @@ VIEW BergbahnenInGegend
 END BergbahnenInGegend;
 ----
 
-Mit der Verbindung werden zunächst sämtliche Paare gebildet: Jedes Objekt der Klasse Bergbahn wird mit jedem Objekt der Klasse TarifbereichInGegend zu einem virtuellen Sichtobjekt verbunden.
+Mit der Verbindung werden zunächst sämtliche Paare gebildet: Jedes Objekt der Klasse `Bergbahn` wird mit jedem Objekt der Klasse `TarifbereichInGegend` zu einem virtuellen Sichtobjekt verbunden.
 
-Mit dem WHERE-Teil wird die Menge aller Sichtobjekte auf jene eingeschränkt, bei denen die Bedingungen erfüllt sind. Damit bleiben nur jene Paare aus Bergbahn _Bb_ und Tarifbereich _T_ übrig, wo Tal- und Bergstation von _Bb_ im Gebiet von _T_ liegt. In der obigen Abbildung erfüllen von den sechs möglichen Paaren (drei Bahnen x zwei Tarifbereiche) vier die Bedingung.
+Die Klausel `WHERE` wählt jene Sichtobjekte aus, die beide Bedingungen erfüllen. Damit bleiben nur jene Paare aus Bergbahn `Bb` und Tarifbereich `T` übrig, bei denen Tal- und Bergstation von `Bb` im Gebiet von `T` liegen. In der obigen Abbildung erfüllen von den sechs möglichen Paaren (drei Bahnen × zwei Tarifbereiche) vier die Bedingung.
 
 
-.Betrachtet man in der letzten Abbildung sämtliche Kombinationen aus Bergbahn Bb und Tarifbereich T, so liegt nur bei vier der sechs Paare die Berg- und Talstation von Bb in der Gegend von T.
+.Betrachtet man in der letzten Abbildung sämtliche Kombinationen aus Bergbahn `Bb` und Tarifbereich `T`, so liegen nur bei vier der sechs Paare beide Stationen von `Bb` in der Gegend von `T`.
 [#fig63]
 image::userhb_fig63.svg[Für den linken Tarifbereich ergeben sich von links nach rechts ja, ja, nein. Für den rechten ergeben sich nein, ja, ja. Vier der sechs Paare erfüllen die Bedingung.]
 
@@ -87,7 +87,7 @@ In einem letzten Schritt wird wie bei einer Projektion bestimmt, welche Eigensch
 
 Gibt es zu einer Bergbahn keinen Tarifbereich, kommt sie in der Sicht nicht vor. Mit einer besonderen Verbindung (so genannte «**Outer Join**») wird verlangt, dass auch dann ein Sichtobjekt entstehen soll, wenn zu einer Bergbahn kein Tarifbereich besteht. Für die konkrete Anwendung der Bergbahnen und Tarifbereiche macht dies allerdings kaum einen Sinn.
 
-Möchte man ein Verzeichnis aller Koordinaten von Tal- und Bergstationen, steht dem die Tatsache entgegen, dass diese Koordinaten als einzelne Attribute der Bergbahnen aufbewahrt sind. Mit der Vereinigung (UNION) können sie aber zu einer Menge von gleichberechtigten Sichtobjekten zusammengefasst werden.
+Möchte man ein Verzeichnis aller Koordinaten von Tal- und Bergstationen, steht dem die Tatsache entgegen, dass diese Koordinaten als einzelne Attribute der Bergbahnen aufbewahrt sind. Mit der Vereinigung (`UNION`) können sie aber zu einer Menge von gleichberechtigten Sichtobjekten zusammengefasst werden.
 
 [source, interlis]
 ----
@@ -102,7 +102,7 @@ END StationsKoordinaten;
 Die Menge der Sichtobjekte ist hier gleich der doppelten Menge der Bergbahnen. Einmal werden sie unter dem Aspekt Talstation, einmal unter dem Aspekt Bergstation ausgewertet.
 Das Attribut wird je nachdem gemäss dem Lageattribut von Tal- bzw. Bergstation gesetzt.
 
-**Zusammenfassung (AGGREGATION)** und **Aufschlüsselung (INSPECTION)** haben mit Strukturattributen zu tun. Eine Zusammenfassung fasst Objekte, die bestimmte gleiche Eigenschaften aufweisen, zu einem einzigen Objekt zusammen. Im Rahmen des Sichtobjekts stehen die bisherigen Objekte als Elemente eines Strukturattributes zur Verfügung (vgl. <<_schrittweiser_aufbau_von_sichten>>). Eine Aufschlüsselung sorgt umgekehrt dafür, dass aus Strukturelementen eigenständige Sichtobjekte werden (vgl. <<_eindeutigkeitsbedingungen>>).
+**Zusammenfassung** (`AGGREGATION`) und **Aufschlüsselung** (`INSPECTION`) haben mit Strukturattributen zu tun. Eine Zusammenfassung fasst Objekte, die bestimmte gleiche Eigenschaften aufweisen, zu einem einzigen Objekt zusammen. Im Rahmen des Sichtobjekts stehen die bisherigen Objekte als Elemente eines Strukturattributes zur Verfügung (vgl. <<_schrittweiser_aufbau_von_sichten>>). Eine Aufschlüsselung sorgt umgekehrt dafür, dass aus Strukturelementen eigenständige Sichtobjekte werden (vgl. <<_eindeutigkeitsbedingungen>>).
 
 ==== Schrittweiser Aufbau von Sichten
 
@@ -124,7 +124,7 @@ END Bergbahn;
 
 Aber wie kann das nun aus den Originaldaten abgeleitet werden? Das ist gar nicht so einfach. Einer Bergbahn können mehrere Tarifbereiche zugeordnet sein, welchen ihrerseits wieder mehrere Billettarten zugeordnet sind. Zudem gibt es Tarifbereiche, die alle Bergbahnen einer Gegend umfassen.
 
-Der letzte Aspekt ist zum Glück schon erledigt, weil es eine abstrakte Beziehung zwischen Bergbahn und Tarifbereich gibt, die «Gültigkeit». Sie wird einerseits durch eine explizite Beziehung zwischen den beiden Klassen realisiert («GültigkeitExplizit»). Andererseits kann von der Sicht «BergbahnenInGegend» abgeleitet werden, welche Bahnen aufgrund ihrer Lage die Billette eines Tarifbereichs anerkennen.
+Der letzte Aspekt ist zum Glück schon erledigt, weil es eine abstrakte Beziehung zwischen Bergbahn und Tarifbereich gibt, die «Gültigkeit». Sie wird einerseits durch eine explizite Beziehung zwischen den beiden Klassen realisiert («GültigkeitExplizit»). Andererseits kann von der Sicht `BergbahnenInGegend` abgeleitet werden, welche Bahnen aufgrund ihrer Lage die Billette eines Tarifbereichs anerkennen.
 
 Auf dieser Basis kann eine Sicht definiert werden, welche die Bergbahnen mit den Billettarten verbindet:
 
@@ -158,11 +158,11 @@ VIEW AufBergbahnGueltigeBillettart
 END AufBergbahnGueltigeBillettart;
 ----
 
-Eine solche Zusammenfassung erfolgt mit einer Aggregation. Damit werden alle Objekte der Basissicht, die eine bestimmte Bedingung erfüllen (nämlich dass sie zur gleichen Bergbahn gehören), zu einem Sichtobjekt zusammengefasst. Die Menge aller ursprünglichen Sichtobjekte, die zu einem Ganzen zusammengefasst wurde, steht dabei für Strukturattribute zur Verfügung (AGGREGATES).
+Eine solche Zusammenfassung erfolgt mit einer Aggregation. Damit werden alle Objekte der Basissicht, die eine bestimmte Bedingung erfüllen (nämlich dass sie zur gleichen Bergbahn gehören), zu einem Sichtobjekt zusammengefasst. Die Menge aller ursprünglichen Sichtobjekte, die zu einem Ganzen zusammengefasst wurde, steht dabei für Strukturattribute zur Verfügung (`AGGREGATES`).
 
 ==== Sichten erben
 
-Bereits der nationale Verband hat die Sicht definiert, die alle gültigen Billettarten für jede Bergbahn aufführt (Sicht «AufBergbahnGueltigeBillettart», siehe oben). Die Ilistaler wollen diese Sicht auch benutzen. Sie möchten aber auch in dieser Sicht das Attribut Trasseeverlauf einbeziehen, das sie in der eigenen Erweiterung der Klasse Bergbahn definiert haben.
+Bereits der nationale Verband hat die Sicht definiert, die alle gültigen Billettarten für jede Bergbahn aufführt (Sicht `AufBergbahnGueltigeBillettart`, siehe oben). Die Ilistaler wollen diese Sicht auch benutzen. Sie möchten aber auch in dieser Sicht das Attribut `Trasseeverlauf` einbeziehen, das sie in der eigenen Erweiterung der Klasse `Bergbahn` definiert haben.
 
 [source, interlis]
 ----
@@ -174,7 +174,7 @@ EXTENDS BergbahnUndGueltigeBillettart
 END IhBBergbahnUndGueltigeBillettart;
 ----
 
-Mit der Definition einer zusätzlichen Basis (muss eine Erweiterung einer bisherigen Basis sein) stehen deren Attribute zur Verfügung. Beruht ein Sichtobjekt nicht auf dieser Erweiterung (ist es also keine IhBBergbahn), ist das Attribut undefiniert.
+Mit der Definition einer zusätzlichen Basis (muss eine Erweiterung einer bisherigen Basis sein) stehen deren Attribute zur Verfügung. Beruht ein Sichtobjekt nicht auf dieser Erweiterung (ist es also keine `IhBBergbahn`), ist das Attribut undefiniert.
 
 [.keypoint]
 ****

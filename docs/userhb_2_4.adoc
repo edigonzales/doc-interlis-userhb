@@ -4,9 +4,10 @@
 
 Beim Internet hat man sich für eine relativ einfache Lösung entschieden: Der Situationsplan wird als statisches Bild durch das Programmpaket LiftSys erstellt und danach einem Web-Präsentationssystem (WebSys) zur Verfügung gestellt. Um den aktuellen Zustand der Bahnen abfragen zu können, werden bestimmte Bereiche im Bild markiert. Wird mit der Maus auf einen dieser Flecken geklickt, erscheinen die aktuellen Zustandsdaten der betreffenden Bahn. Zudem sollen die Hotels mit freien Zimmern speziell markiert werden.
 
-==== Für die Web-Seite ist nur der aktuelle Zustand interessant
+[#_für_die_web_seite_ist_nur_der_aktuelle_zustand_interessant]
+==== Für die Webseite ist nur der aktuelle Zustand interessant
 
-Die Ilistaler haben sich Mühe gegeben und ihr Modell vor allem auch für die betrieblichen Daten der Bahnen und Pisten sauber strukturiert. Nur ist leider das Programm, welches laufend die Internetseite aktualisiert, nicht in der Lage, aus der Vielzahl von Betriebszeiten, Betriebsentscheiden und Zustandsmeldungen den jeweils aktuellen Zustand abzuleiten. Der Betreiber möchte einerseits die Daten gemäss dem Thema IhBBillette immer dann erhalten, wenn etwas geändert hat. Andererseits möchte er aber über den betrieblichen Zustand der Bergbahnen alle 20 Minuten eine neue Mitteilung erhalten.
+Die Ilistaler haben sich Mühe gegeben und ihr Modell vor allem auch für die betrieblichen Daten der Bahnen und Pisten sauber strukturiert. Nur ist leider das Programm, welches laufend die Webseite aktualisiert, nicht in der Lage, aus der Vielzahl von Betriebszeiten, Betriebsentscheiden und Zustandsmeldungen den jeweils aktuellen Zustand abzuleiten. Der Betreiber möchte einerseits die Daten gemäss dem Thema `IhBBillette` immer dann erhalten, wenn etwas geändert hat. Andererseits möchte er aber über den betrieblichen Zustand der Bergbahnen alle 20 Minuten eine neue Mitteilung erhalten.
 
 [.keypoint]
 ****
@@ -23,11 +24,12 @@ Die verlangte Sicht verbindet Betriebszeiten, Betriebsentscheide und Wartezeiten
 Von der Anwendung aus gesehen können Sichtobjekte gleich wie Datenobjekte aufgefasst werden. Sichten werden darum auch mittels Sichtklassen beschrieben.
 ****
 
-.Der Bahnzustand ist keine eigenständige Objektklasse, sondern wird über eine Sicht von IhBBergbahn abgeleitet. Die Sicht fasst jene Daten zusammen, die für das Darstellen auf einer Internet-Seite benötigt werden.
+.Der Bahnzustand ist keine eigenständige Objektklasse, sondern wird über eine Sicht von `IhBBergbahn` abgeleitet. Die Sicht fasst jene Daten zusammen, die für das Darstellen auf einer Webseite benötigt werden.
 [#fig20]
 image::userhb_fig20.svg[Die Sicht Bahnzustand leitet InBetrieb, Betriebsschluss und Wartezeit aus IhBBergbahn ab.]
 
-==== Hotels mit freien Betten auf der Web-Seite darstellen
+[#_hotels_mit_freien_betten_auf_der_web_seite_darstellen]
+==== Hotels mit freien Betten auf der Webseite darstellen
 
 Damit WebSys eine zusätzliche Markierung anbringen kann, in welchen Hotels es noch freie Zimmer gibt, braucht es natürlich die nötigen Informationen. Ähnlich wie bei den Zuständen der Bahnen wird darum auch für Hotels eine Sicht definiert. Sie enthält einerseits die nötigen Daten der Gasthausobjekte, andererseits die Lagekoordinaten gemäss dem zugeordneten Hauseingang.
 

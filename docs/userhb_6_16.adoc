@@ -1,7 +1,7 @@
 === Alles Gute kommt von oben – Vorhandene Modelle nutzen
 
-Die Ilistaler haben es gut gemacht: Sie haben nicht alles neu erfunden, sondern vorhandene Modelle (Units, Ahland, Adressen, NatTour) genutzt. Aber ein bisschen gefrevelt haben sie doch. Beispielsweise ist die AhlandLinie sicher nicht typisch für das Ilistal und seine Bergbahnen, sondern würde eigentlich in das landesweite Datenmodell von Ahland gehören.
-Auch WGS84Koord und die Tageszeit sind keine Ilistaler Spezialität.
+Die Ilistaler haben es gut gemacht: Sie haben nicht alles neu erfunden, sondern vorhandene Modelle (`Units`, `Ahland`, `Adressen`, `NatTour`) genutzt. Aber ein bisschen gefrevelt haben sie doch. Beispielsweise ist die `AhlandLinie` sicher nicht typisch für das Ilistal und seine Bergbahnen, sondern würde eigentlich in das landesweite Datenmodell von Ahland gehören.
+Auch `WGS84Koord` und die Tageszeit sind keine Ilistaler Spezialität.
 
 Die Ilistaler haben sich insofern normal verhalten, als sie Dinge, die sie nicht anderswo gefunden haben, dem eigenen Modell beigefügt haben. Verständlich – aber nicht optimal.
 
@@ -10,6 +10,6 @@ Die Ilistaler haben sich insofern normal verhalten, als sie Dinge, die sie nicht
 Fehlende oder falsche Definitionen auf allgemeinerer (höherer) Stufe sollte man nicht einfach hinnehmen, sondern in Zusammenarbeit mit den zuständigen Stellen versuchen, diese Modelle zu verbessern.
 ====
 
-Es ist darum auch sinnvoll, dass grundlegende Typen auf verschiedenen Stufen vordefiniert werden. INTERLIS selbst stellt einige Basismodelle zur Verfügung. Andere Modelle werden durch Anwendergemeinschaften (z.B. Verbände) bereitgestellt. Nochmals andere sind sehr spezifisch, wie etwa dasjenige der Ilishornbahnen.
+Es ist darum auch sinnvoll, dass grundlegende Typen auf verschiedenen Stufen vordefiniert werden. INTERLIS selbst stellt einige Basismodelle zur Verfügung. Andere Modelle werden durch Anwendergemeinschaften (z. B. Verbände) bereitgestellt. Nochmals andere sind sehr spezifisch, wie etwa dasjenige der Ilishornbahnen.
 
 <<_standardisierte_datenmodelle>> nennt einige Bezugsquellen für standardisierte Datenmodelle.

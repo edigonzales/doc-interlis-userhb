@@ -25,7 +25,7 @@ CLASS Bergbahn =
 END Bergbahn;
 ----
 
-Da jetzt alle zulässigen Möglichkeiten aufgezählt sind, herrscht Ordnung. Oft möchte man nun noch weitere Attribute anfügen, z.B. die Anzahl der Plätze in der Bahn. Bei Stand- und Luftseilbahn ist dies das Fassungsvermögen der ganzen Kabine, bei den Ski- und Sesselliften die Anzahl Personen pro Einzelfahrt. Bei der Zahnradbahn, wo mehrere Wagen zusammengekuppelt werden können, macht die Angabe jedoch keinen Sinn. Dafür interessiert dort vielleicht das Zahnstangensystem. Soll jetzt die Klasse Bergbahn einfach alle Attribute aufweisen, die zum Beschreiben der verschiedenen Arten nötig sind?
+Da jetzt alle zulässigen Möglichkeiten aufgezählt sind, herrscht Ordnung. Oft möchte man nun noch weitere Attribute anfügen, z. B. die Anzahl der Plätze in der Bahn. Bei Stand- und Luftseilbahn ist dies das Fassungsvermögen der ganzen Kabine, bei den Ski- und Sesselliften die Anzahl Personen pro Einzelfahrt. Bei der Zahnradbahn, wo mehrere Wagen zusammengekuppelt werden können, macht die Angabe jedoch keinen Sinn. Dafür interessiert dort vielleicht das Zahnstangensystem. Soll jetzt die Klasse `Bergbahn` einfach alle Attribute aufweisen, die zum Beschreiben der verschiedenen Arten nötig sind?
 
 Wenn die verschiedenen Arten jeweils eigene Eigenschaften (Attribute oder Beziehungen) aufweisen, ist es sinnvoll, eigene Klassen zu definieren, welche die Basisklasse beerben (vgl. <<_erben_wird_mode>>).
 
@@ -33,14 +33,14 @@ Wenn die verschiedenen Arten jeweils eigene Eigenschaften (Attribute oder Bezieh
 [#fig30]
 image::userhb_fig30.svg[Die abstrakte Klasse Bergbahn hat sechs konkrete Unterklassen.]
 
-Es gibt aber keine Bergbahnen, die ausschliesslich Bergbahn sind und nicht gleichzeitig auch einer Unterklasse angehören. Die Klasse Bergbahn wird dann als «abstrakt» deklariert. Eine konkrete Bergbahn muss dann immer eine Zahnradbahn, eine Luftseilbahn, usw. sein.
+Es gibt aber keine Bergbahnen, die ausschliesslich Bergbahn sind und nicht gleichzeitig auch einer Unterklasse angehören. Die Klasse `Bergbahn` wird dann als «abstrakt» deklariert. Eine konkrete Bergbahn muss dann immer eine Zahnradbahn, eine Luftseilbahn, usw. sein.
 
-In der textuellen Schreibweise von INTERLIS 2 werden abstrakte Klassen mit der Angabe (ABSTRACT) in Klammern bezeichnet. Nur nebenbei: Das INTERLIS-Einheitenmodell «Units» kennt eine Einheit «CountedObjects» für abgezählte Objekte wie zum Beispiel die Zahl der Personen in einer Luftseilbahnkabine.
+In der textuellen Schreibweise von INTERLIS 2 werden abstrakte Klassen mit der Angabe (`ABSTRACT`) in Klammern bezeichnet. Nur nebenbei: Das INTERLIS-Einheitenmodell `Units` kennt eine Einheit `CountedObjects` für abgezählte Objekte wie zum Beispiel die Zahl der Personen in einer Luftseilbahnkabine.
 
 [source, interlis]
 ----
 CLASS Bergbahn (ABSTRACT) =
-  Name: Text * 100;
+  Name: TEXT*100;
 END Bergbahn;
 
 CLASS Zahnradbahn EXTENDS Bergbahn =

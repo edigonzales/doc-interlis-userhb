@@ -6,7 +6,7 @@ Der nationale Tourismusverband bietet mit seinem Programmpaket NatTourSys einen 
 
 Eines ist klar: Im Zusammenhang mit dem Programmpaket muss man über Bergbahnen, Bahngesellschaften und Billette sprechen.
 
-Was meint man wirklich, wenn man von Billetten spricht? Wirklich das einzelne Billett, das verkauft wird? In dieser Anwendung sicher nicht. Man möchte die einzelnen Arten von Billetten beschreiben. Besser sprechen wir darum gleich von Billettarten. Die verschiedenen Gegenstände haben offensichtlich weitergehende Eigenschaften: Bei den Billettarten kann man z.B. von einem Preis und von einer Gültigkeitsdauer sprechen.
+Was meint man wirklich, wenn man von Billetten spricht? Wirklich das einzelne Billett, das verkauft wird? In dieser Anwendung sicher nicht. Man möchte die einzelnen Arten von Billetten beschreiben. Besser sprechen wir darum gleich von Billettarten. Die verschiedenen Gegenstände haben offensichtlich weitergehende Eigenschaften: Bei den Billettarten kann man z. B. von einem Preis und von einer Gültigkeitsdauer sprechen.
 
 * **Bergbahn** – Eine Bergbahn transportiert Passagiere zwischen ihrer Tal- und ihrer Bergstation. Ein Beispiel für eine Bergbahn ist die Standseilbahn Ilisdorf – Ilishorn. Es gibt aber auch Zahnrad-, Luftseil- und Gondelbahnen sowie Ski- und Sessellifte. Auch der neuartige Schneebus kann als Bergbahn angesehen werden. Jede Bergbahn besitzt einen Namen.
 
@@ -41,7 +41,7 @@ Mit Beziehungen verwandte Begriffe sind: Assoziation, Verweis, Verknüpfung, (ge
 Mit Datenmodell verwandte Begriffe sind: (konzeptuelles) Schema, Datenbeschreibung, ...
 ****
 
-Objektklassen werden mit Substantiven bezeichnet. Es wird die Einzahl verwendet, weil man ausdrücken möchte, dass jedes einzelne Objekt (z.B. also jede einzelne Bergbahn) die mit der Klasse beschriebenen Eigenschaften hat.
+Objektklassen werden mit Substantiven bezeichnet. Es wird die Einzahl verwendet, weil man ausdrücken möchte, dass jedes einzelne Objekt (z. B. also jede einzelne Bergbahn) die mit der Klasse beschriebenen Eigenschaften hat.
 
 [.keypoint]
 ****
@@ -57,7 +57,7 @@ Jede Bergbahn wird von einer Bahngesellschaft betrieben. Diese bietet bestimmte 
 [#fig3]
 image::userhb_fig3.svg[Alle drei Klassen sind miteinander verbunden. Neu ist die direkte Beziehung zwischen Bergbahn und Billettart.]
 
-Häufig sind aber mehrere Billettarten (z.B. Tageskarte, Wochenkarte, etc.) im gleichen Bereich gültig. Mit dem bis jetzt formulierten Modell müssten die Zuordnungen für jede Billettart einzeln erstellt werden. Das ist eher mühsam und fehleranfällig. Darum hat wohl auch der nationale Tourismusverband ein etwas verfeinertes Modell gewählt:
+Häufig sind aber mehrere Billettarten (z. B. Tageskarte, Wochenkarte, etc.) im gleichen Bereich gültig. Mit dem bis jetzt formulierten Modell müssten die Zuordnungen für jede Billettart einzeln erstellt werden. Das ist eher mühsam und fehleranfällig. Darum hat wohl auch der nationale Tourismusverband ein etwas verfeinertes Modell gewählt:
 
 .Revidiertes Datenmodell. Der Knick in der Verbindungslinie zwischen Bahngesellschaft und Billettart hat nichts zu bedeuten.
 [#fig4]
@@ -87,7 +87,7 @@ image::userhb_fig5.svg[Eine Bahngesellschaft betreibt beliebig viele Bergbahnen.
 
 ==== Bergbahnen, Bahngesellschaften und Abonnements haben Eigenschaften
 
-Selbstverständlich ist es für die geplante Anwendung nötig, dass eine Bergbahn, eine Bahngesellschaft, usw. detaillierter beschrieben wird. Eine Gesellschaft wird einen Namen und (bei Bahnen typisch) eine Kurzbezeichnung haben (z.B. Ilishornbahnen, IhB).
+Selbstverständlich ist es für die geplante Anwendung nötig, dass eine Bergbahn, eine Bahngesellschaft, usw. detaillierter beschrieben wird. Eine Gesellschaft wird einen Namen und (bei Bahnen typisch) eine Kurzbezeichnung haben (z. B. Ilishornbahnen, IhB).
 
 .Die Objektklasse Bahngesellschaft mit Namen und Kurzbezeichnung.
 [#fig6]
@@ -139,7 +139,7 @@ Einheit: Ahländer Taler
 |===
 --
 
-Anders als eine Billettart oder eine Bergbahngesellschaft ist die Talstation einer Bergbahn ein Gegenstand, der real an einem bestimmten Ort existiert. Orte werden sinnvollerweise mittels Koordinaten innerhalb eines bestimmten Koordinatensystems, z.B. des Landessystems, beschrieben.
+Anders als eine Billettart oder eine Bergbahngesellschaft ist die Talstation einer Bergbahn ein Gegenstand, der real an einem bestimmten Ort existiert. Orte werden sinnvollerweise mittels Koordinaten innerhalb eines bestimmten Koordinatensystems, z. B. des Landessystems, beschrieben.
 
 .{figure-caption} {counter:figure-number}. Die Objektklasse Bergbahn mit ihren Eigenschaften und deren Typen.
 [#fig9.figure]

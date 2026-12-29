@@ -4,7 +4,7 @@
 
 Betriebsentscheide beziehen sich jeweils auf eine bestimmte Bergbahn. Entsprechend sind die beiden Klassen durch eine Assoziation verbunden.
 
-.Die Klassen IhBBergbahn und Betriebsentscheid sind durch eine Assoziation verbunden.
+.Die Klassen `IhBBergbahn` und `Betriebsentscheid` sind durch eine Assoziation verbunden.
 [#fig61]
 image::userhb_fig61.svg[IhBBergbahn ist mit Betriebsentscheid verbunden. Der Entscheid enthält das Datum als ZeitpunktMEZ und die Wahl zwischen ja und nein.]
 
@@ -24,7 +24,7 @@ Damit eröffnet sich die Möglichkeit, dass auf einem bestimmten Computersystem 
 Zu einem Thema können mehrere **Behälter** existieren, die Daten enthalten, die diesem Thema entsprechen.
 ****
 
-Das Computersystem der Ilishornbahnen umfasst z.B. je einen Behälter für die Bergbahnen, die Billette und die verschiedenen betrieblichen Aspekte. Der nationale Verband führt auch je einen Behälter für die Bergbahnen und die Billette. Die Ilishornbahnen schicken dem Verband immer die Änderungen, die sich in den Behältern der Bergbahnen und der Billette ergeben haben. Die Blauhornbahnen und alle weiteren Bahngesellschaften schicken dem Verband ebenfalls die Änderungen oder periodisch eine Kopie ihrer Datenbehälter. Der Verband integriert die Daten dieser Behälter dann in die eigenen Behälter.
+Das Computersystem der Ilishornbahnen umfasst z. B. je einen Behälter für die Bergbahnen, die Billette und die verschiedenen betrieblichen Aspekte. Der nationale Verband führt auch je einen Behälter für die Bergbahnen und die Billette. Die Ilishornbahnen schicken dem Verband immer die Änderungen, die sich in den Behältern der Bergbahnen und der Billette ergeben haben. Die Blauhornbahnen und alle weiteren Bahngesellschaften schicken dem Verband ebenfalls die Änderungen oder periodisch eine Kopie ihrer Datenbehälter. Der Verband integriert die Daten dieser Behälter dann in die eigenen Behälter.
 
 Dank der Gliederung der Modelle in verschiedene Themen können die Daten gezielt geliefert werden. Es brauchen nur die Behälter jener Themen übermittelt werden, die für den Empfänger relevant sind.
 
@@ -38,7 +38,7 @@ Daten: Es gibt noch Tarifbereiche, die mit der Bergbahn verbunden sind, obwohl d
 Themen sollen möglichst wenig voneinander abhängen. Beziehungen, die über Themengrenzen hinwegführen, sind möglichst zu vermeiden. Im Modell sind sie speziell zu kennzeichnen.
 ****
 
-In grafischen Darstellungen von Modellen sind solche Beziehungen relativ einfach erkennbar, wenn die Darstellung die Themen und die Beziehungen klar zeigt. In der textlichen Darstellung von INTERLIS 2 muss der Sachverhalt mit dem Schlüsselwort EXTERNAL gekennzeichnet werden. Sie sind zudem nur zulässig, wenn die Themen als voneinander abhängig deklariert wurden (DEPENDS ON). Gegenseitige Abhängigkeiten (auch indirekte) sind unzulässig.
+In grafischen Darstellungen von Modellen sind solche Beziehungen relativ einfach erkennbar, wenn die Darstellung die Themen und die Beziehungen klar zeigt. In der textlichen Darstellung von INTERLIS 2 muss der Sachverhalt mit dem Schlüsselwort `EXTERNAL` gekennzeichnet werden. Sie sind zudem nur zulässig, wenn die Themen als voneinander abhängig deklariert wurden (`DEPENDS ON`). Gegenseitige Abhängigkeiten (auch indirekte) sind unzulässig.
 
 Aber wie sollen Beziehungen über Themengrenzen vermieden werden, ohne als Folge einfach alles im selben Thema zu halten?
 

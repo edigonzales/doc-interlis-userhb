@@ -36,3 +36,11 @@ include::userhb_8_die_ilistaler_daten_unterwegs.adoc[]
 include::userhb_9_datenmodellierung_uber_das_ilistal_hinaus.adoc[]
 
 include::userhb_10_schlussbericht_fur_behorden_und_management.adoc[]
+ifdef::backend-html5[]
+++++
+<style>
+/* Lange Fachbegriffe und INTERLIS-Namen auf schmalen Geräten umbrechen. */
+.doc-content p, .doc-content .title { overflow-wrap: break-word; }
+</style>
+++++
+endif::[]

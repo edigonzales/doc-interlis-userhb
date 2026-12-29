@@ -52,7 +52,7 @@ CLASS Billettart =
 END Billettart;
 ----
 
-Die Gültigkeitsdauer einer bestimmten Billettart ist mit einer Instanz (einem Strukturelement) der Struktur ZeitdauerHeute, ZeitdauerInTagen, ZeitdauerInMonaten, etc. beschrieben. Man könnte sogar noch etwas präziser modellieren und dafür sorgen, dass die Einheit einer expliziten Dauer (Tag, Monat, etc.) immer eine Zeitdauer sein muss und für implizite Zeitdauern (Woche, Saison, etc.) eine Aufzählung definieren:
+Die Gültigkeitsdauer einer bestimmten Billettart ist mit einer Instanz (einem Strukturelement) der Struktur `ZeitdauerHeute`, `ZeitdauerInTagen`, `ZeitdauerInMonaten`, etc. beschrieben. Man könnte sogar noch etwas präziser modellieren und dafür sorgen, dass die Einheit einer expliziten Dauer (Tag, Monat, etc.) immer eine Zeitdauer sein muss und für implizite Zeitdauern (Woche, Saison, etc.) eine Aufzählung definieren:
 
 [source, interlis]
 ----
@@ -77,7 +77,7 @@ END ZeitdauerInTagen;
 ----
 
 
-.Zeitdauer in einer detaillierten Modellierung mit Strukturen. Damit ist es möglich, dass die Gültigkeitsdauer eines Billetts je nach Bedarf ein Monat (ZeitdauerImplizit; links) oder exakt dreissig Tage (ZeitdauerInTagen; rechts) ist.
+.Zeitdauer in einer detaillierten Modellierung mit Strukturen. Damit ist es möglich, dass die Gültigkeitsdauer eines Billetts je nach Bedarf ein Monat (`ZeitdauerImplizit`; links) oder exakt dreissig Tage (`ZeitdauerInTagen`; rechts) ist.
 [#fig47]
 image::userhb_fig47.svg[Zeitdauer wird in implizite und explizite Dauer spezialisiert. Die explizite Dauer lässt sich in Minuten oder Tagen angeben.]
 
@@ -147,7 +147,7 @@ Bei Zeitpunkten ist es immer wichtig zu wissen, welches das Bezugssystem ist.
 
 Meinen wir Sommerzeit, Winterzeit, UTC? Je internationaler, desto wichtiger! Da kommt man schnell einmal auf den Gedanken, alles in UTC festzuhalten und es dem Computer zu überlassen, die Daten dem Benützer gemäss seiner aktuellen Zeitzone zu präsentieren.
 
-INTERLIS 2 bietet die Möglichkeit an, nicht nur den Wertebereich und die Einheit, sondern auch das Bezugssystem zu beschreiben. Für die UTC-Zeiten sind bereits formatierte Wertebereiche gemäss den XML-Regeln vordefiniert (XMLTime, XMLDate, XMLDateTime).
+INTERLIS 2 bietet die Möglichkeit an, nicht nur den Wertebereich und die Einheit, sondern auch das Bezugssystem zu beschreiben. Für die UTC-Zeiten sind bereits formatierte Wertebereiche gemäss den XML-Regeln vordefiniert (`XMLTime`, `XMLDate`, `XMLDateTime`).
 
 Gerade Öffnungs- oder Betriebszeiten werden aber vorzugsweise in der lokalen Zeit beschrieben. Mitternacht ist eben um 24.00 Uhr, unabhängig davon, ob gerade Sommer- oder Winterzeit ist. Dies sind aber nicht eigentliche Zeitpunkte. Vielmehr beschreiben sie Differenzen zu Mitternacht gemäss der aktuell gültigen Zeit.
 

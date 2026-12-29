@@ -8,8 +8,8 @@ Es macht wenig Sinn, jedes Datenmodell vollständig von Grund auf neu zu erstell
 
 * **Branchenverbände** – Eine weitere Quelle für Datenmodelle, auf denen eigene Anwendungen aufbauen können, sind die Branchenverbände. So hat der Schweizerische Ingenieur- und Architektenverband SIA ein INTERLIS-Modell für den Leitungskataster (Abwasser, Gas, Wasser, Fernwärme, Elektrizität, Telecom, Kabelkommunikation) ausgearbeitet.
 
-* **INTERLIS** – Für einige wenige, sehr grundlegende Bereiche gibt INTERLIS Standardmodelle vor. So wird mit den INTERLIS-Werkzeugen unter anderem ein Modell mit Einheiten (units.ili) ausgeliefert, in dem Meter, Newton, Dezibel und ähnliches definiert werden.
+* **INTERLIS** – Für einige wenige, sehr grundlegende Bereiche gibt INTERLIS Standardmodelle vor. So wird mit den INTERLIS-Werkzeugen unter anderem ein Modell mit Einheiten (`Units.ili`) ausgeliefert, in dem Meter, Newton, Dezibel und ähnliches definiert werden.
 
-Die Schweizer Modelle werden nach Möglichkeit mit den ISO-Normen in Einklang gebracht. Beispielsweise wurde ein nationales Modell für Metadaten zu geographischen Daten (z.B. Herkunft, Qualität etc.) entsprechend ISO 19115 ausgearbeitet. Das Modell liegt als INTERLIS-Beschreibung vor.
+Die Schweizer Modelle werden nach Möglichkeit mit den ISO-Normen in Einklang gebracht. Beispielsweise wurde ein nationales Modell für Metadaten zu geografischen Daten (z. B. Herkunft, Qualität etc.) entsprechend ISO 19115 ausgearbeitet. Das Modell liegt als INTERLIS-Beschreibung vor.
 
 Dank der Verfeinerungs-Mechanismen von INTERLIS kann eine konkrete Anwendung auf ein bereits bestehendes Datenmodell zurückgreifen, ohne dass es tel quel übernommen werden müsste.

@@ -13,7 +13,7 @@ CLASS Bergbahnstatus =
 END Bergbahnstatus;
 ----
 
-Beide Eigenschaften können Werte aus demselben Bereich annehmen. Mit einem ausdrücklich definierten Wertebereich (DOMAIN) lässt sich diese Gemeinsamkeit betonen:
+Beide Eigenschaften können Werte aus demselben Bereich annehmen. Mit einem ausdrücklich definierten Wertebereich (`DOMAIN`) lässt sich diese Gemeinsamkeit betonen:
 
 [source, interlis]
 ----

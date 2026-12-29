@@ -8,7 +8,7 @@ In der Beziehung zwischen Bahngesellschaft und Bergbahn ist die Bahngesellschaft
 
 Der Rollenname wird in der Grafik am Ende der Beziehungslinie auf der Seite des Inhabers der Rolle angeschrieben. Wenn er sich aber nicht vom Klassennamen unterscheidet, wird der Rollenname meistens weggelassen.
 
-.{figure-caption} {counter:figure-number}. Gemäss diesem Modell ist es möglich, nach der Betreiberin einer Bergbahn zu fragen. «Betreiberin» ist eine Rolle, welche die Klasse «Bahngesellschaft» gegenüber der Klasse «Bergbahn» einnimmt. Unten ist die Beziehung zwischen Bahngesellschaft und Bergbahn in der Schreibweise von INTERLIS wiedergegeben.
+.{figure-caption} {counter:figure-number}. Gemäss diesem Modell ist es möglich, nach der Betreiberin einer Bergbahn zu fragen. `Betreiberin` ist eine Rolle, welche die Klasse `Bahngesellschaft` gegenüber der Klasse `Bergbahn` einnimmt. Unten ist die Beziehung zwischen Bahngesellschaft und Bergbahn in der Schreibweise von INTERLIS wiedergegeben.
 [#fig48.figure]
 --
 image::userhb_fig48.svg[Jede Bergbahn hat genau eine Betreiberin. Bahnen und Tarifbereiche sowie Bahngesellschaften und Billettarten stehen in Viele-zu-viele-Beziehungen. Jede Billettart hat einen Tarifbereich.]
@@ -22,9 +22,9 @@ END;
 ----
 --
 
-Es ist durchaus normal, dass Rollennamen gewählt werden, die sich nicht von den Klassennamen unterscheiden. In der Beziehung Bergbahn – Tarifbereich macht es z.B. wenig Sinn, weitere Namen einzuführen. Allerdings ist der Bedarf nach zusätzlichen Namen ganz offensichtlich gegeben, wenn eine Beziehung zwischen Objekten der gleichen Klasse besteht. So möchte man auch darstellen können, dass eine Bahngesellschaft andere Bahngesellschaften als Tochtergesellschaften besitzt.
+Es ist durchaus normal, dass Rollennamen gewählt werden, die sich nicht von den Klassennamen unterscheiden. In der Beziehung Bergbahn – Tarifbereich macht es z. B. wenig Sinn, weitere Namen einzuführen. Allerdings ist der Bedarf nach zusätzlichen Namen ganz offensichtlich gegeben, wenn eine Beziehung zwischen Objekten der gleichen Klasse besteht. So möchte man auch darstellen können, dass eine Bahngesellschaft andere Bahngesellschaften als Tochtergesellschaften besitzt.
 
-.{figure-caption} {counter:figure-number}. Eine Bahngesellschaft kann einerseits Mutter, andererseits auch Tochter einer anderen Bahngesellschaft sein. In solchen Fällen eignet sich der Klassenname nicht als Rollenname. Das Beispiel ist in der graphischen Schreibweise von UML und in der textuellen von INTERLIS wiedergegeben.
+.{figure-caption} {counter:figure-number}. Eine Bahngesellschaft kann einerseits Mutter, andererseits auch Tochter einer anderen Bahngesellschaft sein. In solchen Fällen eignet sich der Klassenname nicht als Rollenname. Das Beispiel ist in der grafischen Schreibweise von UML und in der textuellen von INTERLIS wiedergegeben.
 [#fig49.figure]
 --
 image::userhb_fig49.svg[Eine Bahngesellschaft hat beliebig viele Töchter und höchstens eine Mutter.]
@@ -58,7 +58,7 @@ Die Einteilung gemäss diesen Stärken ist nicht immer einfach. Aus Sicht der In
 [#fig50]
 image::userhb_fig50.svg[Assoziation zwischen Bergbahn und Tarifbereich, Aggregation bei der Bahngesellschaft und Komposition bei der Bergbahn mit ihren Masten.]
 
-Die Schreibweise in INTERLIS ist der graphischen Darstellung nachempfunden. Der Rollenname muss jedoch auch dann geschrieben werden, wenn er sich nicht vom Namen der Klasse unterscheidet.
+Die Schreibweise in INTERLIS ist der grafischen Darstellung nachempfunden. Der Rollenname muss jedoch auch dann geschrieben werden, wenn er sich nicht vom Namen der Klasse unterscheidet.
 
 [source, interlis]
 ----
@@ -80,7 +80,7 @@ END;
 
 ==== Beziehungen mit Attributen
 
-Diverse Billettarten berechtigen zur Fahrt auf Bergbahnen, die von verschiedenen Bahngesellschaften betrieben werden. Damit stellt sich die Frage, wie der mit dem Billettverkauf erzielte Erlös auf die einzelnen Gesellschaften verteilt wird. Zum Beispiel berechtigt das nationale Generalabonnement auch zur Fahrt mit der Ilishornbahn. Gemäss Abmachung erhalten die Ilishornbahnen dafür 0.13% des Umsatzes an Generalabonnements vergütet.
+Diverse Billettarten berechtigen zur Fahrt auf Bergbahnen, die von verschiedenen Bahngesellschaften betrieben werden. Damit stellt sich die Frage, wie der mit dem Billettverkauf erzielte Erlös auf die einzelnen Gesellschaften verteilt wird. Zum Beispiel berechtigt das nationale Generalabonnement auch zur Fahrt mit der Ilishornbahn. Gemäss Abmachung erhalten die Ilishornbahnen dafür 0.13 % des Umsatzes an Generalabonnements vergütet.
 
 Beziehungen können auch Attribute aufweisen und haben so den Charakter von speziellen Klassen.
 
@@ -106,7 +106,7 @@ END Anteil;
 
 Um einen besseren Überblick über die Billettverkäufe zu erhalten, möchte der nationale Verband in Zukunft noch festhalten, welche Verkaufsstelle von welcher Billettart in welcher Saison wie viele Exemplare verkauft hat.
 
-.{figure-caption} {counter:figure-number}. Der Verkauf wird pro Verkaufsstelle, Billettart und Saison erfasst. Es handelt sich um eine mehrgliedrige Beziehung zwischen drei gleichberechtigten Partnern (den Klassen Verkaufsstelle, Billettart und Saison). Dagegen ist «Verkauf» eine Beziehungsklasse, welche Eigenschaften der Beziehung (zum Beispiel die Anzahl verkaufter Billette sowie den umgesetzten Betrag) festhält.
+.{figure-caption} {counter:figure-number}. Der Verkauf wird pro Verkaufsstelle, Billettart und Saison erfasst. Es handelt sich um eine mehrgliedrige Beziehung zwischen drei gleichberechtigten Partnern (den Klassen `Verkaufsstelle`, `Billettart` und `Saison`). Dagegen ist `Verkauf` eine Beziehungsklasse, welche Eigenschaften der Beziehung (zum Beispiel die Anzahl verkaufter Billette sowie den umgesetzten Betrag) festhält.
 [#fig52.figure]
 --
 image::userhb_fig52.svg[Verkauf verbindet Verkaufsstelle und Billettart und Saison mit je beliebig vielen Zuordnungen.]
@@ -126,7 +126,7 @@ END Verkauf;
 
 Verkaufsstelle, Billettart und Saison stehen damit in einer gleichberechtigten Beziehung, auf der zudem noch die Anzahl der verkauften Billette und der umgesetzte Betrag als Attribut festgehalten sind. Diese Beziehung verbindet also nicht mehr zwei, sondern drei Klassen.
 
-Was aber bedeuten bei mehrgliedrigen Beziehungen die Kardinalitätsangaben genau? Die Kardinalitätsangabe z.B. bei der Saison (*) sagt aus, dass es für eine bestimmte Kombination von Billettart und Verkaufsstelle beliebig viele Zuordnungen zu Saison-Objekten geben darf. Würde dort die Kardinalität 1 angegeben, würde das bedeuten, dass eine bestimmte Billettart durch eine bestimmte Verkaufsstelle nur während einer Saison verkauft werden kann.
+Was aber bedeuten bei mehrgliedrigen Beziehungen die Kardinalitätsangaben genau? Die Kardinalitätsangabe z. B. bei der Saison (*) sagt aus, dass es für eine bestimmte Kombination von Billettart und Verkaufsstelle beliebig viele Zuordnungen zu Saison-Objekten geben darf. Würde dort die Kardinalität 1 angegeben, würde das bedeuten, dass eine bestimmte Billettart durch eine bestimmte Verkaufsstelle nur während einer Saison verkauft werden kann.
 
 Etwas kompliziert. Braucht es wirklich mehrgliedrige Beziehungen, oder könnte man sie auf die üblichen Zweierbeziehungen reduzieren?
 
@@ -134,7 +134,7 @@ Etwas kompliziert. Braucht es wirklich mehrgliedrige Beziehungen, oder könnte m
 [#fig53]
 image::userhb_fig53.svg[Jeder Verkauf ist mit genau einer Verkaufsstelle, einer Saison und einer Billettart verbunden. Zu jeder davon kann es viele Verkäufe geben.]
 
-Dieses Modell drückt aber weniger klar aus, dass die drei Klassen Verkaufsstelle, Billettart und Saison als Dreiergruppe miteinander in Beziehung stehen.
+Dieses Modell drückt aber weniger klar aus, dass die drei Klassen `Verkaufsstelle`, `Billettart` und `Saison` als Dreiergruppe miteinander in Beziehung stehen.
 
 ==== Geordnete Beziehungen
 
@@ -179,19 +179,19 @@ Eine Möglichkeit besteht darin, zwei unterschiedliche Beziehungen zwischen Bahn
 [#fig57]
 image::userhb_fig57.svg[Person und Bahngesellschaft sind über zwei unabhängige Beziehungen mit den Rollen Angestellter und Beteiligter verbunden.]
 
-Eine andere Möglichkeit der Modellierung besteht darin, primär eine Beziehung zu definieren (Kontakt) und diese dann zu Anstellung bzw. Beteiligung zu erweitern. Solange es für eine Anwendung nicht relevant ist, in welcher Art des Kontaktes die Person zur Bahngesellschaft steht, nutzt sie die Kontakt-Beziehung und erhält so alle Personen, die in irgendeiner Art und Weise zur Bahngesellschaft in Kontakt stehen. Eine Anwendung, für die nur die Angestellten relevant sind, nutzt die erweiterte Beziehung Anstellung und erhält so nur die angestellten Personen.
+Eine andere Möglichkeit der Modellierung besteht darin, primär eine Beziehung zu definieren (`Kontakt`) und diese dann zu `Anstellung` bzw. `Beteiligung` zu erweitern. Solange es für eine Anwendung nicht relevant ist, in welcher Art des Kontaktes die Person zur Bahngesellschaft steht, nutzt sie die Kontakt-Beziehung und erhält so alle Personen, die in irgendeiner Art und Weise zur Bahngesellschaft in Kontakt stehen. Eine Anwendung, für die nur die Angestellten relevant sind, nutzt die erweiterte Beziehung `Anstellung` und erhält so nur die angestellten Personen.
 
-.In dieser Variante ist die Beziehung zwischen Bahngesellschaft und Person allgemein mit der Beziehungsklasse «Kontakt» modelliert. Als Spezialfall eines Kontaktes gibt es auch die Anstellung und die Beteiligung. Wer nach den Kontakten der Gesellschaft fragt, wird automatisch auch die Angestellten und die Beteiligten erhalten. Beziehungsklassen sind also ähnlich wie Objektklassen erweiterbar, was im Diagramm wiederum mit einem weissen Pfeil gezeichnet wird.
+.In dieser Variante ist die Beziehung zwischen Bahngesellschaft und Person allgemein mit der Beziehungsklasse `Kontakt` modelliert. Als Spezialfall eines Kontaktes gibt es auch die Anstellung und die Beteiligung. Wer nach den Kontakten der Gesellschaft fragt, wird automatisch auch die Angestellten und die Beteiligten erhalten. Beziehungsklassen sind also ähnlich wie Objektklassen erweiterbar, was im Diagramm wiederum mit einem weissen Pfeil gezeichnet wird.
 [#fig58]
 image::userhb_fig58.svg[Kontakt verbindet Bahngesellschaft und Person. Anstellung und Beteiligung sind spezielle Kontakte.]
 
-Man könnte die Anstellungsbeziehung nochmals erweitern und z.B. eine Beziehung «Direktion» einführen.
+Man könnte die Anstellungsbeziehung nochmals erweitern und z. B. eine Beziehung `Direktion` einführen.
 
-.Die Beziehung zwischen einer Bahngesellschaft und ihrem Direktor («Direktion») ist ein Spezialfall der Beziehung «Anstellung».
+.Die Beziehung zwischen einer Bahngesellschaft und ihrem Direktor (`Direktion`) ist ein Spezialfall der Beziehung `Anstellung`.
 [#fig59]
 image::userhb_fig59.svg[Kontakt verbindet Bahngesellschaft und Person. Anstellung und Beteiligung sind spezielle Kontakte. Direktion ist eine spezielle Anstellung.]
 
-Erweiterungen von Beziehungen gehen häufig Hand in Hand mit der Erweiterung von Objektklassen. Statt dass man z.B. von Anfang an sagt, eine Bergbahn weise Masten auf, spricht man zunächst nur von Betriebsmitteln. Diese sind der Bahn locker, also mittels Assoziation, zugeordnet. Da Masten eine wichtige Eigenschaft verschiedener Arten von Bergbahnen sind, wird die Klasse «BahnMitMasten» eingeführt. Diese hat eine Beziehung zu den Masten. Diese wird aber als Erweiterung der Beziehung zwischen Bergbahnen und Betriebsmitteln geführt. Da die Masten – etwa im Gegensatz zu einem Pistenfahrzeug – unmittelbar zu Bergbahn gehören, wird diese Beziehung zur Komposition. Die Stärke einer Beziehung darf in einer Erweiterung aber nur verstärkt, nicht aber gelockert werden, da sie sonst im Widerspruch zur Definition in der Basisdefinition stünde.
+Erweiterungen von Beziehungen gehen häufig Hand in Hand mit der Erweiterung von Objektklassen. Statt dass man z. B. von Anfang an sagt, eine Bergbahn weise Masten auf, spricht man zunächst nur von Betriebsmitteln. Diese sind der Bahn locker, also mittels Assoziation, zugeordnet. Da Masten eine wichtige Eigenschaft verschiedener Arten von Bergbahnen sind, wird die Klasse `BahnMitMasten` eingeführt. Diese hat eine Beziehung zu den Masten. Diese wird aber als Erweiterung der Beziehung zwischen Bergbahnen und Betriebsmitteln geführt. Da die Masten – etwa im Gegensatz zu einem Pistenfahrzeug – unmittelbar zu Bergbahn gehören, wird diese Beziehung zur Komposition. Die Stärke einer Beziehung darf in einer Erweiterung aber nur verstärkt, nicht aber gelockert werden, da sie sonst im Widerspruch zur Definition in der Basisdefinition stünde.
 
 .Bergbahn und Betriebsmittel führen eine allgemeine Beziehung, die von spezialisierten Klassen zur Komposition verstärkt wird.
 [#fig60]
@@ -214,7 +214,7 @@ Es macht auch keinen Sinn, sämtliche ableitbaren Beziehungen ins konzeptuelle M
 Im konzeptuellen Modell sollen nur diejenigen impliziten Beziehungen beschrieben werden, die von konzeptueller Bedeutung sind. Darüber hinaus können die Programme natürlich weitere Beziehungen herstellen, indem sie die Attribute der Objekte geschickt (nicht zuletzt gemäss ihrer Lage) miteinander vergleichen.
 ====
 
-Von konzeptueller Bedeutung sind nicht zuletzt Beziehungen, die in einigen Fällen explizit definiert werden müssen und in anderen Fällen ableitbar sind. Die Ableitung kann sich auf die Geographie oder auf andere Eigenschaften abstützen. Beispielsweise führten die Ilistaler einen speziellen Tarifbereich ein, der als Fläche umschrieben ist und alle Bergbahnen umfasst, deren Tal- und Bergstation innerhalb der Fläche liegt.
+Von konzeptueller Bedeutung sind nicht zuletzt Beziehungen, die in einigen Fällen explizit definiert werden müssen und in anderen Fällen ableitbar sind. Die Ableitung kann sich auf die Geografie oder auf andere Eigenschaften abstützen. Beispielsweise führten die Ilistaler einen speziellen Tarifbereich ein, der als Fläche umschrieben ist und alle Bergbahnen umfasst, deren Tal- und Bergstation innerhalb der Fläche liegt.
 
 [source, interlis]
 ----
