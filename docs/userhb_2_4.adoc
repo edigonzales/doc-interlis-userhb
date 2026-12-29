@@ -25,7 +25,7 @@ Von der Anwendung aus gesehen können Sichtobjekte gleich wie Datenobjekte aufge
 
 .Der Bahnzustand ist keine eigenständige Objektklasse, sondern wird über eine Sicht von IhBBergbahn abgeleitet. Die Sicht fasst jene Daten zusammen, die für das Darstellen auf einer Internet-Seite benötigt werden.
 [#fig20]
-image::userhb_fig20.png[]
+image::userhb_fig20.svg[Die Sicht Bahnzustand leitet InBetrieb, Betriebsschluss und Wartezeit aus IhBBergbahn ab.]
 
 ==== Hotels mit freien Betten auf der Web-Seite darstellen
 

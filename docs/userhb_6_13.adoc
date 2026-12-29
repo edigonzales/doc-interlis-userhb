@@ -8,16 +8,26 @@ In der Beziehung zwischen Bahngesellschaft und Bergbahn ist die Bahngesellschaft
 
 Der Rollenname wird in der Grafik am Ende der Beziehungslinie auf der Seite des Inhabers der Rolle angeschrieben. Wenn er sich aber nicht vom Klassennamen unterscheidet, wird der Rollenname meistens weggelassen.
 
-.Gemäss diesem Modell ist es möglich, nach der Betreiberin einer Bergbahn zu fragen. «Betreiberin» ist eine Rolle, welche die Klasse «Bahngesellschaft» gegenüber der Klasse «Bergbahn» einnimmt. Unten ist die Beziehung zwischen Bahngesellschaft und Bergbahn in der Schreibweise von INTERLIS wiedergegeben.
-[#fig48]
-image::userhb_fig48.png[]
+.{figure-caption} {counter:figure-number}. Gemäss diesem Modell ist es möglich, nach der Betreiberin einer Bergbahn zu fragen. «Betreiberin» ist eine Rolle, welche die Klasse «Bahngesellschaft» gegenüber der Klasse «Bergbahn» einnimmt. Unten ist die Beziehung zwischen Bahngesellschaft und Bergbahn in der Schreibweise von INTERLIS wiedergegeben.
+[#fig48.figure]
+--
+image::userhb_fig48.svg[Jede Bergbahn hat genau eine Betreiberin. Bahnen und Tarifbereiche sowie Bahngesellschaften und Billettarten stehen in Viele-zu-viele-Beziehungen. Jede Billettart hat einen Tarifbereich.]
+
+[source,interlis]
+----
+ASSOCIATION =
+  Betreiberin -- {1} Bahngesellschaft;
+  Bahn -- {*} Bergbahn;
+END;
+----
+--
 
 Es ist durchaus normal, dass Rollennamen gewählt werden, die sich nicht von den Klassennamen unterscheiden. In der Beziehung Bergbahn – Tarifbereich macht es z.B. wenig Sinn, weitere Namen einzuführen. Allerdings ist der Bedarf nach zusätzlichen Namen ganz offensichtlich gegeben, wenn eine Beziehung zwischen Objekten der gleichen Klasse besteht. So möchte man auch darstellen können, dass eine Bahngesellschaft andere Bahngesellschaften als Tochtergesellschaften besitzt.
 
 .{figure-caption} {counter:figure-number}. Eine Bahngesellschaft kann einerseits Mutter, andererseits auch Tochter einer anderen Bahngesellschaft sein. In solchen Fällen eignet sich der Klassenname nicht als Rollenname. Das Beispiel ist in der graphischen Schreibweise von UML und in der textuellen von INTERLIS wiedergegeben.
 [#fig49.figure]
 --
-image::userhb_fig49.png[Eine Bahngesellschaft hat beliebig viele Töchter und höchstens eine Mutter.]
+image::userhb_fig49.svg[Eine Bahngesellschaft hat beliebig viele Töchter und höchstens eine Mutter.]
 
 [source,interlis]
 ----
@@ -44,9 +54,9 @@ Die Einteilung gemäss diesen Stärken ist nicht immer einfach. Aus Sicht der In
 
 * **Kopieren** – Wird eine Bahngesellschaft kopiert (in der Natur natürlich nicht so einfach wie im Computer), werden auch für alle zugeordneten Bergbahnen Kopien erstellt und der neuen Bahngesellschaft zugeordnet. Für jede Bergbahn werden entsprechend wieder Kopien der Masten erstellt. Das Kopieren eines Objekts erzeugt auch Duplikate jener Objekte, die ihm über Aggregationen und Kompositionen zugeordnet sind. Dagegen entstehen keine Kopien für jene Objekte, die ihm über gewöhnliche Assoziationen zugeordnet sind.
 
-.Assoziation (links), Aggregation (mitte) und Komposition (rechts) sind verschiedene Arten von Beziehungen. Sie unterscheiden sich in ihrer Bindungsstärke: Ein Mast ist so eng mit seiner Bergbahn verbunden, dass er als Bestandteil der Bahn aufgefasst werden kann. Im Vergleich zur Komposition sind Aggregation und Assoziation schwächer.
+.Assoziation (links), Aggregation (Mitte) und Komposition (rechts) sind verschiedene Arten von Beziehungen. Sie unterscheiden sich in ihrer Bindungsstärke: Ein Mast ist so eng mit seiner Bergbahn verbunden, dass er als Bestandteil der Bahn aufgefasst werden kann. Im Vergleich zur Komposition sind Aggregation und Assoziation schwächer.
 [#fig50]
-image::userhb_fig50.png[]
+image::userhb_fig50.svg[Assoziation zwischen Bergbahn und Tarifbereich, Aggregation bei der Bahngesellschaft und Komposition bei der Bergbahn mit ihren Masten.]
 
 Die Schreibweise in INTERLIS ist der graphischen Darstellung nachempfunden. Der Rollenname muss jedoch auch dann geschrieben werden, wenn er sich nicht vom Namen der Klasse unterscheidet.
 
@@ -75,9 +85,21 @@ Diverse Billettarten berechtigen zur Fahrt auf Bergbahnen, die von verschiedenen
 Beziehungen können auch Attribute aufweisen und haben so den Charakter von speziellen Klassen.
 
 
-.Eine Bahngesellschaft ist zu einem festgelegten Prozentsatz am Erlös aus dem Verkauf einer bestimmten Art von Billetten beteiligt. Der vereinbarte Anteil ist weder eine Eigenschaft der Bahngesellschaft noch der Billettart. Stattdessen handelt es sich um eine Eigenschaft ihrer Beziehung. Solche Situationen werden mit Beziehungsklassen modelliert.
-[#fig51]
-image::userhb_fig51.png[]
+.{figure-caption} {counter:figure-number}. Eine Bahngesellschaft ist zu einem festgelegten Prozentsatz am Erlös aus dem Verkauf einer bestimmten Art von Billetten beteiligt. Der vereinbarte Anteil ist weder eine Eigenschaft der Bahngesellschaft noch der Billettart. Stattdessen handelt es sich um eine Eigenschaft ihrer Beziehung. Solche Situationen werden mit Beziehungsklassen modelliert.
+[#fig51.figure]
+--
+image::userhb_fig51.svg[Die Beziehungsklasse Anteil hält den prozentualen Anteil einer Bahngesellschaft an einer Billettart fest.]
+
+[source,interlis]
+----
+ASSOCIATION Anteil =
+  Beteiligter -- {*} Bahngesellschaft;
+  Billettart -- {*} Billettart;
+ATTRIBUTE
+  Anteil: 0.00 .. 100.00 [Units.Percent];
+END Anteil;
+----
+--
 
 
 ==== Mehrgliedrige Beziehungen
@@ -108,9 +130,9 @@ Was aber bedeuten bei mehrgliedrigen Beziehungen die Kardinalitätsangaben genau
 
 Etwas kompliziert. Braucht es wirklich mehrgliedrige Beziehungen, oder könnte man sie auf die üblichen Zweierbeziehungen reduzieren?
 
-.Beziehungen zwischen mehr als zwei Beteiligten lassen sich auf gewöhnliche Zweier- beziehungen reduzieren. Die frühere Beziehungsklasse (hier: Verkauf) wird zum gleich- berechtigten Partner, und die Beteiligten stehen neu nur noch mit der früheren Bezie- hungsklasse in Beziehung.
+.Beziehungen zwischen mehr als zwei Beteiligten lassen sich auf gewöhnliche Zweierbeziehungen reduzieren. Die frühere Beziehungsklasse (hier: Verkauf) wird zum gleichberechtigten Partner, und die Beteiligten stehen neu nur noch mit der früheren Beziehungsklasse in Beziehung.
 [#fig53]
-image::userhb_fig53.png[]
+image::userhb_fig53.svg[Jeder Verkauf ist mit genau einer Verkaufsstelle, einer Saison und einer Billettart verbunden. Zu jeder davon kann es viele Verkäufe geben.]
 
 Dieses Modell drückt aber weniger klar aus, dass die drei Klassen Verkaufsstelle, Billettart und Saison als Dreiergruppe miteinander in Beziehung stehen.
 
@@ -125,11 +147,11 @@ Aber wäre es nicht sinnvoll, mit der Ordnung festzuhalten, in welcher Reihenfol
 
 .Um festzuhalten, in welcher Reihenfolge die Bergbahnen einer Gesellschaft ihren Betrieb aufgenommen haben, könnte man an sich eine geordnete Beziehung verwenden. Das Modell der nächsten Abbildung ist jedoch besser.
 [#fig54]
-image::userhb_fig54.png[]
+image::userhb_fig54.svg[Geordnete Beziehung zwischen Bahngesellschaft und Bergbahn.]
 
-.Das Modell ist mit einer Beziehungsklasse sauberer, weil damit weitere Auswertungen möglich sind. So können hier die Bahnen einer Gesellschaft auch anhand der Betriebs- einstellung sortiert werden, und ein Computerprogramm kann anzeigen, von wem eine Bergbahn in der Vergangenheit betrieben wurde.
+.Das Modell ist mit einer Beziehungsklasse sauberer, weil damit weitere Auswertungen möglich sind. So können hier die Bahnen einer Gesellschaft auch anhand der Betriebseinstellung sortiert werden, und ein Computerprogramm kann anzeigen, von wem eine Bergbahn in der Vergangenheit betrieben wurde.
 [#fig55]
-image::userhb_fig55.png[]
+image::userhb_fig55.svg[Die Beziehungsklasse Betrieb verbindet Bahngesellschaft und Bergbahn und enthält die Daten von Betriebsaufnahme und Betriebseinstellung.]
 
 Ähnliche Überlegungen gelten für die Beziehung zwischen Bergbahn und Masten: Mit der Ordnung der Beziehung könnte man die Reihenfolge von Tal- zu Bergstation ausdrücken.
 Konzeptuell ist es aber besser, beim Mast ein Lageattribut zu führen und die Reihenfolge dann aus dieser Lage und dem Trasseeverlauf abzuleiten.
@@ -143,7 +165,7 @@ Wo machen geordnete Beziehungen überhaupt einen Sinn? Die Gondelbahn von Ilisba
 
 .Zwar besitzt eine Gondel eine Nummer, aber diese sagt nichts über die Reihenfolge auf dem Seil aus. In diesem Fall ist eine geordnete Beziehung sinnvoll.
 [#fig56]
-image::userhb_fig56.png[]
+image::userhb_fig56.svg[Gondelbahn spezialisiert Bergbahn und ist geordnet mit Gondel verbunden. Jede Gondel hat eine Nummer.]
 
 Hier ist die Ordnung gefragt. Die Nummer der Gondel kann nicht für die Ordnung herangezogen werden. Diese identifiziert einfach die konkrete Gondel. Über die Reihenfolge, wie sie aktuell auf dem Seil angeordnet sind, sagt sie überhaupt nichts aus.
 
@@ -153,27 +175,27 @@ Eine Bahngesellschaft steht zu einer Reihe von Personen in Beziehung. Die einen 
 
 Eine Möglichkeit besteht darin, zwei unterschiedliche Beziehungen zwischen Bahngesellschaft und Person zu definieren: eine für die Anstellung, eine für die Beteiligung. Falls diese Unterscheidung einmal nicht wesentlich sein sollte (vielleicht für den weihnachtlichen Versand eines Schoggi-Bähnlis), muss sich eine Anwendung aber um beide Beziehungen kümmern.
 
-.Eine Person kann gegenüber einer Bahngesellschaft Angestellter und/oder Beteiligter sein. Hier wird dies mit zwei verschiedenen Beziehungen modelliert. Will nun die Bahn- gesellschaft sowohl ihre Angestellten als auch ihre Teilhaber mit einem weihnachtlichen Schoggiversand beglücken, sind beide Beziehungen auszuwerten.
+.Eine Person kann gegenüber einer Bahngesellschaft Angestellter und/oder Beteiligter sein. Hier wird dies mit zwei verschiedenen Beziehungen modelliert. Will nun die Bahngesellschaft sowohl ihre Angestellten als auch ihre Teilhaber mit einem weihnachtlichen Schoggiversand beglücken, sind beide Beziehungen auszuwerten.
 [#fig57]
-image::userhb_fig57.png[]
+image::userhb_fig57.svg[Person und Bahngesellschaft sind über zwei unabhängige Beziehungen mit den Rollen Angestellter und Beteiligter verbunden.]
 
 Eine andere Möglichkeit der Modellierung besteht darin, primär eine Beziehung zu definieren (Kontakt) und diese dann zu Anstellung bzw. Beteiligung zu erweitern. Solange es für eine Anwendung nicht relevant ist, in welcher Art des Kontaktes die Person zur Bahngesellschaft steht, nutzt sie die Kontakt-Beziehung und erhält so alle Personen, die in irgendeiner Art und Weise zur Bahngesellschaft in Kontakt stehen. Eine Anwendung, für die nur die Angestellten relevant sind, nutzt die erweiterte Beziehung Anstellung und erhält so nur die angestellten Personen.
 
 .In dieser Variante ist die Beziehung zwischen Bahngesellschaft und Person allgemein mit der Beziehungsklasse «Kontakt» modelliert. Als Spezialfall eines Kontaktes gibt es auch die Anstellung und die Beteiligung. Wer nach den Kontakten der Gesellschaft fragt, wird automatisch auch die Angestellten und die Beteiligten erhalten. Beziehungsklassen sind also ähnlich wie Objektklassen erweiterbar, was im Diagramm wiederum mit einem weissen Pfeil gezeichnet wird.
 [#fig58]
-image::userhb_fig58.png[]
+image::userhb_fig58.svg[Kontakt verbindet Bahngesellschaft und Person. Anstellung und Beteiligung sind spezielle Kontakte.]
 
 Man könnte die Anstellungsbeziehung nochmals erweitern und z.B. eine Beziehung «Direktion» einführen.
 
 .Die Beziehung zwischen einer Bahngesellschaft und ihrem Direktor («Direktion») ist ein Spezialfall der Beziehung «Anstellung».
 [#fig59]
-image::userhb_fig59.png[]
+image::userhb_fig59.svg[Kontakt verbindet Bahngesellschaft und Person. Anstellung und Beteiligung sind spezielle Kontakte. Direktion ist eine spezielle Anstellung.]
 
 Erweiterungen von Beziehungen gehen häufig Hand in Hand mit der Erweiterung von Objektklassen. Statt dass man z.B. von Anfang an sagt, eine Bergbahn weise Masten auf, spricht man zunächst nur von Betriebsmitteln. Diese sind der Bahn locker, also mittels Assoziation, zugeordnet. Da Masten eine wichtige Eigenschaft verschiedener Arten von Bergbahnen sind, wird die Klasse «BahnMitMasten» eingeführt. Diese hat eine Beziehung zu den Masten. Diese wird aber als Erweiterung der Beziehung zwischen Bergbahnen und Betriebsmitteln geführt. Da die Masten – etwa im Gegensatz zu einem Pistenfahrzeug – unmittelbar zu Bergbahn gehören, wird diese Beziehung zur Komposition. Die Stärke einer Beziehung darf in einer Erweiterung aber nur verstärkt, nicht aber gelockert werden, da sie sonst im Widerspruch zur Definition in der Basisdefinition stünde.
 
 .Bergbahn und Betriebsmittel führen eine allgemeine Beziehung, die von spezialisierten Klassen zur Komposition verstärkt wird.
 [#fig60]
-image::userhb_fig60.png[]
+image::userhb_fig60.svg[BahnMitMasten und Mast spezialisieren Bergbahn und Betriebsmittel. Die spezialisierte Beziehung wird zur Komposition.]
 
 ==== Ableitbare Beziehungen
 

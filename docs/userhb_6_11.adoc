@@ -8,7 +8,7 @@ Es liegt nahe, die Objektklasse Bahngesellschaft um den französische Namen und 
 
 .Die Objektklasse Bahngesellschaft mit Namen und Kurzbezeichnung, jeweils auf Deutsch und Französisch.
 [#fig44]
-image::userhb_fig44.png[]
+image::userhb_fig44.svg[Bahngesellschaft hat die Attribute Name_de, Kurzbezeichnung_de, Name_fr und Kurzbezeichnung_fr.]
 
 Damit wäre der Fall klar. Was aber, wenn eines Tages der Wunsch aufkommen sollte, den Namen auch noch in einer dritten, vierten oder fünften Sprache zu erfassen? An sich kein Problem – es handelt sich ja nur um eine kleine Änderung des Datenmodells!
 
@@ -42,7 +42,7 @@ Oder bildlich:
 
 .Einer Bahngesellschaft sind Bahnbezeichnungen zugeordnet. Da eine Gesellschaft mehrere Namen besitzen kann, ist es ohne Aufwand möglich, neue Namen in anderen Sprachen aufzunehmen. Die Details der Zuordnung (Angaben wie 1..* oder das ausgefüllte Viereck) werden weiter unten im Zusammenhang mit Beziehungen diskutiert.
 [#fig45]
-image::userhb_fig45.png[]
+image::userhb_fig45.svg[Die Bahngesellschaft besitzt mindestens eine Bahnbezeichnung. Bahnbezeichnung erweitert Bezeichnung. Die Sprache ist ein Text mit zwei Zeichen.]
 
 [NOTE]
 ====
@@ -59,7 +59,7 @@ Wäre dies nicht der Fall gewesen, hätte man ein Modell gewählt, bei dem die S
 
 .In dieser Variante verweist die (Sprach)Bezeichnung (eine Struktur) auf die Sprache (eine normale Objektklasse).
 [#fig46]
-image::userhb_fig46.png[]
+image::userhb_fig46.svg[Die Bahngesellschaft besitzt mindestens eine Bahnbezeichnung. Bahnbezeichnung erweitert Bezeichnung. Jede Bezeichnung verweist auf eine Sprache.]
 
 Die Bezeichnung verweist so auf die Sprache. Dieser Verweis ist aber nicht eine vollwertige Beziehung (vgl. <<_tarifbereiche_zustandsmeldungen_beziehungen>>), da die Bezeichnungen keine Identität haben. Aus Sicht des Sprachobjektes besteht darum auch kein direkter Zugang zu den Bezeichnungselementen.
 Dieser müsste über eine Sicht etabliert werden (vgl. <<_tarifbereiche_interessieren_nicht_sichten>>).

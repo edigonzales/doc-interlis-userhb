@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="184" viewBox="0 0 482 184" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+  <title>BahnMitMasten und Mast spezialisieren Bergbahn und Betriebsmittel. Die spezialisierte Beziehung wird zur Komposition.</title>
+  <g transform="translate(38 4)">
+    <rect width="124" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="62" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  </g>
+  <g transform="translate(310 4)">
+    <rect width="162" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="81" y="24" text-anchor="middle" font-size="17" font-weight="bold">Betriebsmittel</text>
+  </g>
+  <path d="M162 22H310 M100 56V144 M391 56V144 M236 38V162 M193 162H344" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M100 40l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M391 40l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M236 22l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <g transform="translate(7 144)">
+    <rect width="186" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="93" y="24" text-anchor="middle" font-size="17" font-weight="bold">BahnMitMasten</text>
+  </g>
+  <g transform="translate(344 144)">
+    <rect width="94" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="47" y="24" text-anchor="middle" font-size="17" font-weight="bold">Mast</text>
+  </g>
+  <path d="M193 162l12 -8 12 8 -12 8Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+</svg>

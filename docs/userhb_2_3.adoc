@@ -32,9 +32,9 @@ Das Modell des nationalen Tourismusverbandes wollen die Ilistaler aber nicht ein
 
 Zum Glück gibt es für solche Fälle die Vererbung.
 
-.Eine IhBBergbahn ist eine spezielle Bergbahn mit zusätzlichen Attributen: Trasseeverlauf sowie Benutzbarkeit für Wanderer und Schlittler. Die aus- gezogene Linie mit weisser Pfeilspitze bezeichnet die Spezialisierung.
+.Eine IhBBergbahn ist eine spezielle Bergbahn mit zusätzlichen Attributen: Trasseeverlauf sowie Benutzbarkeit für Wanderer und Schlittler. Die ausgezogene Linie mit weisser Pfeilspitze bezeichnet die Spezialisierung.
 [#fig13]
-image::userhb_fig13.png[]
+image::userhb_fig13.svg[IhBBergbahn erbt Namen und Stationslagen von Bergbahn und ergänzt Trasseeverlauf und WandererSchlittler.]
 
 [.keypoint]
 ****
@@ -48,7 +48,7 @@ Wäre es nun richtig, in der Klasse IhBBergbahn gleich auch die Attribute Betrie
 
 .Betriebszeiten sind neu als eigenständige Objekte definiert.
 [#fig14]
-image::userhb_fig14.png[]
+image::userhb_fig14.svg[IhBBergbahn erbt von Bergbahn. Zu jeder IhBBergbahn gehören beliebig viele Betriebszeiten, Betriebsentscheide und Zustandsmeldungen. Jeder Eintrag gehört zu genau einer Bahn.]
 
 Legt man zudem noch fest, dass eine bestimmte Betriebszeit für verschiedene Bahnen gelten kann, kann der Erfassungsaufwand noch weiter gesenkt werden. Bei den Wartezeiten macht dies natürlich keinen Sinn. Eine zu einem bestimmten Zeitpunkt beobachtete Wartezeit muss derjenigen Bahn zugeordnet werden, bei der entsprechend gewartet werden muss.
 Warum hält man die Wartezeit also nicht direkt auf der IhBBergbahn fest? Folgende Gründe sprechen dagegen:

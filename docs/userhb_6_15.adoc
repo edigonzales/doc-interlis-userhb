@@ -6,7 +6,7 @@ Betriebsentscheide beziehen sich jeweils auf eine bestimmte Bergbahn. Entspreche
 
 .Die Klassen IhBBergbahn und Betriebsentscheid sind durch eine Assoziation verbunden.
 [#fig61]
-image::userhb_fig61.png[]
+image::userhb_fig61.svg[IhBBergbahn ist mit Betriebsentscheid verbunden. Der Entscheid enthält das Datum als ZeitpunktMEZ und die Wahl zwischen ja und nein.]
 
 Dennoch sind die Objekte der beiden Klassen recht unterschiedlich. Es braucht einiges, bis eine Bergbahn erstellt ist und bis sich irgendwelche Eigenschaften ändern. Solche Änderungen (und auch die der Billette) werden immer durch die Direktion beschlossen. Betriebsentscheide werden jedoch täglich durch den Betriebsleiter gefällt.
 

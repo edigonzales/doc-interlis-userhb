@@ -79,7 +79,7 @@ END inTagen;
 
 .Zeitdauer in einer detaillierten Modellierung mit Strukturen. Damit ist es möglich, dass die Gültigkeitsdauer eines Billetts je nach Bedarf ein Monat (ZeitdauerImplizit; links) oder exakt dreissig Tage (ZeitdauerInTagen; rechts) ist.
 [#fig47]
-image::userhb_fig47.png[]
+image::userhb_fig47.svg[Zeitdauer wird in implizite und explizite Dauer spezialisiert. Die explizite Dauer lässt sich in Minuten oder Tagen angeben.]
 
 [NOTE]
 ====

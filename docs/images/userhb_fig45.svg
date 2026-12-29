@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="255" viewBox="0 0 528 255" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+  <title>Die Bahngesellschaft besitzt mindestens eine Bahnbezeichnung. Bahnbezeichnung erweitert Bezeichnung. Die Sprache ist ein Text mit zwei Zeichen.</title>
+  <g transform="translate(4 100)">
+    <rect width="180" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="90" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
+  </g>
+  <path d="M94 136l-7 11 7 11 7 -11Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <path d="M94 158V205H228" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <text x="195" y="195" text-anchor="middle" font-size="16">1..*</text>
+  <text x="192" y="226" text-anchor="middle" font-size="16">Namen</text>
+  <g transform="translate(228 145)">
+    <rect width="294" height="108" fill="white" stroke="#275682" stroke-width="1.6"/>
+    <rect width="294" height="52" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="147" y="18" text-anchor="middle" font-size="13" letter-spacing="1">«STRUCTURE»</text>
+  <text x="147" y="40" text-anchor="middle" font-size="17" font-weight="bold">Bahnbezeichnung</text>
+    <text x="9" y="74" font-family="monospace" font-size="15">+Name (EXTENDED): TEXT*100</text>
+    <text x="9" y="96" font-family="monospace" font-size="15">+Kurzbezeichnung: TEXT*10</text>
+  </g>
+  <g transform="translate(278 4)">
+    <rect width="194" height="108" fill="white" stroke="#275682" stroke-width="1.6"/>
+    <rect width="194" height="52" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="97" y="18" text-anchor="middle" font-size="13" letter-spacing="1">«STRUCTURE»</text>
+  <text x="97" y="40" text-anchor="middle" font-size="17" font-weight="bold">Bezeichnung</text>
+    <text x="9" y="74" font-family="monospace" font-size="15">+Name: TEXT</text>
+    <text x="9" y="96" font-family="monospace" font-size="15">+Sprache: TEXT*2</text>
+  </g>
+  <path d="M375 112l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M375 128V145" stroke="#20364B" stroke-width="1.8" fill="none"/>
+</svg>

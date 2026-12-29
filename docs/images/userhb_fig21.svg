@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="906" viewBox="0 0 720 906" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+  <title>NatTour und IlisTour im Überblick. IhBBergbahn erweitert Bergbahn, TarifbereichInGegend erweitert Tarifbereich und GültigkeitInGegend erweitert die Beziehung Gültigkeit. Die Sicht BergbahnenInGegend verknüpft Bergbahn und TarifbereichInGegend.</title>
+  <path d="M54 36v-32h119v32Z" stroke="#275682" stroke-width="1.8" fill="#F3F8FF"/>
+  <text x="113.5" y="26" text-anchor="middle" font-size="17" font-weight="bold">NatTour</text>
+  <path d="M54 36h660v442h-660Z" stroke="#275682" stroke-width="1.8" fill="none"/>
+  <path d="M5 548v-32h104v32Z" stroke="#275682" stroke-width="1.8" fill="#F3F8FF"/>
+  <text x="57" y="538" text-anchor="middle" font-size="17" font-weight="bold">IlisTour</text>
+  <path d="M5 548h709v353h-709Z" stroke="#275682" stroke-width="1.8" fill="none"/>
+  <g transform="translate(134 85)">
+    <rect width="180" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="90" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
+  </g>
+  <path d="M134 103H83V55H165V85" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <text x="208" y="65" text-anchor="middle" font-size="14">Tochter</text>
+  <text x="153" y="81" text-anchor="middle" font-size="18">*</text>
+  <text x="115" y="96" text-anchor="middle" font-size="14">0..1</text>
+  <text x="103" y="121" text-anchor="middle" font-size="14">Mutter</text>
+  <g transform="translate(88 286)">
+    <rect width="122" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="61" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  </g>
+  <g transform="translate(336 286)">
+    <rect width="138" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="69" y="24" text-anchor="middle" font-size="17" font-weight="bold" font-style="italic">Tarifbereich</text>
+  </g>
+  <g transform="translate(536 286)">
+    <rect width="115" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="57.5" y="24" text-anchor="middle" font-size="17" font-weight="bold">Billettart</text>
+  </g>
+  <path d="M176 121V286 M242 121V234H559V286 M210 304H336 M474 304H536" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M176 121l-7 11 7 11 7 -11Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <text x="127" y="162" text-anchor="middle" font-size="15">Betreiberin</text>
+  <text x="188" y="162" text-anchor="middle" font-size="16">1</text>
+  <text x="188" y="281" text-anchor="middle" font-size="20">*</text>
+  <text x="150" y="278" text-anchor="middle" font-size="15">Bahn</text>
+  <text x="285" y="148" text-anchor="middle" font-size="15">Beteiligter</text>
+  <text x="230" y="152" text-anchor="middle" font-size="20">*</text>
+  <text x="222" y="298" text-anchor="middle" font-size="19">*</text>
+  <text x="324" y="298" text-anchor="middle" font-size="19">*</text>
+  <text x="524" y="298" text-anchor="middle" font-size="19">*</text>
+  <text x="546" y="281" text-anchor="middle" font-size="19">*</text>
+  <text x="628" y="281" text-anchor="middle" font-size="19">*</text>
+  <text x="485" y="297" text-anchor="middle" font-size="16">1</text>
+  <g transform="translate(282 173)">
+    <rect width="98" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="49" y="24" text-anchor="middle" font-size="17" font-weight="bold">Anteil</text>
+  </g>
+  <path d="M331 209V234" stroke="#20364B" stroke-width="1.8" fill="none" stroke-dasharray="6 5"/>
+  <g transform="translate(484 56)">
+    <rect width="112" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="56" y="24" text-anchor="middle" font-size="17" font-weight="bold">Verkauf</text>
+  </g>
+  <g transform="translate(329 122)">
+    <rect width="150" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="75" y="24" text-anchor="middle" font-size="17" font-weight="bold">Verkaufsstelle</text>
+  </g>
+  <g transform="translate(613 145)">
+    <rect width="88" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="44" y="24" text-anchor="middle" font-size="17" font-weight="bold">Saison</text>
+  </g>
+  <path d="M540 92V143" stroke="#20364B" stroke-width="1.8" fill="none" stroke-dasharray="6 5"/>
+  <path d="M403 158V179H493V163H520 M560 163H613 M540 183V207H616V286" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M540 143l20 20 -20 20 -20 -20Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <text x="416" y="176" text-anchor="middle" font-size="18">*</text>
+  <text x="600" y="158" text-anchor="middle" font-size="18">*</text>
+  <g transform="translate(217 348)">
+    <rect width="115" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="57.5" y="24" text-anchor="middle" font-size="17" font-weight="bold" font-style="italic">Gültigkeit</text>
+  </g>
+  <path d="M274 304V348" stroke="#20364B" stroke-width="1.8" fill="none" stroke-dasharray="6 5"/>
+  <path d="M274 384l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M274 400V416 M253 435V416H372V785H392" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <g transform="translate(156 435)">
+    <rect width="194" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="97" y="24" text-anchor="middle" font-size="17" font-weight="bold">GültigkeitExplizit</text>
+  </g>
+  <path d="M405 322l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M405 338V364H652V580 M512 364V388" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <g transform="translate(405 388)">
+    <rect width="218" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="109" y="24" text-anchor="middle" font-size="17" font-weight="bold">TarifbereichExplizit</text>
+  </g>
+  <path d="M124 322l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M124 338V580" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <g transform="translate(24 580)">
+    <rect width="160" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="80" y="24" text-anchor="middle" font-size="17" font-weight="bold">IhBBergbahn</text>
+  </g>
+  <path d="M124 616V666H150" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M124 616l-7 11 7 11 7 -11Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <g transform="translate(150 648)">
+    <rect width="186" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="93" y="24" text-anchor="middle" font-size="17" font-weight="bold">Betriebszeit</text>
+  </g>
+  <path d="M89 616V725H150" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M89 616l-7 11 7 11 7 -11Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <g transform="translate(150 707)">
+    <rect width="186" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="93" y="24" text-anchor="middle" font-size="17" font-weight="bold">Betriebsentscheid</text>
+  </g>
+  <path d="M54 616V784H150" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M54 616l-7 11 7 11 7 -11Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <g transform="translate(150 766)">
+    <rect width="186" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="93" y="24" text-anchor="middle" font-size="17" font-weight="bold">Zustandsmeldung</text>
+  </g>
+  <g transform="translate(457 580)">
+    <rect width="235" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="117.5" y="24" text-anchor="middle" font-size="17" font-weight="bold">TarifbereichInGegend</text>
+  </g>
+  <g transform="translate(443 665)">
+    <rect width="235" height="52" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="117.5" y="18" text-anchor="middle" font-size="13" letter-spacing="1">«SICHT»</text>
+  <text x="117.5" y="40" text-anchor="middle" font-size="17" font-weight="bold">BergbahnenInGegend</text>
+  </g>
+  <g transform="translate(392 767)">
+    <rect width="228" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="114" y="24" text-anchor="middle" font-size="17" font-weight="bold">GültigkeitInGegend</text>
+  </g>
+  <path d="M560 767V717 M576 665V616 M545 665V641H408V497H147V322" stroke="#20364B" stroke-width="1.8" fill="none" stroke-dasharray="3 4"/>
+  <path d="M560 717l-5 10h10Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <path d="M576 616l-5 10h10Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <path d="M147 322l-5 10h10Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <g transform="translate(36 844)">
+    <rect width="132" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="66" y="24" text-anchor="middle" font-size="17" font-weight="bold">Gasthaus</text>
+  </g>
+  <g transform="translate(203 844)">
+    <rect width="101" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="50.5" y="24" text-anchor="middle" font-size="17" font-weight="bold">Piste</text>
+  </g>
+  <g transform="translate(340 844)">
+    <rect width="176" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="88" y="24" text-anchor="middle" font-size="17" font-weight="bold">Pistenzustand</text>
+  </g>
+</svg>

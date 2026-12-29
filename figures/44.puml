@@ -1,0 +1,9 @@
+@startuml
+!include style.puml
+class Bahngesellschaft {
+  +Name_de
+  +Kurzbezeichnung_de
+  +Name_fr
+  +Kurzbezeichnung_fr
+}
+@enduml

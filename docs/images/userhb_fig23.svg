@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="262" viewBox="0 0 660 262" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+  <title>Bergbahn und Tramlinie spezialisieren Bahn. Nach oben wird verallgemeinert, nach unten spezialisiert.</title>
+  <g transform="translate(102 54)">
+    <rect width="96" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="48" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahn</text>
+  </g>
+  <path d="M150 90l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M150 106V131 M72 164V131H228V164" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <g transform="translate(8 164)">
+    <rect width="128" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="64" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  </g>
+  <g transform="translate(164 164)">
+    <rect width="128" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="64" y="24" text-anchor="middle" font-size="17" font-weight="bold">Tramlinie</text>
+  </g>
+  <text x="475" y="18" text-anchor="middle" font-size="16" font-weight="bold">Oberklasse</text>
+  <text x="475" y="37" text-anchor="middle" font-size="16">Allgemeiner Fall</text>
+  <text x="475" y="56" text-anchor="middle" font-size="16">Super-Klasse</text>
+  <text x="475" y="75" text-anchor="middle" font-size="16">Basisklasse</text>
+  <text x="475" y="212" text-anchor="middle" font-size="16" font-weight="bold">Unterklasse</text>
+  <text x="475" y="232" text-anchor="middle" font-size="16">Spezialfall</text>
+  <text x="475" y="252" text-anchor="middle" font-size="16">Sub-Klasse</text>
+  <path d="M491 182V92 M459 88V179" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M491 87l-6 13h12Z M459 185l-6 -13h12Z" stroke="#20364B" stroke-width="1.8" fill="#20364B"/>
+  <text x="382" y="118" text-anchor="middle" font-size="16">spezialisiert</text>
+  <text x="382" y="138" text-anchor="middle" font-size="16">schränkt ein</text>
+  <text x="382" y="158" text-anchor="middle" font-size="16">erweitert</text>
+  <text x="569" y="126" text-anchor="middle" font-size="16">verallgemeinert</text>
+  <text x="569" y="146" text-anchor="middle" font-size="16">generalisiert</text>
+</svg>

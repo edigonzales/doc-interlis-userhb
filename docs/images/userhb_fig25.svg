@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="382" viewBox="0 0 720 382" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+  <title>Bahn verzweigt sich über Talbahn und Bergbahn bis zu einzelnen Antriebsarten und Lifttypen. Das Beispiel zeigt eine möglicherweise unnötig feine Unterteilung.</title>
+  <path d="M327 40l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M327 56V63 M139 63H513 M139 63V88 M513 63V88" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M139 124l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M139 140V147 M70 147H208 M70 147V172 M208 147V172" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M513 124l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M513 140V147 M374 147H578 M374 147V172 M578 147V172" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M70 208l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M70 224V232 M64 232H196 M64 232V256 M196 232V256" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M578 208l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M578 224V232 M418 232H605 M418 232V256 M605 232V256" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M418 292l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M418 308V316 M335 316H456 M335 316V340 M456 316V340" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M605 292l-9 16h18Z" stroke="#20364B" stroke-width="1.8" fill="white"/>
+  <path d="M605 308V316 M553 316H661 M553 316V340 M661 316V340" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <g transform="translate(281 4)">
+    <rect width="92" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="46" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahn</text>
+  </g>
+  <g transform="translate(84 88)">
+    <rect width="110" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="55" y="24" text-anchor="middle" font-size="17" font-weight="bold">Talbahn</text>
+  </g>
+  <g transform="translate(450 88)">
+    <rect width="126" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="63" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  </g>
+  <g transform="translate(27 172)">
+    <rect width="86" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="43" y="24" text-anchor="middle" font-size="17" font-weight="bold">Tram</text>
+  </g>
+  <g transform="translate(149.5 172)">
+    <rect width="117" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="58.5" y="24" text-anchor="middle" font-size="17" font-weight="bold">Eisenbahn</text>
+  </g>
+  <g transform="translate(302 172)">
+    <rect width="144" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="72" y="24" text-anchor="middle" font-size="17" font-weight="bold">Zahnradbahn</text>
+  </g>
+  <g transform="translate(522 172)">
+    <rect width="112" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="56" y="24" text-anchor="middle" font-size="17" font-weight="bold">Seilbahn</text>
+  </g>
+  <g transform="translate(4 256)">
+    <rect width="120" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="60" y="24" text-anchor="middle" font-size="17" font-weight="bold">Roesslitram</text>
+  </g>
+  <g transform="translate(135 256)">
+    <rect width="122" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="61" y="24" text-anchor="middle" font-size="17" font-weight="bold">Elektrotram</text>
+  </g>
+  <g transform="translate(342.5 256)">
+    <rect width="151" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="75.5" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bodenseilbahn</text>
+  </g>
+  <g transform="translate(543.5 256)">
+    <rect width="123" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="61.5" y="24" text-anchor="middle" font-size="17" font-weight="bold">Luftseilbahn</text>
+  </g>
+  <g transform="translate(260 340)">
+    <rect width="150" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="75" y="24" text-anchor="middle" font-size="17" font-weight="bold">Standseilbahn</text>
+  </g>
+  <g transform="translate(418 340)">
+    <rect width="76" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="38" y="24" text-anchor="middle" font-size="17" font-weight="bold">Skilift</text>
+  </g>
+  <g transform="translate(505 340)">
+    <rect width="96" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="48" y="24" text-anchor="middle" font-size="17" font-weight="bold">Sessellift</text>
+  </g>
+  <g transform="translate(607 340)">
+    <rect width="108" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="54" y="24" text-anchor="middle" font-size="17" font-weight="bold">Gondelbahn</text>
+  </g>
+</svg>

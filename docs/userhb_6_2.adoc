@@ -31,7 +31,7 @@ Wenn die verschiedenen Arten jeweils eigene Eigenschaften (Attribute oder Bezieh
 
 .Zahnradbahnen, Standseilbahnen, etc. sind spezielle Bergbahnen. Es gibt jedoch keine Bergbahnen an und für sich: Alle «konkreten» Bergbahnen gehören immer zu einer der Unterklassen. Bergbahn ist damit eine abstrakte Klasse, was im Diagramm mittels Schrägschrift bezeichnet wird.
 [#fig30]
-image::userhb_fig30.png[]
+image::userhb_fig30.svg[Die abstrakte Klasse Bergbahn hat sechs konkrete Unterklassen.]
 
 Es gibt aber keine Bergbahnen, die ausschliesslich Bergbahn sind und nicht gleichzeitig auch einer Unterklasse angehören. Die Klasse Bergbahn wird dann als «abstrakt» deklariert. Eine konkrete Bergbahn muss dann immer eine Zahnradbahn, eine Luftseilbahn, usw. sein.
 

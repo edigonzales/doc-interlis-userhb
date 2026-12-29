@@ -9,6 +9,23 @@ Soll es von einer Klasse keine konkreten Objekte geben können, wird sie als abs
 
 Häufig sind in einem Datenmodell sogar alle Oberklassen abstrakt und nur die untersten, speziellsten Klassen konkret.
 
-.Bahn als abstrakte Klasse: Soll es keine Objekte geben können, die nur Bahn sind, ohne auch Bergbahn oder Tramlinie zu sein, wird dies im Diagramm mittels Schrägschrift bezeichnet. Rechts dasselbe Modell in der Schreibweise von INTERLIS.
-[#fig28]
-image::userhb_fig28.png[]
+.{figure-caption} {counter:figure-number}. Bahn als abstrakte Klasse: Soll es keine Objekte geben können, die nur Bahn sind, ohne auch Bergbahn oder Tramlinie zu sein, wird dies im Diagramm mittels Schrägschrift bezeichnet. Darunter steht dasselbe Modell in der Schreibweise von INTERLIS.
+[#fig28.figure]
+--
+image::userhb_fig28.svg[Die abstrakte Klasse Bahn vererbt Name an Bergbahn und Tramlinie. Bergbahn ergänzt die Lage der Tal- und Bergstation.]
+
+[source,interlis]
+----
+CLASS Bahn (ABSTRACT) =
+  Name: TEXT*100;
+END Bahn;
+
+CLASS Bergbahn EXTENDS Bahn =
+  LageTalstation: LandesKoord;
+  LageBergstation: LandesKoord;
+END Bergbahn;
+
+CLASS Tramlinie EXTENDS Bahn =
+END Tramlinie;
+----
+--

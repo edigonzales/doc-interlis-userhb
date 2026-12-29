@@ -1,0 +1,13 @@
+@startuml
+!include style.puml
+class Bergbahn {
+  +Namen
+  +LageTalstation
+  +LageBergstation
+}
+class IhBBergbahn {
+  +Trasseeverlauf
+  +WandererSchlittler
+}
+Bergbahn <|-- IhBBergbahn
+@enduml

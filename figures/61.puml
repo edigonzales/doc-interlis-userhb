@@ -1,0 +1,9 @@
+@startuml
+!include style.puml
+class IhBBergbahn
+class Betriebsentscheid {
+  +Datum: ZeitpunktMEZ
+  +Entscheid: (ja, nein)
+}
+IhBBergbahn -right- Betriebsentscheid
+@enduml

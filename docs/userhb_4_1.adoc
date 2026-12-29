@@ -2,4 +2,4 @@
 
 .Das Datenmodell in der UML-Darstellung. Der Übersichtlichkeit halber sind Themen, Strukturen, Wertebereiche und Attribute nicht abgebildet. Hierzu wird auf <<_das_datenmodell_unter_der_lupe>> verwiesen, das auf Einzelheiten näher eingeht.
 [#fig21]
-image::userhb_fig21.png[]
+image::userhb_fig21.svg[NatTour und IlisTour im Überblick. IhBBergbahn erweitert Bergbahn, TarifbereichInGegend erweitert Tarifbereich und GültigkeitInGegend erweitert die Beziehung Gültigkeit. Die Sicht BergbahnenInGegend verknüpft Bergbahn und TarifbereichInGegend.]

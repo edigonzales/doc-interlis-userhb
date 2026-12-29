@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="202" viewBox="0 0 506 202" font-family="Arial, sans-serif" font-size="17" fill="#20364B">
+  <title>Die Beziehungsklasse Betrieb verbindet Bahngesellschaft und Bergbahn und enthält die Daten von Betriebsaufnahme und Betriebseinstellung.</title>
+  <g transform="translate(102 4)">
+    <rect width="302" height="92" fill="white" stroke="#275682" stroke-width="1.6"/>
+    <rect width="302" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="151" y="24" text-anchor="middle" font-size="17" font-weight="bold">Betrieb</text>
+    <text x="9" y="58" font-family="monospace" font-size="15">+Betriebsaufnahme: Datum</text>
+    <text x="9" y="80" font-family="monospace" font-size="15">+Betriebseinstellung: Datum</text>
+  </g>
+  <g transform="translate(4 160)">
+    <rect width="180" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="90" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bahngesellschaft</text>
+  </g>
+  <g transform="translate(380 160)">
+    <rect width="122" height="36" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="61" y="24" text-anchor="middle" font-size="17" font-weight="bold">Bergbahn</text>
+  </g>
+  <path d="M184 178H380" stroke="#20364B" stroke-width="1.8" fill="none"/>
+  <path d="M253 96V178" stroke="#20364B" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+</svg>
