@@ -1,0 +1,9 @@
+@startuml
+!include style.puml
+class Bahngesellschaft
+class Bergbahn
+class Billettart
+Bahngesellschaft -- Bergbahn
+Bahngesellschaft -- Billettart
+Bergbahn -right- Billettart
+@enduml

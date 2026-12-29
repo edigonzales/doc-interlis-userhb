@@ -1,22 +1,11 @@
 @startuml
-!pragma layout smetana
-hide circle
-hide empty members
-skinparam shadowing false
-skinparam classBackgroundColor #F3F8FF
-skinparam classBorderColor #275682
-skinparam ArrowColor #263E56
-skinparam defaultFontName SansSerif
-skinparam defaultFontSize 16
-skinparam nodesep 56
-skinparam ranksep 85
-skinparam classFontStyle bold
-skinparam ArrowFontSize 17
+!include style.puml
 class Bahngesellschaft
 class Bergbahn
 class Tarifbereich
 class Billettart
-Bahngesellschaft "1" -down- "*" Bergbahn
+' Abstand zwischen der 1 und der schrägen Beziehungslinie.
+Bahngesellschaft "1<U+2003><U+2003>" -down- "*" Bergbahn
 Bergbahn -right- Tarifbereich
 Tarifbereich -right- Billettart
 Bahngesellschaft -- Billettart

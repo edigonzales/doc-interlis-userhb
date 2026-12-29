@@ -78,14 +78,23 @@ java -Dthoth.work.dir=.thoth/cache-local -jar ../thoth/thoth-biblios/build/libs/
 
 ## Abbildungen pflegen
 
-Abb. 5 verwendet PlantUML 1.2025.4 mit Smetana. Die erzeugte SVG-Datei mit
-der Quelle versionieren. Zur Anzeige genügt Biblios.
+Die UML-Diagramme 2, 3, 5 und 6 verwenden [PlantUML 1.2025.4](https://repo.maven.apache.org/maven2/net/sourceforge/plantuml/plantuml/1.2025.4/plantuml-1.2025.4.jar)
+mit dem integrierten Layout Smetana. Das Skript liest alle nummerierten
+Quellen in `figures/` mit dem gemeinsamen Stil aus `figures/style.puml`.
+Die JAR-Datei als `~/.cache/plantuml/plantuml-1.2025.4.jar` ablegen
+oder ihren Pfad mit `PLANTUML_JAR` angeben.
 
 ```sh
-java -Djava.awt.headless=true -jar "$PLANTUML_JAR" -tsvg -nometadata -pipe <figures/5.puml >docs/images/userhb_fig5.svg
+./scripts/generate-figures.sh
 ```
 
-Abb. 7 ist eine AsciiDoc-Tabelle. Die SVGs 27, 38 und 52 unter `docs/images`
+Die erzeugten SVG-Dateien unter `docs/images/` zusammen mit den Quellen
+versionieren. Zur Anzeige genügt Biblios. Abb. 4 ist direkt als SVG
+gezeichnet, damit der in der Legende erwähnte Knick erhalten bleibt.
+Die Positionen der Klassen entsprechen Abb. 5.
+
+Abb. 7–10 sind AsciiDoc-Tabellen in `docs/userhb_2_2.adoc`.
+Die SVGs 27, 38 und 52 unter `docs/images`
 sind direkt bearbeitbar. In 27 und 52 lassen sich damit Hervorhebung und
 Linienführung genau festlegen. Der INTERLIS-Code steht im jeweiligen Kapitel.
 Zusammengesetzte Abbildungen verwenden einen offenen Block mit der Rolle

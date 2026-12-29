@@ -25,7 +25,7 @@ Mit einem solchen Diagramm sieht man das Wichtigste ganz gut:
 
 .Ein erster Ansatz eines Datenmodells.
 [#fig2]
-image::userhb_fig2.png[]
+image::userhb_fig2.svg[Die Bahngesellschaft ist mit Bergbahn und Billettart verbunden.]
 
 [.keypoint]
 ****
@@ -55,13 +55,13 @@ Jede Bergbahn wird von einer Bahngesellschaft betrieben. Diese bietet bestimmte 
 
 .Das Datenmodell wurde um eine Beziehung Bergbahn – Billettart erweitert.
 [#fig3]
-image::userhb_fig3.png[]
+image::userhb_fig3.svg[Alle drei Klassen sind miteinander verbunden. Neu ist die direkte Beziehung zwischen Bergbahn und Billettart.]
 
 Häufig sind aber mehrere Billettarten (z.B. Tageskarte, Wochenkarte, etc.) im gleichen Bereich gültig. Mit dem bis jetzt formulierten Modell müssten die Zuordnungen für jede Billettart einzeln erstellt werden. Das ist eher mühsam und fehleranfällig. Darum hat wohl auch der nationale Tourismusverband ein etwas verfeinertes Modell gewählt:
 
 .Revidiertes Datenmodell. Der Knick in der Verbindungslinie zwischen Bahngesellschaft und Billettart hat nichts zu bedeuten.
 [#fig4]
-image::userhb_fig4.png[]
+image::userhb_fig4.svg[Die Bahngesellschaft ist mit Bergbahn und Billettart verbunden. Der Tarifbereich verbindet Bergbahn und Billettart miteinander.]
 
 [NOTE]
 ====
@@ -91,7 +91,7 @@ Selbstverständlich ist es für die geplante Anwendung nötig, dass eine Bergbah
 
 .Die Objektklasse Bahngesellschaft mit Namen und Kurzbezeichnung.
 [#fig6]
-image::userhb_fig6.png[]
+image::userhb_fig6.svg[Die Klasse Bahngesellschaft enthält die beiden öffentlichen Attribute Name und Kurzbezeichnung.]
 
 [.keypoint]
 ****
@@ -115,31 +115,60 @@ Ein mit Typ verwandter Begriff ist Wertebereich.
 .{figure-caption} {counter:figure-number}. Die Objektklasse «Bahngesellschaft» besitzt einen Namen und eine Kurzbezeichnung. Der Typ der Eigenschaft «Name» ist ein Text mit maximal hundert Zeichen. Für die Eigenschaft «Kurzbezeichnung» sind dagegen höchstens zehn Zeichen zugelassen.
 [#fig7.figure]
 --
-[cols="2,1,2",options="header"]
+[cols="2,3",options="header"]
 |===
-|Attribut der Bahngesellschaft |Typ |Maximale Länge
-|Name |Text |100 Zeichen
-|Kurzbezeichnung |Text |10 Zeichen
+|Attribut der Bahn&shy;gesell&shy;schaft |Typ und Eigenschaften
+|Name |Text mit höchstens 100 Zeichen
+|Kurz&shy;bezeich&shy;nung |Text mit höchstens 10 Zeichen
 |===
 --
 
 Man kann sich aber auch gut andere Attributtypen vorstellen:
 
-.Die Objektklasse Billettart mit ihren Eigenschaften und deren Typen.
-[#fig8]
-image::userhb_fig8.png[]
+.{figure-caption} {counter:figure-number}. Die Objektklasse Billettart mit ihren Eigenschaften und deren Typen.
+[#fig8.figure]
+--
+[cols="2,3",options="header"]
+|===
+|Attribut der Billettart |Typ und Eigenschaften
+|Name |Text mit höchstens 100 Zeichen
+|Preis |Zahl +
+Genauigkeit: zwei Stellen nach dem Komma +
+Zulässiger Bereich: 0 bis 5000 +
+Einheit: Ahländer Taler
+|===
+--
 
 Anders als eine Billettart oder eine Bergbahngesellschaft ist die Talstation einer Bergbahn ein Gegenstand, der real an einem bestimmten Ort existiert. Orte werden sinnvollerweise mittels Koordinaten innerhalb eines bestimmten Koordinatensystems, z.B. des Landessystems, beschrieben.
 
-.Die Objektklasse Bergbahn mit ihren Eigenschaften und deren Typen.
-[#fig9]
-image::userhb_fig9.png[]
+.{figure-caption} {counter:figure-number}. Die Objektklasse Bergbahn mit ihren Eigenschaften und deren Typen.
+[#fig9.figure]
+--
+[cols="2,3",options="header"]
+|===
+|Attribut der Bergbahn |Typ und Eigenschaften
+|Name |Text mit höchstens 100 Zeichen
+|Lage der Tal&shy;station |Punkt +
+Koordinaten&shy;system: Ahländer Landes&shy;koordinaten
+|Lage der Berg&shy;station |Punkt +
+Koordinaten&shy;system: Ahländer Landes&shy;koordinaten
+|===
+--
 
 Für jede Eigenschaft wird somit ein passender Attributtyp festgelegt. Im Fall einer Skipiste ist der Schwierigkeitsgrad eine Aufzählung. Der Verlauf der Skipiste ist dagegen eine gerichtete Linie in Ahländer Landeskoordinaten. Details zu verschiedenen Typen werden in <<_das_datenmodell_unter_der_lupe>> besprochen.
 
-.Die Objektklasse Skipiste mit ihren Eigenschaften und deren Typen.
-[#fig10]
-image::userhb_fig10.png[]
+.{figure-caption} {counter:figure-number}. Die Objektklasse Skipiste mit ihren Eigenschaften und deren Typen.
+[#fig10.figure]
+--
+[cols="2,3",options="header"]
+|===
+|Attribut der Skipiste |Typ und Eigenschaften
+|Verlauf |Gerichtete Linie +
+Koordinaten&shy;system: Ahländer Landes&shy;koordinaten
+|Schwierig&shy;keits&shy;grad |Aufzählung +
+Mögliche Werte: blau, rot, schwarz
+|===
+--
 
 ==== Modelle? Ilistal will Daten!
 
