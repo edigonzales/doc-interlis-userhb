@@ -117,7 +117,16 @@ END Ahland.
         return replace(model("IMPORTS Ahland;\nTOPIC T =\n" + body + "\nEND T;"),
                        "CONTRACTED MODEL", context + "CONTRACTED MODEL")
 
-    klass = next(b for b in blocks if b.startswith("CLASS Bergbahn ="))
+    # Historisches Beispiel aus 6.14.5 vor R5.4, weiterhin für 09c und 09d benötigt.
+    klass = """CLASS Bergbahn =
+  LageTalstation: Ahland.LandesKoord3;
+  LageBergstation: Ahland.LandesKoord3;
+  Trasseeverlauf: Ahland.LinieNormal;
+  MANDATORY CONSTRAINT
+    Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT == LageTalstation
+      AND
+    Trassee -> Segments[LAST] -> SegmentEndPoint == PARENT == LageBergstation;
+END Bergbahn;"""
     existence = next(b for b in blocks if b.startswith("CLASS BodenunabhaengigeBahn"))
     yield "09c", fragment(klass.split("MANDATORY CONSTRAINT")[0] +
                           "END Bergbahn;\nCLASS Mast = Lage: Ahland.LandesKoord3; END Mast;\n" + existence)

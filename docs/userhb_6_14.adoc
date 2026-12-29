@@ -191,25 +191,26 @@ Solche Existenzbedingungen sind nicht nur im Zusammenhang mit Linien, sondern au
 
 ==== Vererbung von Konsistenzbedingungen
 
-Bereits bei der Bergbahn selbst wurde eine Konsistenzbedingung formuliert: Der Trasseeverlauf muss bei der Talstation beginnen und bei der Bergstation enden. Oder anders gesagt, der erste Punkt des Trasseeverlaufs (`+Trassee -> Segments[FIRST] -> SegmentEndPoint+`) muss gleich der Lage der Talstation sein, und (`AND`) der letzte Punkt des Trasseeverlaufs (`+Trassee -> Segments[LAST] -> SegmentEndPoint+`) muss mit der Lage der Bergstation zusammenfallen.
+Erinnern wir uns an die Windstille. Die Ilistaler haben festgelegt, dass die Windrichtung genau dann anzugeben ist, wenn die Windgeschwindigkeit grösser als null ist.
 
-[.small]
-xref:_auf_krummen_wegen_linienformen[xrefstyle=short] erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut `SegmentEndPoint` besprochen, das für den Endpunkt eines Liniensegments steht.
+Nun möchte der Pistendienst zusätzlich die Schneehöhe melden. Er erweitert dazu die Klasse `Zustandsmeldung`. Der Einfachheit halber zeigen wir von der ursprünglichen Klasse nur die Windangaben und die zugehörige Bedingung. Die Windgeschwindigkeit wird in km/h angegeben, die Schneehöhe in Zentimetern.
 
 [source, interlis]
 ----
-CLASS Bergbahn =
-  LageTalstation: Ahland.LandesKoord3;
-  LageBergstation: Ahland.LandesKoord3;
-  Trasseeverlauf: Ahland.LinieNormal;
-  MANDATORY CONSTRAINT 
-    Trassee -> Segments[FIRST] -> SegmentEndPoint == PARENT == LageTalstation 
-      AND 
-    Trassee -> Segments[LAST] -> SegmentEndPoint == PARENT == LageBergstation;
-END Bergbahn;
+CLASS Zustandsmeldung =
+  Windrichtung: (N, NE, E, SE, S, SW, W, NW) CIRCULAR;
+  Windgeschwindigkeit: MANDATORY 0 .. 200;
+  MANDATORY CONSTRAINT DEFINED (Windrichtung) == (Windgeschwindigkeit > 0);
+END Zustandsmeldung;
+
+CLASS Pistenmeldung EXTENDS Zustandsmeldung =
+  Schneehoehe: MANDATORY 0 .. 500;
+END Pistenmeldung;
 ----
 
-Was bedeutet eine solche Definition für allfällige Erweiterungen dieser Klasse?
+Auf der Ilisegg liegen 80 cm Schnee. Der Wind bläst mit 60 km/h. Darf der Pistendienst die Windrichtung weglassen? In der Klasse `Pistenmeldung` steht doch gar nichts darüber!
+
+Die Windrichtung muss auch hier angegeben werden. Von der Klasse `Zustandsmeldung` erbt die `Pistenmeldung` sowohl die beiden Windattribute als auch die Konsistenzbedingung. Der Pistendienst braucht sie also nicht nochmals hinzuschreiben.
 
 [.keypoint]
 ****
