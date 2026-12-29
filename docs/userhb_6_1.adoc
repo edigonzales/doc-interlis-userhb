@@ -105,7 +105,7 @@ Vielleicht ist sogar die Einheit noch unklar. Man weiss erst, dass es sich z.B. 
 Preis (ABSTRACT): NUMERIC [MONEY];
 ----
 
-Damit ist immerhin der Charakter der Einheit festgelegt. In einer Erweiterung können damit nur noch Einheiten definiert werden, die Konkretisierungen der abstrakten Einheit MONEY sind (zu abstrakten Eigenschaften siehe auch Abschnitt 5.4).
+Damit ist immerhin der Charakter der Einheit festgelegt. In einer Erweiterung können damit nur noch Einheiten definiert werden, die Konkretisierungen der abstrakten Einheit MONEY sind (zu abstrakten Eigenschaften siehe auch xref:_so_genau_wollen_wir_das_nicht_vorschreiben_abstrakte_eigenschaften[xrefstyle=short]).
 
 [source, interlis]
 ----

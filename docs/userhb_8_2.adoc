@@ -54,7 +54,7 @@ Was war denn überhaupt in dieser Datei enthalten? Man öffnete sie mit einem no
 ----
 --
 
-Ziemlich viele spitze Klammern, ganz am Anfang etwas von XML (davon hatte man doch schon mal gehört!), wenn auch in Fragezeichen... Aha, hier war einmal etwas Einfacheres: Der Ponylift Ilisdorf (eher zu Beginn; hier fett gedruckt).
+Ziemlich viele spitze Klammern, ganz am Anfang etwas von XML (davon hatte man doch schon mal gehört!), wenn auch in Fragezeichen... Aha, hier war einmal etwas Einfacheres. Im Element `nat:Name` steht «Ponylift Ilisdorf».
 
 Je nach Datenmodell ist die Transferdatei anders aufgebaut. Die Struktur ist aber natürlich nicht beliebig: Der INTERLIS-Standard schreibt mit präzisen Regeln vor, wie aus einem bestimmten Datenmodell das zugehörige XML-Format abzuleiten ist.
 

@@ -8,7 +8,7 @@ Stolz führte der Informatiker vor, wie sämtliche Ilistaler Daten mit einem ein
 
 Der Einwand war allerdings schnell entkräftet, als der Buchhalter vorrechnete, mit wie vielen Talern der Aufwand für den Datenaustausch bisher jährlich zu Buche geschlagen hatte. Jedes Mal, wenn man dem nationalen Tourismusverband Daten geschickt hatte, hatte es Ärger gegeben. Wie viele Arbeitsstunden waren da verloren gegangen!
 
-Neu war es also möglich, dem nationalen Verband eine Datei mit sämtlichen Daten aus dem Ilistal schicken, und dieser konnte sie problemlos weiterverarbeiten.
+Neu war es also möglich, dem nationalen Verband eine Datei mit sämtlichen Daten aus dem Ilistal zu schicken, und dieser konnte sie problemlos weiterverarbeiten.
 
 [.keypoint]
 ****

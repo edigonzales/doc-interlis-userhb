@@ -32,7 +32,7 @@ CONTRACTED MODEL IlisTour AT "http://www.interlis.ch/models/ahland"
 END IlisTour.
 ----
 
-Will man die Anzahl der Funktionen möglichst gering halten, müssen sie möglichst allgemein formuliert werden. Zum Beispiel könnte statt TALERToEUR eine allgemein verwendbare Funktion für die Division definiert werden.
+Will man die Anzahl der Funktionen möglichst gering halten, müssen sie möglichst allgemein formuliert werden. Zum Beispiel könnte statt `TALERtoEUR` eine allgemein verwendbare Funktion für die Division definiert werden.
 
 [source, interlis]
 ----
@@ -49,7 +49,7 @@ FUNCTION ToCurrency (Taler: NUMERIC [Ahland.Taler];
 ----
 
 Aber woher kommt der Wechselkurs? Man könnte für solche Fälle vorsehen, dass in den Systemen gewisse Werte wie der Euro- oder Dollarkurs als Parameter zur Verfügung stehen.
-Auch für die Definition von SystemParametern verlangt INTERLIS 2.4 keinen Kontrakt mehr.
+Auch für die Definition von Systemparametern verlangt INTERLIS 2.4 keinen Kontrakt mehr.
 
 [source, interlis]
 ----

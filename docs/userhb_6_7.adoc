@@ -25,7 +25,7 @@ Schon für Ptolemäus war die Erde eine Kugel. Die Vermesser (oder die Geodäten
 
 Eine brauchbare Annäherung der Erdoberfläche ist das Ellipsoid, also jene Fläche, die entsteht, wenn sich eine Ellipse um ihre zentrale Achse dreht.
 
-.Dreht sich eine Ellipse um ihre eigene Achse, entsteht im Raum eine flachgedrückte Kugel. Mit einem solchen Ellipsoid kann die Form der Erdoberfläche angenähert werden. (Abbildungen in diesem Abschnitt und in Abschnitt 6.7.5 nach: K. Christoph Graf, Verwendung geodätischer Abbildungen bei der Geocodierung von Satelliten-Bildern. Zürich, 1988. Teilweise wurden die Illustrationen vereinfacht. Ursprüngliche Bildquellen siehe dort).
+.Dreht sich eine Ellipse um ihre eigene Achse, entsteht im Raum eine flachgedrückte Kugel. Mit einem solchen Ellipsoid kann die Form der Erdoberfläche angenähert werden. (Abbildungen in diesem Abschnitt und in xref:_dreidimensionale_koordinaten[xrefstyle=short] nach: K. Christoph Graf, Verwendung geodätischer Abbildungen bei der Geocodierung von Satelliten-Bildern. Zürich, 1988. Teilweise wurden die Illustrationen vereinfacht. Ursprüngliche Bildquellen siehe dort).
 [#fig31]
 image::userhb_fig31.svg[Das Ellipsoid dreht sich um die Nord-Süd-Achse. Im Profil weichen Meeresoberfläche und Gelände von der glatten Ellipsoidfläche ab.]
 

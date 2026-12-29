@@ -194,7 +194,7 @@ Solche Existenzbedingungen sind nicht nur im Zusammenhang mit Linien, sondern au
 Bereits bei der Bergbahn selbst wurde eine Konsistenzbedingung formuliert: Der Trasseeverlauf muss bei der Talstation beginnen und bei der Bergstation enden. Oder anders gesagt, der erste Punkt des Trasseeverlaufs (Trassee -> Segments[FIRST] -> SegmentEndPoint) muss gleich der Lage der Talstation sein, und (AND) der letzte Punkt des Trasseeverlaufs (Trassee -> Segments[LAST] -> SegmentEndPoint) muss mit der Lage der Bergstation zusammenfallen.
 
 [.small]
-Abschnitt 7.3 erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut SegmentEndPoint besprochen, das für den Endpunkt eines Liniensegments steht.
+xref:_auf_krummen_wegen_linienformen[xrefstyle=short] erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut SegmentEndPoint besprochen, das für den Endpunkt eines Liniensegments steht.
 
 [source, interlis]
 ----

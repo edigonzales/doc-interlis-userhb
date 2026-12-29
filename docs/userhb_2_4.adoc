@@ -16,7 +16,7 @@ Eine **Sicht** definiert Daten, die der Auffassung eines Nutzers entsprechen und
 Verwandte Begriffe: View, abgeleitete Daten, ....
 ****
 
-Die verlangte Sicht verbindet Betriebszeiten, Betriebentscheide und Wartezeiten mit derjenigen Bergbahn, der sie gemäss Beziehung zugeordnet sind und filtert so, dass nur der aktuelle Zustand beschrieben wird.
+Die verlangte Sicht verbindet Betriebszeiten, Betriebsentscheide und Wartezeiten mit derjenigen Bergbahn, der sie gemäss Beziehung zugeordnet sind und filtert so, dass nur der aktuelle Zustand beschrieben wird.
 
 [.keypoint]
 ****

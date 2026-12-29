@@ -114,7 +114,7 @@ MODEL Adressen AT "http://www.interlis.ch/models/ahland"
 END Adressen.
 ----
 
-<1> Bezug auf Gebäudeadressen, siehe Kapitel 2.3.4
+<1> Bezug auf Gebäudeadressen, siehe xref:_ilistaler_spezialitäten[xrefstyle=short]
 
 ==== NatTour.ili – Das Modell des Nationalen Tourismus-Verbands
 
