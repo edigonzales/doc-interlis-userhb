@@ -20,7 +20,7 @@ Im Vordergrund standen zuerst folgende Fragen:
 
 .Die verschiedenen Beteiligten und die Datenströme.
 [#fig1]
-image::userhb_fig1.png[]
+image::userhb_fig1.svg[Das Bauamt Ilistal liefert Daten an die Ilishornbahnen und an Tourismus Ilistal. Die Ilishornbahnen beliefern Tourismus Ilistal und Tourismus National.]
 
 Aber wie kommen die Daten nun vom Bearbeiter zum Nutzer? E-Mail, FTP, DXF, ASCII – schon ging’s wieder los. Der Informatiker empfahl, diese Frage mal etwas zurückzustellen und sich darum zu kümmern, wie die Daten modelliert seien. Modelliert? Wir wollen doch eine Informatiklösung und kein Holzmodell für unser schönes Ilistal. Die Frage, was ein Datenmodell ist, sprengte den Rahmen der ersten Sitzung. Nur soviel: Es soll beschreiben, wie die Daten aufgebaut sind. Welche Eigenschaften haben die verschiedenen Objekte?
 Welche Objekte stehen mit welchen anderen Objekten in Beziehung? Und das nicht einfach als Aufsatz, sondern in einer klaren, präzisen bildlichen oder formalen Sprache!

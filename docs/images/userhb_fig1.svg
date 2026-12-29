@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="293" viewBox="0 0 534 293" font-family="Arial, sans-serif" font-size="18" fill="#20364B" text-anchor="middle">
+  <title>Beteiligte und Datenströme</title>
+  <desc>Das Bauamt Ilistal liefert Daten an die Ilishornbahnen und an Tourismus Ilistal. Die Ilishornbahnen beliefern Tourismus Ilistal und Tourismus National.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#0366D6"/>
+    </marker>
+  </defs>
+  <rect x="171" y="5" width="192" height="40" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="267" y="31" font-size="18" font-weight="bold">Ilishornbahnen</text>
+  <rect x="5" y="111" width="144" height="64" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="77" y="137" font-size="18" font-weight="bold">Bauamt</text>
+  <text x="77" y="160" font-size="18">Ilistal</text>
+  <rect x="385" y="111" width="144" height="64" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="457" y="137" font-size="18" font-weight="bold">Tourismus</text>
+  <text x="457" y="160" font-size="18">National</text>
+  <rect x="185" y="221" width="164" height="64" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="267" y="247" font-size="18" font-weight="bold">Tourismus</text>
+  <text x="267" y="270" font-size="18">Ilistal</text>
+  <path d="M77 111L207 45" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M327 45L457 111" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M267 45V221" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M77 175L203 221" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+</svg>

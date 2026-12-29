@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="428" viewBox="0 0 660 428" font-family="Arial, sans-serif" font-size="18" fill="#20364B" text-anchor="middle">
+  <title>Nachlieferung der Tourismusdaten</title>
+  <desc>Die Ilishornbahnen, die Blaubergbahnen und weitere Gesellschaften liefern ihre Datenbehälter dem nationalen Tourismusverband nach. NatTourSys liest die Behälter ein und tauscht Daten mit NatTourDB aus.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#0366D6"/>
+    </marker>
+  </defs>
+  <path d="M10 17v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="53" cy="17" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="53" y="51" font-size="18" font-weight="bold">IhB</text>
+  <path d="M10 145v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="53" cy="145" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="53" y="179" font-size="18" font-weight="bold">IhB</text>
+  <path d="M53 75l-5 17 10 12 -5 22" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M53 203L161 265" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M112 17v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="155" cy="17" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="155" y="51" font-size="18" font-weight="bold">BBB</text>
+  <path d="M112 145v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="155" cy="145" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="155" y="179" font-size="18" font-weight="bold">BBB</text>
+  <path d="M155 75l-5 17 10 12 -5 22" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M155 203L193 265" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M214 17v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="257" cy="17" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M214 145v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="257" cy="145" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M257 75l-5 17 10 12 -5 22" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M257 203L219 265" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M316 17v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="359" cy="17" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M316 145v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="359" cy="145" rx="43" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M359 75l-5 17 10 12 -5 22" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M359 203L251 265" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <rect x="119" y="265" width="174" height="40" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="206" y="291" font-size="18" font-weight="bold">NatTourSys</text>
+  <path d="M206 311V346" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <path d="M129 364v48a77 12 0 0 0 154 0v-48" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <ellipse cx="206" cy="364" rx="77" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="206" y="402" font-size="18" font-weight="bold">NatTourDB</text>
+  <path d="M419 5q13 0 13 10v12q0 10 12 10 -12 0 -12 10v12q0 10 -13 10 M419 133q13 0 13 12v121q0 12 12 12 -12 0 -12 12v122q0 12 -13 12" fill="none" stroke="#275682" stroke-width="1.8"/>
+  <text x="551" y="32" font-size="18">einzelne</text>
+  <text x="551" y="55" font-size="18" font-weight="bold">Bahngesellschaften</text>
+  <text x="551" y="273" font-size="18">nationaler</text>
+  <text x="551" y="296" font-size="18" font-weight="bold">Tourismusverband</text>
+</svg>

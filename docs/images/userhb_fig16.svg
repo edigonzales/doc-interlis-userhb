@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="510" viewBox="0 0 560 510" font-family="Arial, sans-serif" font-size="18" fill="#20364B" text-anchor="middle">
+  <title>Pisten und Gasthäuser im Ilistaler Modell</title>
+  <desc>IlisTour verbindet Piste mit Pistenzustand. Gasthaus ist mit Hauseingang aus dem Modell Gebaeudeadressen verbunden.</desc>
+  <path d="M208 34v-30h200v30Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="308" y="25" font-size="18" font-weight="bold">Gebaeudeadressen</text>
+  <rect x="208" y="34" width="345" height="80" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <rect x="277" y="49" width="173" height="40" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="363.5" y="75" font-size="18" font-weight="bold">Hauseingang</text>
+  <path d="M5 194v-30h109v30Z" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="59.5" y="185" font-size="18" font-weight="bold">IlisTour</text>
+  <rect x="5" y="194" width="549" height="310" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M23 243v-30h140v30Z" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="93" y="234" font-size="15">«THEMA» Pisten</text>
+  <rect x="23" y="243" width="234" height="82" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M23 403v-30h216v30Z" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="131" y="394" font-size="15">«THEMA» Pistenzustaende</text>
+  <rect x="23" y="403" width="234" height="82" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M302 243v-30h187v30Z" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <text x="395.5" y="234" font-size="15">«THEMA» Gasthaeuser</text>
+  <rect x="302" y="243" width="234" height="82" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <path d="M363 89V139H511V282H500 M153 302V351H248V414H153V424" fill="none" stroke="white" stroke-width="8"/>
+  <path d="M363 89V139H511V282H500 M153 302V351H248V414H153V424" fill="none" stroke="#20364B" stroke-width="2"/>
+  <rect x="80" y="262" width="146" height="40" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="153" y="288" font-size="18" font-weight="bold">Piste</text>
+  <rect x="57" y="424" width="191" height="40" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="152.5" y="450" font-size="18" font-weight="bold">Pistenzustand</text>
+  <rect x="338" y="262" width="162" height="40" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="419" y="288" font-size="18" font-weight="bold">Gasthaus</text>
+</svg>

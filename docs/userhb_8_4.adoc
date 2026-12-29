@@ -6,7 +6,7 @@ In den Regionen werden die Daten in den Datenbanken der verwendeten Systeme geha
 
 .Der nationale Tourismusverband erhält von den Ilishorn-, den Blauberg- und vielen anderen Bahnen hin und wieder eine Nachlieferung der jeweiligen Tourismusdaten.
 [#fig68]
-image::userhb_fig68.png[]
+image::userhb_fig68.svg[Die Ilishornbahnen, die Blaubergbahnen und weitere Gesellschaften liefern ihre Datenbehälter dem nationalen Tourismusverband nach. NatTourSys liest die Behälter ein und tauscht Daten mit NatTourDB aus.]
 
 Damit sind nun die Daten zum Ilistaler Ponylift gleich doppelt vorhanden: Einmal bei den Ilishornbahnen, ein zweites Mal beim nationalen Tourismusverband. Das heisst jetzt natürlich nicht, dass die Kinder im Ilistal auf einer neuen Piste snöben könnten. Es wurden ja nur Daten kopiert, keine neuen Lifte gebaut!
 

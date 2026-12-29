@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="579" height="273" viewBox="0 0 579 273" font-family="Arial, sans-serif" font-size="18" fill="#20364B" text-anchor="middle">
+  <title>Zusammengefasste Klassen im Programmpaket</title>
+  <desc>Die Anwendung übernimmt Namen, LageTalstation und LageBergstation der Oberklasse Bergbahn zusammen mit Trasseeverlauf und WandererSchlittler in eine einzige Klasse IhBBergbahn.</desc>
+  <rect x="5" y="4" width="222" height="115" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <rect x="5" y="4" width="222" height="37" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="116" y="29" font-size="18" font-weight="bold">Bergbahn</text>
+  <text x="17" y="64" font-size="16" text-anchor="start" font-family="monospace">+Namen</text>
+  <text x="17" y="87" font-size="16" text-anchor="start" font-family="monospace">+LageTalstation</text>
+  <text x="17" y="110" font-size="16" text-anchor="start" font-family="monospace">+LageBergstation</text>
+  <rect x="5" y="175" width="222" height="92" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <rect x="5" y="175" width="222" height="37" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="116" y="200" font-size="18" font-weight="bold">IhBBergbahn</text>
+  <text x="17" y="235" font-size="16" text-anchor="start" font-family="monospace">+Trasseeverlauf</text>
+  <text x="17" y="258" font-size="16" text-anchor="start" font-family="monospace">+WandererSchlittler</text>
+  <path d="M116 119l-9 17h18Z" fill="white" stroke="#20364B" stroke-width="2"/>
+  <path d="M116 136V175" fill="none" stroke="#20364B" stroke-width="2"/>
+  <path d="M254 134H308V127L327 137L308 147V140H254Z" fill="#0366D6" stroke="#0366D6" stroke-width="1"/>
+  <rect x="351" y="56" width="222" height="161" rx="0" fill="white" stroke="#275682" stroke-width="1.7"/>
+  <rect x="351" y="56" width="222" height="37" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
+  <text x="462" y="81" font-size="18" font-weight="bold">IhBBergbahn</text>
+  <text x="363" y="116" font-size="16" text-anchor="start" font-family="monospace">+Namen</text>
+  <text x="363" y="139" font-size="16" text-anchor="start" font-family="monospace">+LageTalstation</text>
+  <text x="363" y="162" font-size="16" text-anchor="start" font-family="monospace">+LageBergstation</text>
+  <text x="363" y="185" font-size="16" text-anchor="start" font-family="monospace">+Trasseeverlauf</text>
+  <text x="363" y="208" font-size="16" text-anchor="start" font-family="monospace">+WandererSchlittler</text>
+</svg>
