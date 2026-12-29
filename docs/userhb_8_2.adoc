@@ -20,9 +20,9 @@ Was war denn überhaupt in dieser Datei enthalten? Man öffnete sie mit einem no
     <ili:sender>AHTOUIHB0</ili:sender>
   </ili:headersection>
   <ili:datasection>
-    <IhBBergbahnen ili:bid="xAHTOUIHB01234567">
+    <IhBBergbahnen ili:bid="AHTOUIHB01234567">
       <!-- ... -->
-      <IhBBergbahn ili:tid="xAHTOUIHB04231336">
+      <IhBBergbahn ili:tid="AHTOUIHB04231336">
         <nat:Namen>
           <nat:Bezeichnung>
             <nat:Name>Ponylift Ilisdorf</nat:Name>
@@ -62,9 +62,9 @@ Etwas kompliziert, das Ganze – aber man konnte ja das LiftSys verwenden und mu
 
 Der Informatiker erklärte, dass man mit diesen Daten auch noch in vierzig Jahren etwas anfangen können sollte. Auch dann noch, falls die Hersteller der ursprünglichen Programme bis dahin längstens Konkurs gegangen sein sollten, fünfzehn Mal eine neue Programmversion hätte installiert werden müssen, und auch wenn die Geräte bis dahin ganz anders aufgebaut wären. Die Behauptung erschien deswegen glaubhaft, weil es sogar ohne Dokumentation und rein auf dem Papier möglich (wenn auch mühselig) war, die Daten zu verstehen.
 
-Aber was ist dieser komische Text `ili:tid="xAHTOUIHB04231336"`? Er bezeichnet den Ponylift innerhalb der Transferdatei. Der Wert spielt nur für den Transfer eine Rolle: Diese Objekt-Identifikation steht überall dort, wo in der Transferdatei Bezug auf den Ponylift genommen wird. Beim Einrichten von LiftSys konnte angegeben werden, dass alle Identifikationen mit `xAHTOUIHB` beginnen sollen, ganz wie es der nationale Tourismusverband in seinem Schreiben gewünscht hatte.
+Aber was ist dieser komische Text `ili:tid="AHTOUIHB04231336"`? An dieser Identifikation erkennt man den Ponylift innerhalb der Transferdatei wieder. So steht in der Zustandsmeldung in <<_transferdaten>> bei `ili:ref` genau derselbe Wert. Damit ist klar, an welcher Bahn die Gäste acht Minuten warten müssen.
 
-Objektidentifikationen beginnen mit einem Ländercode gemäss ISO 3166 (ch für die Schweiz, fr für Frankreich, etc.) und sechs weiteren Zeichen, die von einer zuständigen, zentralen Stelle eindeutig vergeben werden. Die restlichen acht Zeichen vergibt das Computersystem automatisch.
+Wie ist LiftSys auf diese sechzehn Zeichen gekommen? Die Ilishornbahnen verwenden für ihre Objekte und Behälter ein vereinbartes Präfix von acht Zeichen. Es lautet `AHTOUIHB`. Die übrigen acht Zeichen vergibt LiftSys selbst, für den Ponylift also `04231336`.
 
 [.small]
-Anhang F des INTERLIS-Referenzhandbuchs beschreibt einen Vorschlag für den Aufbau von Objektidentifikationen.
+Anhang F des INTERLIS-Referenzhandbuchs schlägt einen solchen Aufbau für `STANDARDOID` vor. Die ersten beiden Zeichen des Präfixes stehen dabei für das Land, in unserer Geschichte also `AH` für das erfundene Ahland. Für einen Volltransfer (`FULL`) ist dieser Aufbau nicht vorgeschrieben. Die Objektidentifikationen müssen innerhalb des Transfers eindeutig sein.

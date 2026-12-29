@@ -11,8 +11,8 @@
     <ili:sender>AHTOUIHB0</ili:sender>
   </ili:headersection>
   <ili:datasection>
-    <IhBBergbahnen ili:bid="xAHTOUIHB01234567">
-      <nat:Bahngesellschaft ili:tid="Ilishornbahnen">
+    <IhBBergbahnen ili:bid="AHTOUIHB01234567">
+      <nat:Bahngesellschaft ili:tid="AHTOUIHB04231335">
         <nat:Namen>
           <nat:Bahnbezeichnung>
             <nat:Name>Ilishornbahnen</nat:Name>
@@ -21,7 +21,7 @@
           </nat:Bahnbezeichnung>
         </nat:Namen>
       </nat:Bahngesellschaft>
-      <IhBBergbahn ili:tid="xAHTOUIHB04231336">
+      <IhBBergbahn ili:tid="AHTOUIHB04231336">
         <nat:Namen>
           <nat:Bezeichnung>
             <nat:Name>Ponylift Ilisdorf</nat:Name>
@@ -48,7 +48,7 @@
           </ah:ZeitdauerInMinuten>
         </nat:Fahrzeit>
         <nat:Art>Skilift</nat:Art>
-        <nat:Betreiberin ili:ref="Ilishornbahnen"/>
+        <nat:Betreiberin ili:ref="AHTOUIHB04231335"/>
         <LageTalstationWGS>
           <geom:coord>
             <geom:c1>23.68611</geom:c1>
@@ -72,8 +72,8 @@
         <WandererSchlittler>ungeeignet</WandererSchlittler>
       </IhBBergbahn>
     </IhBBergbahnen>
-    <IhBAktuell ili:bid="IhBAktuell">
-      <Zustandsmeldung ili:tid="PonyliftMeldung">
+    <IhBAktuell ili:bid="AHTOUIHB01234568">
+      <Zustandsmeldung ili:tid="AHTOUIHB04231337">
         <Temperatur>13</Temperatur>
         <Wind>
           <Windangabe>
@@ -87,7 +87,7 @@
           </ah:ZeitdauerInMinuten>
         </Wartezeit>
         <Erfasst>2002-11-25T15:11:00</Erfasst>
-        <Bahn ili:ref="xAHTOUIHB04231336"/>
+        <Bahn ili:ref="AHTOUIHB04231336"/>
       </Zustandsmeldung>
     </IhBAktuell>
   </ili:datasection>

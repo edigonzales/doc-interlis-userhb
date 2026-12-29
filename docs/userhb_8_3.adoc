@@ -6,11 +6,18 @@ Schliesslich stellte sich heraus, dass der Ponylift doch nicht gigantisch überd
 
 Natürlich war die Zahl schnell im LiftSys geändert. Musste man nun dem nationalen Verband die gesamten Daten gleich nochmals schicken?
 
+Zum Glück hatte der Informatiker vorgesorgt. Bei der Vorführung hatte er einen Volltransfer (`FULL`) erzeugt, wie ihn <<_transferdaten>> zeigt. Für den laufenden Datenaustausch mit dem Verband hatte er dagegen eine **Erstlieferung** (`INITIAL`) eingerichtet. Auch sie umfasste alle Daten. Die Behälter und ihre Objekte erhielten dabei weltweit eindeutige Identifikationen (OIDs), die über alle Lieferungen hinweg gleich bleiben.
+
 [.keypoint]
 ****
 Dank der **inkrementellen Nachlieferung** müssen nach einer Änderung nicht alle Daten, sondern nur die Änderungen übermittelt werden. So müssen weniger Daten verschickt werden. Der Hauptnutzen liegt aber in der Dokumentation, was genau verändert wurde.
 ****
 
-Mit dem LiftSys-Programm wurde eine Nachlieferung für den nationalen Verband erzeugt. Im Gegensatz zum Volltransfer enthielt die inkrementelle Nachlieferung nicht die Daten des gesamten Ilistals, sondern nur die Daten von veränderten Objekten. Damit war sie viel kleiner und entsprechend leichter zu handhaben. In XTF 2.4 kennzeichnet `ili:kind="UPDATE"` den nachgelieferten Behälter. Für den Ponylift gibt `ili:operation="UPDATE"` an, dass sich ein bestehendes Objekt geändert hat.
+Für die **Nachlieferung** (`UPDATE`) musste LiftSys nun nur den geänderten Ponylift übermitteln. An seiner OID `AHTOUIHB04231336` erkannte der Verband, welche Bahn gemeint war. Die Fahrzeit beträgt jetzt drei Minuten.
+
+In XTF 2.4 kennzeichnet `ili:kind="UPDATE"` den nachgelieferten Behälter. Beim Ponylift gibt `ili:operation="UPDATE"` an, dass ein bestehendes Objekt geändert wird. Damit der Verband die Nachlieferung verarbeiten kann, muss bei ihm der angegebene Anfangszustand des Behälters bereits vorliegen. Er stammt aus der Erstlieferung oder einer früheren Nachlieferung.
+
+[.small]
+Die abgedruckten XML-Ausschnitte zeigen einen Volltransfer. Für eine ausführbare Erstlieferung mit Nachlieferungen müssten im Ilistaler Modell zusätzlich die OIDs für Behälter und Objekte festgelegt werden.
 
 Nun macht es nicht immer Sinn, Daten inkrementell nachzuliefern. Der nationale Tourismusverband bietet z. B. den Internet-Dienst, mit dem sich Touristen über die Abonnementspreise bei den verschiedenen Bergbahnen informieren können, nicht selbst an, sondern hat diese Aufgabe an eine Partnerfirma delegiert. Diese erhält dafür periodisch eine vollständige Kopie der Daten im INTERLIS 2-Format. Diese Daten werden durch ein Serverprogramm geladen, das die konkreten Anfragen beantwortet. Eine inkrementelle Nachlieferung würde nur die Anforderungen an dieses Serverprogramm steigern, ohne dass der Nutzen ersichtlich wäre.

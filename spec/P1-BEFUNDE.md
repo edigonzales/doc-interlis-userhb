@@ -99,7 +99,7 @@ Die [beiden Strukturen](../docs/userhb_6_12.adoc#L96) und die [FORMAT-Grenzen](.
 
 ## 14 · Identifikationen und Nachlieferung
 
-- **14a – Präzisierung offen.** [8.2](../docs/userhb_8_2.adoc#L72) beschreibt das Präfixverfahren als allgemein gültig. Als Beispiel für STANDARDOID kennzeichnen. §3.8.9 kennt auch UUIDOID.
-- **14b – Vom OID-Entscheid abhängig.** `xAHTOUIHB04231336` hat 17 Zeichen. Im FULL-Beispiel ist die Transfer-ID zulässig. Für STANDARDOID mit 16 Zeichen das führende x bei Objekt und Behälter sowie allen Referenzen konsistent behandeln (§4.3, Anhang F).
-- **14c – Fachlich offen.** [8.3](../docs/userhb_8_3.adoc#L14) erläutert UPDATE. [8.4](../docs/userhb_8_4.adoc#L22) unterscheidet FULL und INITIAL. Im Modell fehlen stabile OID-Definitionen (§§3.5.2–3 und 4.2). Für eine ausführbare Nachlieferung die betroffenen Themen und externen Bezüge prüfen, etwa `BASKET OID AS INTERLIS.STANDARDOID;` und `OID AS INTERLIS.STANDARDOID;` festlegen und INITIAL sowie UPDATE mit denselben IDs testen. Das wäre eine Modellerweiterung.
+- **14a – R5.5 umgesetzt.** [8.2](../docs/userhb_8_2.adoc#L65) erklärt das Präfixverfahren aus Anhang F als Beispiel. §3.8.9 kennt auch UUIDOID.
+- **14b – R5.5 umgesetzt.** In [4.3](../docs/userhb_4_3.adoc#L26), [8.2](../docs/userhb_8_2.adoc#L23) und im [Testdatensatz](../examples/xtf24/ilistal-ponylift.xtf#L14) verwenden die Ilishornbahnen 16 Zeichen für Objekt- und Behälteridentifikationen. Der Transfer bleibt FULL.
+- **14c – Redaktionell geklärt, Technik offen.** [8.3](../docs/userhb_8_3.adoc#L9) unterscheidet die Vorführung (FULL) vom Austausch mit dem Verband (INITIAL und UPDATE). [8.4](../docs/userhb_8_4.adoc#L18) erläutert die Eindeutigkeit. Die ausführbare Lieferfolge erfordert eine eigene Modellerweiterung mit stabilen OIDs, Prüfung der externen Bezüge und passenden Zuständen (§§3.5.2–3, 4.2–3). Für das XTF-Labor zurückgestellt.
 - **14d – Erledigt.** [Verweis in 8.2](../docs/userhb_8_2.adoc#L75) von Anhang D (Zeichentabelle) auf Anhang F (Erweiterungsvorschlag zum OID-Aufbau) geändert und „Objektidentifikationen“ berichtigt.

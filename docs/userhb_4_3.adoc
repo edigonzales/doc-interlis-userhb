@@ -23,9 +23,9 @@ image::userhb_fig11.svg[Die sechs Bahnen am Ilishorn. Der Ponylift aus dem folge
     <ili:sender>AHTOUIHB0</ili:sender>
   </ili:headersection>
   <ili:datasection>
-    <IhBBergbahnen ili:bid="xAHTOUIHB01234567">
+    <IhBBergbahnen ili:bid="AHTOUIHB01234567">
       <!-- ... -->
-      <IhBBergbahn ili:tid="xAHTOUIHB04231336">
+      <IhBBergbahn ili:tid="AHTOUIHB04231336">
         <nat:Namen> <2>
           <nat:Bezeichnung>
             <nat:Name>Ponylift Ilisdorf</nat:Name>
@@ -69,8 +69,8 @@ image::userhb_fig11.svg[Die sechs Bahnen am Ilishorn. Der Ponylift aus dem folge
       </IhBBergbahn>
     </IhBBergbahnen>
     <!-- ... -->
-    <IhBAktuell ili:bid="IhBAktuell">
-      <Zustandsmeldung ili:tid="PonyliftMeldung"> <9>
+    <IhBAktuell ili:bid="AHTOUIHB01234568">
+      <Zustandsmeldung ili:tid="AHTOUIHB04231337"> <9>
         <Temperatur>13</Temperatur>
         <Wind>
           <Windangabe>
@@ -84,7 +84,7 @@ image::userhb_fig11.svg[Die sechs Bahnen am Ilishorn. Der Ponylift aus dem folge
           </ah:ZeitdauerInMinuten>
         </Wartezeit>
         <Erfasst>2002-11-25T15:11:00</Erfasst>
-        <Bahn ili:ref="xAHTOUIHB04231336"/>
+        <Bahn ili:ref="AHTOUIHB04231336"/>
       </Zustandsmeldung>
     </IhBAktuell>
   </ili:datasection>
