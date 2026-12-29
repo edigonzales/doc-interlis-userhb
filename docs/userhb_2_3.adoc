@@ -91,7 +91,7 @@ Zusätzlich möchten die Ilistaler auch Pisten und Gasthäuser beschreiben. Sie 
 [#fig16]
 image::userhb_fig16.svg[IlisTour verbindet Piste mit Pistenzustand. Gasthaus ist mit Hauseingang aus dem Modell Gebaeudeadressen verbunden.]
 
-Besonders bei den Gasthäusern stellen sich wieder Fragen. Wie soll z. B. der Schnellimbiss INTERLUNCH bildlich dargestellt werden? Man weiss zwar, dass er an der Dorfstrasse 27 liegt. Aber damit kann man kein Symbol auf dem Plan platzieren! Die Lösung liegt in der Nutzung der Gebäudeadressen. Dort gibt es eine Klasse Hauseingang, die auch ein Lageattribut (in Landeskoordinaten) aufweist. In der Klasse Gasthaus wird darum gar keine Adresse geführt, sondern eine Beziehung zum Hauseingang definiert. Konkret wird das Objekt, welches dem Hotel Sonne entspricht, mit dem Hauseingang-Objekt verbunden, das die Dorfstrasse 27 beschreibt.
+Besonders bei den Gasthäusern stellen sich wieder Fragen. Wie soll z. B. der Schnellimbiss INTERLUNCH bildlich dargestellt werden? Man weiss zwar, dass er an der Dorfstrasse 27 liegt. Aber damit kann man kein Symbol auf dem Plan platzieren! Die Lösung liegt in der Nutzung der Gebäudeadressen. Dort gibt es eine Klasse Hauseingang, die auch ein Lageattribut (in Landeskoordinaten) aufweist. In der Klasse Gasthaus wird darum gar keine Adresse geführt, sondern eine Beziehung zum Hauseingang definiert. Konkret wird das Objekt, welches dem Schnellimbiss INTERLUNCH entspricht, mit dem Hauseingang-Objekt verbunden, das die Dorfstrasse 27 beschreibt.
 
 ==== Wie implementieren die Ilistaler ihre Spezialitäten?
 
