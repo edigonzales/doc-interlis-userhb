@@ -2,7 +2,7 @@
   <title>Abhängigkeiten der Tourismusmodelle</title>
   <desc>IlisTour verwendet NatTour, die nationalen Grundlagen von Ahland und die allgemeinen Grundlagen. NatTour verwendet alle vier Grundlagen. Amtliche Vermessung und Gebäudeadressen verwenden die nationalen und die allgemeinen Grundlagen. Ahland verwendet die allgemeinen Grundlagen.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
       <path d="M0 0L10 5L0 10Z" fill="#20364B"/>
     </marker>
   </defs>

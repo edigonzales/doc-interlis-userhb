@@ -2,7 +2,7 @@
   <title>Lineare Höheninterpolation auf dem Kreisbogen</title>
   <desc>A liegt auf 0 m, B auf 50 m, C auf 20 m und D auf 100 m. Nach einem Viertel, der Hälfte und drei Vierteln des Weges von C nach D beträgt die Höhe 40, 60 und 80 m.</desc>
   <!-- C–D im Grundriss: Viertelkreis in Schrägansicht. Winkel t · 90°, Höhe 20 + 80 · t Meter, 1,38 px pro Meter. -->
-  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
   <path d="M8 349L148 139H711L571 349Z" stroke="#275682" stroke-width="1.5" fill="#F3F8FF"/>
   <path d="M8 349H571L711 139" stroke="#20364B" stroke-width="3.5" fill="none"/>
   <path d="M104 289Q148 251 215 249H337A165 88 0 0 0 502 161" stroke="#275682" stroke-width="2" fill="none"/>

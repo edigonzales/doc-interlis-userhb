@@ -159,20 +159,24 @@ ifdef::backend-html5[]
 ++++
 endif::[]
 
+ifdef::backend-pdf[]
+<<<
+endif::[]
+
 .{figure-caption} {counter:figure-number}. Die Schwerehöhe kann bis zu einigen Metern von der Ellipsoidhöhe abweichen. Gezeigt sind die Abweichungen zum jeweils üblichen Ellipsoid der Schweiz, von Frankreich und dem ehemaligen West-Deutschland.
 [#fig36.figure]
 --
 [.karte]
 Schweiz +
-image:userhb_fig36_ch.png[Isolinien der Höhenabweichung in der Schweiz,460]
+image:userhb_fig36_ch.png[Isolinien der Höhenabweichung in der Schweiz,460,pdfwidth=310pt]
 
 [.karte]
 Frankreich +
-image:userhb_fig36_fr.png[Isolinien der Höhenabweichung in Frankreich,480]
+image:userhb_fig36_fr.png[Isolinien der Höhenabweichung in Frankreich,480,pdfwidth=217pt]
 
 [.karte]
 Ehemaliges Westdeutschland +
-image:userhb_fig36_de.png[Isolinien der Höhenabweichung im ehemaligen Westdeutschland,350]
+image:userhb_fig36_de.png[Isolinien der Höhenabweichung im ehemaligen Westdeutschland,350,pdfwidth=159pt]
 --
 
 Die Umrechnung zwischen Schwerehöhen und Ellipsoidhöhen kann vor allem dort ein Problem sein, wo der Bereich der zulässigen Koordinaten ein Gebiet abdeckt, dessen Schwerefeld nicht mehr homogen ist. Zum Glück sind diese Fragen bei der Modellierung nur von geringer Bedeutung. Einen kleinen Gedanken sind sie aber dennoch wert.

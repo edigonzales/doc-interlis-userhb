@@ -2,7 +2,7 @@
   <title>Vier Kreisbögen mit gleichem Radius</title>
   <desc>Zwei Kreise mit Radius r schneiden sich in A und B. Der Hilfspunkt H wählt jeweils den kurzen oder langen Bogen eines der beiden Kreise aus.</desc>
   <!-- Pro Gruppe zwei Kreise mit Radius 94. Mittelpunkte (±63, 0), Schnittpunkte (0, ±√(94² − 63²)), alles um −0,22 rad gedreht. -->
-  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
   <g transform="translate(181 136)">
   <circle cx="-61.48" cy="13.75" r="94" fill="none" stroke="#59748A" stroke-width="1.5" stroke-dasharray="5 4"/>
   <circle cx="-61.48" cy="13.75" r="3.6" fill="#20364B" stroke="none" stroke-width="1.6"/>

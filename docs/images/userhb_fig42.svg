@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="302" viewBox="0 0 720 302" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
   <title>SURFACE und AREA</title>
   <desc>Links überlappen sich zwei Flächen mit einer Enklave in der oberen Fläche. Rechts sind elf Gebiete überschneidungsfrei abgegrenzt. Die schwarze Restfläche umfasst auch die Enklave.</desc>
-  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
   <text x="172" y="24" font-size="19" font-weight="bold">SURFACE</text>
   <text x="543" y="24" font-size="19" font-weight="bold">AREA</text>
   <path d="M20 101Q19 67 99 73C192 78 236 32 299 62Q314 72 325 147Q286 126 222 143Q84 157 32 181Z" stroke="#275682" stroke-width="1.7" fill="#DCEEFF"/>

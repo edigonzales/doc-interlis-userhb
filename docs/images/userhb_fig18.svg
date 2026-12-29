@@ -2,7 +2,7 @@
   <title>Vom Erfassen der Daten zum Austausch über INTERLIS</title>
   <desc>Aus der Realität entsteht ein gemeinsames Datenmodell. Es konfiguriert beide Programmpakete und bestimmt über die INTERLIS-Formatregeln das XML-Austauschformat. A erfasst und exportiert die Daten, B importiert sie.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
       <path d="M0 0L10 5L0 10Z" fill="#0366D6"/>
     </marker>
   </defs>

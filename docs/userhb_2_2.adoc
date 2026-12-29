@@ -117,9 +117,9 @@ Ein mit Typ verwandter Begriff ist Wertebereich.
 --
 [cols="2,3",options="header"]
 |===
-|Attribut der Bahn&shy;gesell&shy;schaft |Typ und Eigenschaften
+|Attribut der Bahn&#173;gesell&#173;schaft |Typ und Eigenschaften
 |Name |Text mit höchstens 100 Zeichen
-|Kurz&shy;bezeich&shy;nung |Text mit höchstens 10 Zeichen
+|Kurz&#173;bezeich&#173;nung |Text mit höchstens 10 Zeichen
 |===
 --
 
@@ -148,10 +148,10 @@ Anders als eine Billettart oder eine Bergbahngesellschaft ist die Talstation ein
 |===
 |Attribut der Bergbahn |Typ und Eigenschaften
 |Name |Text mit höchstens 100 Zeichen
-|Lage der Tal&shy;station |Punkt +
-Koordinaten&shy;system: Ahländer Landes&shy;koordinaten
-|Lage der Berg&shy;station |Punkt +
-Koordinaten&shy;system: Ahländer Landes&shy;koordinaten
+|Lage der Tal&#173;station |Punkt +
+Koordinaten&#173;system: Ahländer Landes&#173;koordinaten
+|Lage der Berg&#173;station |Punkt +
+Koordinaten&#173;system: Ahländer Landes&#173;koordinaten
 |===
 --
 
@@ -164,8 +164,8 @@ Für jede Eigenschaft wird somit ein passender Attributtyp festgelegt. Im Fall e
 |===
 |Attribut der Skipiste |Typ und Eigenschaften
 |Verlauf |Gerichtete Linie +
-Koordinaten&shy;system: Ahländer Landes&shy;koordinaten
-|Schwierig&shy;keits&shy;grad |Aufzählung +
+Koordinaten&#173;system: Ahländer Landes&#173;koordinaten
+|Schwierig&#173;keits&#173;grad |Aufzählung +
 Mögliche Werte: blau, rot, schwarz
 |===
 --

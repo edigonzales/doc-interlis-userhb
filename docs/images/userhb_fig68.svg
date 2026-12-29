@@ -2,8 +2,11 @@
   <title>Nachlieferung der Tourismusdaten</title>
   <desc>Die Ilishornbahnen, die Blaubergbahnen und weitere Gesellschaften liefern ihre Datenbehälter dem nationalen Tourismusverband nach. NatTourSys liest die Behälter ein und tauscht Daten mit NatTourDB aus.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
       <path d="M0 0L10 5L0 10Z" fill="#0366D6"/>
+    </marker>
+    <marker id="reverse" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M10 0L0 5L10 10Z" fill="#0366D6"/>
     </marker>
   </defs>
   <path d="M10 17v40a43 12 0 0 0 86 0v-40" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
@@ -36,7 +39,7 @@
   <path d="M359 203L251 265" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)"/>
   <rect x="119" y="265" width="174" height="40" rx="3" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
   <text x="206" y="291" font-size="18" font-weight="bold">NatTourSys</text>
-  <path d="M206 311V346" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <path d="M206 311V346" fill="none" stroke="#0366D6" stroke-width="2.3" marker-end="url(#arrow)" marker-start="url(#reverse)"/>
   <path d="M129 364v48a77 12 0 0 0 154 0v-48" fill="#F3F8FF" stroke="#275682" stroke-width="1.7"/>
   <ellipse cx="206" cy="364" rx="77" ry="12" fill="white" stroke="#275682" stroke-width="1.7"/>
   <text x="206" y="402" font-size="18" font-weight="bold">NatTourDB</text>
