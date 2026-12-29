@@ -190,7 +190,7 @@ Zu den Ilishornbahnen gehören folgende Bergbahnen:
 
 .Die Ilishornbahnen betreiben mehrere Bahnen.
 [#fig11]
-image::userhb_fig11.png[]
+image::userhb_fig11.svg[Die Standseilbahn führt von Ilisdorf zum Ilishorn. Gondelbahn und Sessellift führen von Ilisbad und Ilistäli zur Ilisegg. Der Skilift verbindet die Ilisegg mit dem Ilishorn. Ilisdorf und Ilisbad haben je einen Ponylift.]
 
 Die Ilishornbahnen bieten dafür folgende Billettarten an:
 

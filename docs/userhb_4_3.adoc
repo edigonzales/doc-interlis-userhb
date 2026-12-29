@@ -6,7 +6,7 @@ Drei Punkte (...) zeigen die Auslassungen an; die Kästchen rechts sind lediglic
 
 .Die Bergbahnen auf das Ilishorn sind ein Teil der Daten, die in einer Transferdatei enthalten sind (Wiederholung von xref:fig11[xrefstyle=short]). Die nachfolgende Datei enthält einige Daten für den Ponylift Ilisdorf.
 [#fig22]
-image::userhb_fig22.png[]
+image::userhb_fig11.svg[Die sechs Bahnen am Ilishorn. Der Ponylift aus dem folgenden Transferbeispiel liegt links unten bei Ilisdorf neben der Standseilbahn. Der zweite Ponylift liegt bei Ilisbad.]
 
 [source, xml]
 ----

@@ -94,6 +94,8 @@ gezeichnet, damit der in der Legende erwähnte Knick erhalten bleibt.
 Die Positionen der Klassen entsprechen Abb. 5.
 
 Abb. 7–10 sind AsciiDoc-Tabellen in `docs/userhb_2_2.adoc`.
+Abb. 11 und 22 verwenden gemeinsam `docs/images/userhb_fig11.svg`. Die
+Bildlegenden und Alternativtexte stehen beim jeweiligen Verweis im Kapitel.
 
 Für alle übrigen SVGs ist die Datei in `docs/images/` selbst die Quelle.
 Bei den Beziehungsdiagrammen sind die Positionen der Rollen, Kardinalitäten
