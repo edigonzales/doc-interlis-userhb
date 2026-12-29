@@ -1,10 +1,31 @@
 [preface]
 == Modellieren raumbezogener Daten
 
-Eine Einführung unter Berücksichtigung von UML und INTERLIS (auf INTERLIS 2.4 angepasste und ergänzte Ausgabe)
+Eine Einführung unter Berücksichtigung von UML und INTERLIS
 
-_Herausgeber:_ Koordination, Geo-Information und Services (KOGIS) c/o swisstopo, Bundesamt für Landestopografie Seftigenstrasse 264, CH – 3084 Wabern, www.kogis.ch
+**Überarbeitete Ausgabe für INTERLIS 2.4 – Entwurf**
 
-_Autoren:_ Joseph Dorfschmid · do@adasys.ch Sascha Brawer · sb@adasys.ch, Adasys AG, Dörflistrasse 67, CH – 8050 Zürich www.adasys.ch
+Diese Ausgabe basiert auf dem Benutzerhandbuch für INTERLIS 2.3. Sie übernimmt die Geschichte der Ilistaler, den Aufbau des Handbuchs und die Beispiele der Originalausgabe. Die Modellbeschreibungen und Transferbeispiele wurden für INTERLIS 2.4 überarbeitet, die Abbildungen weitgehend neu erstellt und die Texte redaktionell bereinigt.
 
-_Dank:_ Die Autoren danken allen, die mit Anregungen, Kritik und präziser Lektüre zu diesem Papier beigetragen haben.
+[discrete]
+=== Originalausgabe
+
+**Autoren** +
+Joseph Dorfschmid und Sascha Brawer, Adasys AG
+
+**Herausgeberin** +
+Koordination, Geo-Information und Services (KOGIS), Bundesamt für Landestopografie swisstopo
+
+https://www.interlis.ch/download/interlis2/ili23_handbuch_final_d.pdf[Originalausgabe für INTERLIS 2.3 (PDF)]
+
+[discrete]
+=== Bearbeitung für INTERLIS 2.4
+
+Stefan Ziegler
+
+Diese Ausgabe befindet sich in Bearbeitung. Massgebend für die Sprachdefinition ist das https://www.interlis.ch/dokumentation/interlis-2[INTERLIS-2.4-Referenzhandbuch].
+
+[discrete]
+=== Dank
+
+Die Autoren danken allen, die mit Anregungen, Kritik und präziser Lektüre zu diesem Papier beigetragen haben.
