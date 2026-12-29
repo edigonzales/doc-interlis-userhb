@@ -40,8 +40,6 @@ END Zustandsmeldung;
 
 Genau dann wenn die Windrichtung definiert ist, muss die Windgeschwindigkeit grösser Null sein. Ist die Windrichtung nicht definiert, muss die Geschwindigkeit Null sein. Es wird also gefordert, die «Definiertheit» der Windrichtung solle gleich (==) der «Positivheit» der Windgeschwindigkeit sein.
 
-web-component::interlis-wind[]
-
 Häufig sind aber Konsistenzbedingungen vermeidbar, wenn das Modell anders aufgebaut wird. Packt man die Windangaben in eine Struktur und sagt, dass diese Struktur als Ganzes fakultativ ist, braucht es keine Konsistenzbedingung. Bei Windstille fehlt das Strukturelement.
 Windet es, sind zwingend Windrichtung und Windgeschwindigkeit vorhanden.
 
@@ -60,7 +58,7 @@ CLASS Zustandsmeldung =
 END Zustandsmeldung;
 ----
 
-[TIP]
+[NOTE]
 ====
 Bei Konsistenzbedingungen – insbesondere wenn sie kompliziert sind – besteht immer der Verdacht, dass das optimale Modell noch nicht gefunden wurde. Andererseits macht es auch keinen Sinn, ein an sich einfaches Modell künstlich kompliziert zu machen, nur um eine Konsistenzbedingung zu vermeiden.
 ====
@@ -119,7 +117,7 @@ Es braucht also nicht für jede Objektklasse eine Eindeutigkeitsbedingung, nur d
 
 Will man jedoch eine system-externe Identifikation, die zum Beispiel für Menschen verständlich ist, braucht es ein Attribut oder eine Kombination von Attributen, deren Werte über alle Objekte eindeutig sind. Häufig werden dafür künstliche Attribute geschaffen (Versicherungsnummer, Kundennummer, Artikelnummer, usw.)
 
-[TIP]
+[NOTE]
 ====
 Künstliche Identifikatoren sind wo immer möglich zu vermeiden. Wo sie dennoch nötig sind, ist darauf zu achten, dass sie nicht Inhalte anderer Attribute in redundanter Form enthalten.
 ====
@@ -195,6 +193,7 @@ Solche Existenzbedingungen sind nicht nur im Zusammenhang mit Linien, sondern au
 
 Bereits bei der Bergbahn selbst wurde eine Konsistenzbedingung formuliert: Der Trasseeverlauf muss bei der Talstation beginnen und bei der Bergstation enden. Oder anders gesagt, der erste Punkt des Trasseeverlaufs (Trassee -> Segments[FIRST] -> SegmentEndPoint) muss gleich der Lage der Talstation sein, und (AND) der letzte Punkt des Trasseeverlaufs (Trassee -> Segments[LAST] -> SegmentEndPoint) muss mit der Lage der Bergstation zusammenfallen.
 
+[.small]
 Abschnitt 7.3 erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut SegmentEndPoint besprochen, das für den Endpunkt eines Liniensegments steht.
 
 [source, interlis]

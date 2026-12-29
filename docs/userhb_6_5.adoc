@@ -2,9 +2,12 @@
 
 Als aktuelle Betriebsdaten werden auch aktuelle Wetterdaten wie Temperatur sowie Richtung und Stärke des Windes gemeldet. Bei Windstille macht die Angabe der Windrichtung keinen Sinn. Die anderen Angaben sollen immer gemacht werden.
 
-Die Tatsache, dass ein Attribut undefiniert sein kann, bzw. dass es immer definiert sein muss, ist Teil des Modells.
+[.keypoint]
+****
+Die Tatsache, dass ein Attribut **undefiniert** sein kann, bzw. dass es immer definiert sein muss, ist Teil des Modells.
+****
 
-[TIP]
+[NOTE]
 ====
 Undefiniert ist nicht einfach 0 oder sonst irgendein etwas besonderer Wert. Es ist ein eigenständiger Wert, der genau die Tatsache der Undefiniertheit wiedergibt.
 ====

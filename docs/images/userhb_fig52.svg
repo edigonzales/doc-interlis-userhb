@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352" width="480" height="352" font-family="Arial,sans-serif" font-size="16" fill="#20364b">
+<title>Verkauf als Beziehungsklasse der dreistelligen Assoziation</title>
+<g fill="white" stroke="#38566e" stroke-width="1.6">
+<path d="M240 153l21 21-21 21-21-21Z M219 174H153 M261 174H358 M240 195V270"/>
+<path d="M240 153V97" stroke-dasharray="6 4"/>
+<path d="M161 10H319V97H161Z M10 157H153V221H10Z M358 157H470V244H358Z M166 270H314V334H166Z"/>
+<path fill="#e9f3ff" d="M161 10H319V43H161Z M10 157H153V190H10Z M358 157H470V190H358Z M166 270H314V303H166Z"/>
+</g>
+<g font-weight="bold" text-anchor="middle">
+<text x="240" y="32">Verkauf</text><text x="81" y="179">Verkaufsstelle</text><text x="414" y="179">Saison</text><text x="240" y="292">Billettart</text>
+</g>
+<g font-family="monospace"><text x="172" y="65">+Anzahl</text><text x="172" y="86">+Betrag</text><text x="20" y="211">+Name</text><text x="368" y="211">+Anfang</text><text x="368" y="233">+Ende</text><text x="177" y="325">+Preis</text></g>
+<g font-size="24" fill="#0366d6"><text x="160" y="169">*</text><text x="341" y="169">*</text><text x="249" y="268">*</text></g>
+</svg>

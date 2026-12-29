@@ -14,9 +14,19 @@ image::userhb_fig48.png[]
 
 Es ist durchaus normal, dass Rollennamen gewählt werden, die sich nicht von den Klassennamen unterscheiden. In der Beziehung Bergbahn – Tarifbereich macht es z.B. wenig Sinn, weitere Namen einzuführen. Allerdings ist der Bedarf nach zusätzlichen Namen ganz offensichtlich gegeben, wenn eine Beziehung zwischen Objekten der gleichen Klasse besteht. So möchte man auch darstellen können, dass eine Bahngesellschaft andere Bahngesellschaften als Tochtergesellschaften besitzt.
 
-.Eine Bahngesellschaft kann einerseits Mutter, andererseits auch Tochter einer anderen Bahngesellschaft sein. In solchen Fällen eignet sich der Klassenname nicht als Rollen- name. Das Beispiel ist links in der graphischen Schreibweise von UML, rechts in der textuellen von INTERLIS wiedergegeben.
-[#fig49]
-image::userhb_fig49.png[]
+.{figure-caption} {counter:figure-number}. Eine Bahngesellschaft kann einerseits Mutter, andererseits auch Tochter einer anderen Bahngesellschaft sein. In solchen Fällen eignet sich der Klassenname nicht als Rollenname. Das Beispiel ist in der graphischen Schreibweise von UML und in der textuellen von INTERLIS wiedergegeben.
+[#fig49.figure]
+--
+image::userhb_fig49.png[Eine Bahngesellschaft hat beliebig viele Töchter und höchstens eine Mutter.]
+
+[source,interlis]
+----
+ASSOCIATION =
+  Tochter -- {*} Bahngesellschaft;
+  Mutter -- {0..1} Bahngesellschaft;
+END;
+----
+--
 
 ==== Stärke einer Beziehung
 
@@ -74,9 +84,23 @@ image::userhb_fig51.png[]
 
 Um einen besseren Überblick über die Billettverkäufe zu erhalten, möchte der nationale Verband in Zukunft noch festhalten, welche Verkaufsstelle von welcher Billettart in welcher Saison wie viele Exemplare verkauft hat.
 
-.Der Verkauf wird pro Verkaufsstelle, Billettart und Saison erfasst. Es handelt sich um eine mehrgliedrige Beziehung zwischen drei gleichberechtigten Partnern (den Klassen Verkaufsstelle, Billettart und Saison). Dagegen ist «Verkauf» eine Beziehungsklasse, welche Eigenschaften der Beziehung (zum Beispiel die Anzahl verkaufter Billette sowie den umgesetzten Betrag) festhält.
-[#fig52]
-image::userhb_fig52.png[]
+.{figure-caption} {counter:figure-number}. Der Verkauf wird pro Verkaufsstelle, Billettart und Saison erfasst. Es handelt sich um eine mehrgliedrige Beziehung zwischen drei gleichberechtigten Partnern (den Klassen Verkaufsstelle, Billettart und Saison). Dagegen ist «Verkauf» eine Beziehungsklasse, welche Eigenschaften der Beziehung (zum Beispiel die Anzahl verkaufter Billette sowie den umgesetzten Betrag) festhält.
+[#fig52.figure]
+--
+image::userhb_fig52.svg[Verkauf verbindet Verkaufsstelle und Billettart und Saison mit je beliebig vielen Zuordnungen.]
+
+[source,interlis]
+----
+ASSOCIATION Verkauf =
+  Verkaufsstelle -- {*} Verkaufsstelle;
+  Saison -- {*} Saison;
+  Billettart -- {*} Billettart;
+ATTRIBUTE
+  Anzahl: 1 .. 999999 [Units.CountedObjects];
+  Betrag: 0.00 .. 9999999.99 [Ahland.Taler];
+END Verkauf;
+----
+--
 
 Verkaufsstelle, Billettart und Saison stehen damit in einer gleichberechtigten Beziehung, auf der zudem noch die Anzahl der verkauften Billette und der umgesetzte Betrag als Attribut festgehalten sind. Diese Beziehung verbindet also nicht mehr zwei, sondern drei Klassen.
 
@@ -110,7 +134,7 @@ image::userhb_fig55.png[]
 Ähnliche Überlegungen gelten für die Beziehung zwischen Bergbahn und Masten: Mit der Ordnung der Beziehung könnte man die Reihenfolge von Tal- zu Bergstation ausdrücken.
 Konzeptuell ist es aber besser, beim Mast ein Lageattribut zu führen und die Reihenfolge dann aus dieser Lage und dem Trasseeverlauf abzuleiten.
 
-[TIP]
+[NOTE]
 ====
 Bevor eine Beziehung als geordnet deklariert wird, sollte genau überlegt werden, ob die Ordnung nicht aus Attributen der beteiligten Klassen oder der Beziehung abgeleitet werden kann.
 ====
@@ -156,14 +180,14 @@ image::userhb_fig60.png[]
 Wenn der Magen knurrt, wählt man lieber eine Skipiste, an der ein Gasthaus liegt.
 Deswegen müssen aber Pisten und Gasthäuser nicht miteinander in einer ständigen, ausdrücklichen Beziehung stehen. Es genügt zu wissen, dass das Gasthaus in der Nähe der Piste steht. Eine Aussage, die auf Grund von Lage des Gasthauses und Verlauf der Piste (je in Landeskoordinaten) herleitbar ist.
 
-[TIP]
+[NOTE]
 ====
 Nicht alles, was im Rahmen von Auswertungen zusammengehört, muss über Beziehungen verbunden sein. Gerade bei räumlichen Daten bilden die Koordinaten ein ideales Mittel, um Zusammenhänge bei Bedarf herzustellen.
 ====
 
 Es macht auch keinen Sinn, sämtliche ableitbaren Beziehungen ins konzeptuelle Modell aufzunehmen. Darum fehlt die ableitbare Beziehung zwischen Gasthäusern und Pisten im konzeptuellen Modell.
 
-[TIP]
+[NOTE]
 ====
 Im konzeptuellen Modell sollen nur diejenigen impliziten Beziehungen beschrieben werden, die von konzeptueller Bedeutung sind. Darüber hinaus können die Programme natürlich weitere Beziehungen herstellen, indem sie die Attribute der Objekte geschickt (nicht zuletzt gemäss ihrer Lage) miteinander vergleichen.
 ====

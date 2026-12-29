@@ -61,34 +61,33 @@ Unter [spec/](spec/README.md) stehen die [14 Befunde](spec/P1-BEFUNDE.md),
 die [Forumsdiskussionen und Entwürfe](spec/P1-FORUM.md) und der separate
 [Compilervergleich](spec/tests/README.md). Biblios publiziert nur das Handbuch unter `docs/`.
 
-## P3 · Im Browser ausprobieren
+## Statisches Handbuch und Vorschau
 
-In Kapitel 2.2 lassen sich die Verbindungen zwischen Bergbahnen und Gesellschaften
-ändern. Kapitel 4.2 zeigt die zugehörigen Rollen im Modell. In Kapitel 5.2
-passt sich das Klassendiagramm der gewählten Namenslänge an. In Kapitel 6.14
-lassen sich die beiden Aussagen der Windbedingung einzeln nachvollziehen.
-Die Versuche in 2.2 und 6.14 funktionieren auch ohne WASM. Der Buchtext bleibt
-ohne JavaScript lesbar.
+Das Handbuch enthält keine eingebetteten Übungen. Die fünf Übungen im separaten
+INTERLIS Lab lassen sich über `../learn_interlis_guru/scripts/serve.sh 8092` starten.
+Der [P3-Bericht](spec/P3-PILOTKAPITEL.md) beschreibt die frühere Einbettung.
 
-Für die Vorschau mit benachbarten Checkouts und Java 25 einmal die Abhängigkeiten
-vorbereiten. Nach Änderungen am Lab oder Dienst den dritten Befehl wiederholen.
+Für die [lokale HTML-Vorschau](http://localhost:8091/userhb/ili24/) die
+Vorbereitung in `../docs_interlis_guru/README.md` beachten. Nach der Vorbereitung
+genügt folgender Aufruf mit Java 25.
 
 ```sh
-(cd ../interlis-web && npm ci --prefix interlis-wasm-teavm && ./gradlew "-PnodeExecutable=$(command -v node)" prepareBrowserHarness)
-(cd ../interlis-lab-web-component && npm ci)
-(cd ../docs_interlis_guru && ./scripts/prepare-local.sh)
-(cd ../docs_interlis_guru && java -Dthoth.work.dir=.thoth/cache-local -jar ../thoth/thoth-biblios/build/libs/*-all.jar serve --config biblios.local.yml --use-local-working-tree --port 8091)
+cd ../docs_interlis_guru
+java -Dthoth.work.dir=.thoth/cache-local -jar ../thoth/thoth-biblios/build/libs/*-all.jar serve --config biblios.local.yml --use-local-working-tree --port 8091
 ```
 
-[Handbuch 2.4](http://localhost:8091/userhb/ili24/) ·
-[P3 und Prüfstand](spec/P3-PILOTKAPITEL.md)
+## Abbildungen pflegen
 
-Die fünf Editorübungen liegen separat in learn_interlis_guru. Mit
-`../learn_interlis_guru/scripts/serve.sh 8092` starten.
+Abb. 5 verwendet PlantUML 1.2025.4 mit Smetana. Die erzeugte SVG-Datei mit
+der Quelle versionieren. Zur Anzeige genügt Biblios.
 
-Die versionierten Dateien unter `docs/labs/*/lab.json` enthalten den
-ausführbaren Quelltext einschliesslich der Abhängigkeiten. Erzeugung mit
-`python3 scripts/prepare-labs.py "$STANDARD_MODELS24"`, Prüfung mit
-`python3 scripts/prepare-labs.py "$STANDARD_MODELS24" --check`. Die
-Standardmodelle müssen den Prüfsummen im Workflow entsprechen. Bei Änderungen
-an NatTour, Ahland oder Bahnen.ili die Dateien neu erzeugen und mitcommitten.
+```sh
+java -Djava.awt.headless=true -jar "$PLANTUML_JAR" -tsvg -nometadata -pipe <figures/5.puml >docs/images/userhb_fig5.svg
+```
+
+Abb. 7 ist eine AsciiDoc-Tabelle. Die SVGs 27, 38 und 52 unter `docs/images`
+sind direkt bearbeitbar. In 27 und 52 lassen sich damit Hervorhebung und
+Linienführung genau festlegen. Der INTERLIS-Code steht im jeweiligen Kapitel.
+Zusammengesetzte Abbildungen verwenden einen offenen Block mit der Rolle
+`figure`, dessen Titel den AsciiDoc-Zähler `{counter:figure-number}` fortsetzt.
+Abb. 36 übernimmt die drei Karten aus dem [Original, Seite 63](https://www.interlis.ch/download/interlis2/ili23_handbuch_final_d.pdf#page=63).

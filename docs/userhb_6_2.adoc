@@ -70,4 +70,5 @@ END Gondelbahn;
 
 Für die Sitzung wurde extra ein Eisenbahner eingeladen, der längere Zeit über Zahnradbahnen referierte. Die Anwesenden lernten viel darüber, was für Zahnstangensysteme weltweit im Einsatz sind und welche Vor- und Nachteile sie jeweils besitzen. Schliesslich fragten sich die Ilistaler aber, was genau die Zahnstangensysteme eigentlich mit ihrem Projekt zu schaffen haben. Es konnte sich auch niemand vorstellen, wie diese und andere Angaben jemals in einem zukünftigen Ausbauschritt von Belang werden könnten. Daher wurde dieses Modell verworfen, weil es zu sehr ins Detail geht und am Ende lediglich Kosten für das Erfassen und Pflegen unnötiger Daten verursacht hätte.
 
+[.small]
 Siehe auch <<_erbstücke_und_erbrecht_prinzipien_der_vererbung>> zur Verlockung, beim Modellieren allzu sehr ins Detail zu gehen.

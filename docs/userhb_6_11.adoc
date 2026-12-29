@@ -12,7 +12,7 @@ image::userhb_fig44.png[]
 
 Damit wäre der Fall klar. Was aber, wenn eines Tages der Wunsch aufkommen sollte, den Namen auch noch in einer dritten, vierten oder fünften Sprache zu erfassen? An sich kein Problem – es handelt sich ja nur um eine kleine Änderung des Datenmodells!
 
-[TIP]
+[NOTE]
 ====
 Es ist ja tatsächlich keine grosse Sache, ein Kästchen auf Papier um einige Zeilen zu erweitern. Wenn aber das Computersystem erst einmal realisiert worden ist, kann auch eine derart kleine Änderung aufwändig sein: Eingabeformulare wechseln, Programme müssen angepasst werden, Daten sind neu zu erfassen, usw.
 ====
@@ -44,7 +44,7 @@ Oder bildlich:
 [#fig45]
 image::userhb_fig45.png[]
 
-[TIP]
+[NOTE]
 ====
 Zu beachten ist aber, dass nicht jedes Text-Attribut mehrsprachig sein muss. Familiennamen von Personen werden zum Beispiel nicht übersetzt.
 ====

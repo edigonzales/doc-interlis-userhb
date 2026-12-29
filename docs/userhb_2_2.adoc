@@ -63,7 +63,7 @@ Häufig sind aber mehrere Billettarten (z.B. Tageskarte, Wochenkarte, etc.) im g
 [#fig4]
 image::userhb_fig4.png[]
 
-[TIP]
+[NOTE]
 ====
 Es lohnt sich, zunächst zu überlegen, welche Objektklassen für die Problemstellung nötig sind und wie sie zueinander in Beziehung stehen. Dabei sind die Eigenschaften der Objekte noch relativ unbedeutend. Wichtiger ist, dass geeignete Begriffe gesucht werden.
 ====
@@ -83,9 +83,7 @@ In der Grafik wird die minimale und maximale Zahl der zulässigen anderen Objekt
 
 .Eine Bergbahn wird von genau einer (1) Bahngesellschaft betrieben. Umgekehrt kann aber eine Bahngesellschaft beliebig viele (*) Bergbahnen betreiben.
 [#fig5]
-image::userhb_fig5.png[]
-
-web-component::interlis-cardinality[]
+image::userhb_fig5.svg[Eine Bahngesellschaft betreibt beliebig viele Bergbahnen. Jede Bergbahn hat genau eine Betreiberin.]
 
 ==== Bergbahnen, Bahngesellschaften und Abonnements haben Eigenschaften
 
@@ -114,9 +112,16 @@ Der Typ eines Attributs beschreibt, welche Werte das Attribut annehmen kann und 
 Ein mit Typ verwandter Begriff ist Wertebereich.
 ****
 
-.Die Objektklasse «Bahngesellschaft» besitzt einen Namen und eine Kurzbezeichnung. Der Typ der Eigenschaft «Name» ist ein Text mit maximal hundert Zeichen. Für die Eigenschaft «Kurzbezeichnung» sind dagegen höchstens zehn Zeichen zugelassen.
-[#fig7]
-image::userhb_fig7.png[]
+.{figure-caption} {counter:figure-number}. Die Objektklasse «Bahngesellschaft» besitzt einen Namen und eine Kurzbezeichnung. Der Typ der Eigenschaft «Name» ist ein Text mit maximal hundert Zeichen. Für die Eigenschaft «Kurzbezeichnung» sind dagegen höchstens zehn Zeichen zugelassen.
+[#fig7.figure]
+--
+[cols="2,1,2",options="header"]
+|===
+|Attribut der Bahngesellschaft |Typ |Maximale Länge
+|Name |Text |100 Zeichen
+|Kurzbezeichnung |Text |10 Zeichen
+|===
+--
 
 Man kann sich aber auch gut andere Attributtypen vorstellen:
 
@@ -141,7 +146,7 @@ image::userhb_fig10.png[]
 Nach all diesen doch eher theoretischen Dingen drängen die Ilistaler nun auf Taten. Eine Anfrage beim nationalen Tourismusverband ergab, dass dieser ein einfaches Programm zur Datenerfassung gemäss seinen Anforderungen zur Verfügung stellt. Mit diesem können die Daten im INTERLIS-Format exportiert und dann dem nationalen Tourismusverband geschickt werden. Der Informatiker wendete zwar ein, dass damit höchstens ein erster Test gemacht werden könne und man die Daten nachher im Programmpaket der Ilishornbahnen oder in demjenigen des Bauamtes halten sollte. Diesen Test wollte man aber schon machen.
 Schliesslich sollte damit ja nicht soviel Arbeit verbunden sein. Denn so umfangreich sind die Ilishornbahnen auch wieder nicht, und die Anzahl Billettarten hält sich auch in Grenzen.
 
-[TIP]
+[NOTE]
 ====
 Hopp-Hopp-Aktionen machen nur dann einen Sinn, wenn sie wirklich nicht mit viel Arbeit verbunden sind.
 ====

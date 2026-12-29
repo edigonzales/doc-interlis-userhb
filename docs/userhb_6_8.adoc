@@ -19,7 +19,7 @@ Es kommt eben drauf an, wo die Nullrichtung ist und wie die Richtungen drehen. W
 
 .Die Angabe von Achsen und Drehsinn gehört zur Definition eines Koordinatensystems.
 [#fig38]
-image::userhb_fig38.png[]
+image::userhb_fig38.svg[Sichtlinie vom Ilishorn zum Krummhorn und Drehsinn von Achse 2 nach Achse 1.]
 
 [source, interlis]
 ----

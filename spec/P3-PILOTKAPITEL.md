@@ -1,6 +1,6 @@
 # P3 · Drei interaktive Kapitel im Ilistal
 
-**Lokal umgesetzt auf ili24 nach [P2.1](P2-WEB-COMPONENTS.md)**
+**Historischer Stand nach [P2.1](P2-WEB-COMPONENTS.md).** Die Einbettungen wurden entfernt. Die Tests verwenden nun die Testseite des Labs.
 
 ## Prüfstand
 

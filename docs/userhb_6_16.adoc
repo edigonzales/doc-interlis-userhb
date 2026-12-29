@@ -5,7 +5,7 @@ Auch WGS84Koord und die Tageszeit sind keine Ilistaler Spezialität.
 
 Die Ilistaler haben sich insofern normal verhalten, als sie Dinge, die sie nicht anderswo gefunden haben, dem eigenen Modell beigefügt haben. Verständlich – aber nicht optimal.
 
-[TIP]
+[NOTE]
 ====
 Fehlende oder falsche Definitionen auf allgemeinerer (höherer) Stufe sollte man nicht einfach hinnehmen, sondern in Zusammenarbeit mit den zuständigen Stellen versuchen, diese Modelle zu verbessern.
 ====

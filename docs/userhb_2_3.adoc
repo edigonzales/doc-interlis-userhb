@@ -56,7 +56,7 @@ Warum hält man die Wartezeit also nicht direkt auf der IhBBergbahn fest? Folgen
 * Dank der Speicherung der Wartezeiten als eigenständige Objekte können sie zu einem späteren Zeitpunkt (z.B. für Statistiken) ausgewertet werden.
 * Der Änderungsrhythmus und die Zuständigkeit für die Werte sind ganz anders als bei den Attributen der IhBBergbahn-Klasse.
 
-[TIP]
+[NOTE]
 ====
 Bei den Eigenschaften, die auf den ersten Blick einer Klasse zugeordnet werden, muss immer genau überlegt werden, ob dies wirklich korrekt ist, oder ob sie besser in selbständige, über Beziehungen zugeordnete Klassen verschoben werden.
 ====

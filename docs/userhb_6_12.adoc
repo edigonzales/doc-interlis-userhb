@@ -21,7 +21,7 @@ Auf Anfrage erhielten die Ilistaler vom nationalen Verband die Antwort, dass fol
 * 30.0: einen Monat;
 * 365.0: ein Jahr.
 
-[TIP]
+[NOTE]
 ====
 Solche Behelfslösungen sind manchmal verlockend, weil sie auf den ersten Blick einfach sind. Aber was, wenn mit 30.0 Tagen wirklich so viele Tage und nicht ein Monat gemeint ist? Darum ist Vorsicht angesagt!
 
@@ -81,7 +81,7 @@ END inTagen;
 [#fig47]
 image::userhb_fig47.png[]
 
-[TIP]
+[NOTE]
 ====
 Eine präzise, detaillierte, sachgerechte Modellierung ist grundsätzlich anzustreben.
 Man muss sich dabei aber immer bewusst sein, dass sie nur einen Sinn macht, wenn sie auch umgesetzt werden kann. Was bedeutet es für die Programmpakete? Und vor allem: Was bedeutet es für die Leute, die Daten erfassen und bearbeiten? Und umgekehrt: Was bedeutet es, wenn man vom möglichst korrekten Modell abweicht? Es kann also auch besser sein, sich mit der einfachen Lösung zufrieden zu geben.
@@ -151,7 +151,7 @@ INTERLIS 2 bietet die Möglichkeit an, nicht nur den Wertebereich und die Einhei
 
 Gerade Öffnungs- oder Betriebszeiten werden aber vorzugsweise in der lokalen Zeit beschrieben. Mitternacht ist eben um 24.00 Uhr, unabhängig davon, ob gerade Sommer- oder Winterzeit ist. Dies sind aber nicht eigentliche Zeitpunkte. Vielmehr beschreiben sie Differenzen zu Mitternacht gemäss der aktuell gültigen Zeit.
 
-[TIP]
+[NOTE]
 ====
 Überall dort, wo die Zeit, vor allem aber wo Zeitpunkte von Bedeutung sind, ist höchste Aufmerksamkeit geboten.
 ====
