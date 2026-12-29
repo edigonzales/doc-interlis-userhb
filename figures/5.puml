@@ -4,8 +4,8 @@ class Bahngesellschaft
 class Bergbahn
 class Tarifbereich
 class Billettart
-' Abstand zwischen der 1 und der schrägen Beziehungslinie.
-Bahngesellschaft "1<U+2003><U+2003>" -down- "*" Bergbahn
+' Geschützte Leerzeichen halten die 1 von der Linie fern. Der PDF-Renderer zeigt U+2003 als Kästchen.
+Bahngesellschaft "1<U+00A0><U+00A0><U+00A0><U+00A0><U+00A0><U+00A0><U+00A0>" -down- "*" Bergbahn
 Bergbahn -right- Tarifbereich
 Tarifbereich -right- Billettart
 Bahngesellschaft -- Billettart
