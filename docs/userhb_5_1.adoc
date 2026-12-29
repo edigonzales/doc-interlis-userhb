@@ -32,9 +32,9 @@ Die Vererbung ist ein ausgezeichnetes Mittel, um in einer komplexen Welt Ordnung
 [#fig25]
 image::userhb_fig25.svg[Bahn verzweigt sich über Talbahn und Bergbahn bis zu einzelnen Antriebsarten und Lifttypen. Das Beispiel zeigt eine möglicherweise unnötig feine Unterteilung.]
 
-Einen Hinweis darauf, ob sich das Unterteilen in spezielle Klassen lohnt, geben die jeweiligen Eigenschaften. So hat jede Bahn einen Namen, aber nur Bergbahnen besitzen eine Talund eine Bergstation.
+Einen Hinweis darauf, ob sich das Unterteilen in spezielle Klassen lohnt, geben die jeweiligen Eigenschaften. So hat jede Bahn einen Namen, aber nur Bergbahnen besitzen eine Tal- und eine Bergstation.
 
-.{figure-caption} {counter:figure-number}. Bergbahn und Tramlinie übernehmen («erben») die Eigenschaft Name von ihrer Oberklasse Bahn, ohne dass dies nochmals geschrieben werden müsste. Eine Bergbahn besitzt zusätzlich zu den ererbten noch weitere Eigenschaften, nämlich die Lage von Talund Bergstation (in Landeskoordinaten). Darunter steht dasselbe in der Schreibweise von INTERLIS.
+.{figure-caption} {counter:figure-number}. Bergbahn und Tramlinie übernehmen («erben») die Eigenschaft Name von ihrer Oberklasse Bahn, ohne dass dies nochmals geschrieben werden müsste. Eine Bergbahn besitzt zusätzlich zu den ererbten noch weitere Eigenschaften, nämlich die Lage von Tal- und Bergstation (in Landeskoordinaten). Darunter steht dasselbe in der Schreibweise von INTERLIS.
 [#fig26.figure]
 --
 image::userhb_fig26.svg[Bahn vererbt Name an Bergbahn und Tramlinie. Bergbahn ergänzt die Lage der Tal- und Bergstation.]

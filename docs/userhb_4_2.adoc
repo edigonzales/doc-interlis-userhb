@@ -299,7 +299,7 @@ END NatTour.
 <6> Koordinaten, siehe xref:_wo_liegt_das_ilistal_koordinatentypen[xrefstyle=short]
 <7> Arten, siehe xref:_arten_von_bergbahnen_modellierung_von_arten_von_objekten[xrefstyle=short]
 <8> Stärke der Beziehung, siehe xref:_stärke_einer_beziehung[xrefstyle=short]
-<9> Rollennahmen, siehe xref:_rollen[xrefstyle=short]
+<9> Rollennamen, siehe xref:_rollen[xrefstyle=short]
 <10> Zeitdauer, siehe xref:_wie_ticken_die_ilistaler_modellierung_von_zeit[xrefstyle=short]
 <11> Abstrakte Klassen, siehe xref:_gibt_es_das_denn_überhaupt_abstrakte_klassen[xrefstyle=short]
 <12> Numerische Datentypen, siehe xref:_taler_und_groschen_numerische_datentypen[xrefstyle=short]
