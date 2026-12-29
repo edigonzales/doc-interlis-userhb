@@ -39,7 +39,7 @@ Was war denn überhaupt in dieser Datei enthalten? Man öffnete sie mit einem no
         </nat:LageBergstation>
         <nat:Fahrzeit>
           <ah:ZeitdauerInMinuten>
-            <ah:Dauer>3</ah:Dauer>
+            <ah:Dauer>17</ah:Dauer>
           </ah:ZeitdauerInMinuten>
         </nat:Fahrzeit>
         <nat:Art>Skilift</nat:Art>
@@ -58,7 +58,7 @@ Ziemlich viele spitze Klammern, ganz am Anfang etwas von XML (davon hatte man do
 
 Je nach Datenmodell ist die Transferdatei anders aufgebaut. Die Struktur ist aber natürlich nicht beliebig: Der INTERLIS-Standard schreibt mit präzisen Regeln vor, wie aus einem bestimmten Datenmodell das zugehörige XML-Format abzuleiten ist.
 
-Etwas kompliziert, das Ganze – aber man konnte ja das LiftSys verwenden und musste daher all die Klammern gar nie von Hand eingeben. Immerhin war aber zum Beispiel auch ohne Spezialprogramm ersichtlich, dass die Fahrzeit mit dem Ponylift 3 Minuten dauert.
+Etwas kompliziert, das Ganze – aber man konnte ja das LiftSys verwenden und musste daher all die Klammern gar nie von Hand eingeben. Immerhin war aber zum Beispiel auch ohne Spezialprogramm ersichtlich, dass die Fahrt mit dem Ponylift 17 Minuten dauert.
 
 Der Informatiker erklärte, dass man mit diesen Daten auch noch in vierzig Jahren etwas anfangen können sollte. Auch dann noch, falls die Hersteller der ursprünglichen Programme bis dahin längstens Konkurs gegangen sein sollten, fünfzehn Mal eine neue Programmversion hätte installiert werden müssen, und auch wenn die Geräte bis dahin ganz anders aufgebaut wären. Die Behauptung erschien deswegen glaubhaft, weil es sogar ohne Dokumentation und rein auf dem Papier möglich (wenn auch mühselig) war, die Daten zu verstehen.
 

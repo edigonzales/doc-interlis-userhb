@@ -83,7 +83,7 @@ Die [beiden Strukturen](../docs/userhb_6_12.adoc#L96) und die [FORMAT-Grenzen](.
 
 ## 11 · Fahrzeit des Ponylifts
 
-**Redaktionell offen.** [4.3](../docs/userhb_4_3.adoc#L51) und [8.2](../docs/userhb_8_2.adoc#L44) zeigen drei Minuten. [8.3](../docs/userhb_8_3.adoc#L3) korrigiert siebzehn auf eine Minute. [8.5](../docs/userhb_8_5.adoc#L6) nennt wieder drei. Möglich sind 3 → 1, 17 → 1 oder 17 → 3. Empfehlung 17 → 3 erhält die Pointe und den Schlusswert. Dann auch den Begleittext und die [XTF-Fahrzeit](../examples/xtf24/ilistal-ponylift.xtf#L47) synchronisieren. Die acht Minuten Wartezeit bleiben unabhängig.
+**R5.3 · Variante A umgesetzt.** Der Volltransfer in [4.3](../docs/userhb_4_3.adoc#L51), [8.2](../docs/userhb_8_2.adoc#L42) und im [XTF-Testdatensatz](../examples/xtf24/ilistal-ponylift.xtf#L47) enthält den Erfassungsfehler von 17 Minuten. Die Nachlieferung in [8.3](../docs/userhb_8_3.adoc#L5) korrigiert die Fahrzeit auf drei Minuten. [8.5](../docs/userhb_8_5.adoc#L6) verwendet den korrigierten Wert. Die Wartezeit beträgt weiterhin acht Minuten.
 
 ## 12 · Namen und Syntax
 

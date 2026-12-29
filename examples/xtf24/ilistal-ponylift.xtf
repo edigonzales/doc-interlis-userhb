@@ -44,7 +44,7 @@
         </nat:LageBergstation>
         <nat:Fahrzeit>
           <ah:ZeitdauerInMinuten>
-            <ah:Dauer>3</ah:Dauer>
+            <ah:Dauer>17</ah:Dauer>
           </ah:ZeitdauerInMinuten>
         </nat:Fahrzeit>
         <nat:Art>Skilift</nat:Art>

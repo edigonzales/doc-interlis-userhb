@@ -48,7 +48,7 @@ image::userhb_fig11.svg[Die sechs Bahnen am Ilishorn. Der Ponylift aus dem folge
         </nat:LageBergstation>
         <nat:Fahrzeit> <5>
           <ah:ZeitdauerInMinuten>
-            <ah:Dauer>3</ah:Dauer>
+            <ah:Dauer>17</ah:Dauer>
           </ah:ZeitdauerInMinuten>
         </nat:Fahrzeit>
         <nat:Art>Skilift</nat:Art> <6>
