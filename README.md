@@ -105,3 +105,8 @@ Abb. 26–28, 48, 49, 51 und 52 stehen als Quelltext im jeweiligen Kapitel.
 Zusammengesetzte Abbildungen verwenden einen offenen Block mit der Rolle
 `figure`, dessen Titel den AsciiDoc-Zähler `{counter:figure-number}` fortsetzt.
 Abb. 36 übernimmt die drei Karten aus dem [Original, Seite 63](https://www.interlis.ch/download/interlis2/ili23_handbuch_final_d.pdf#page=63).
+Die Dateien `userhb_fig36_ch.png`, `userhb_fig36_fr.png` und `userhb_fig36_de.png`
+enthalten die historischen Karten in ihrer ursprünglichen Auflösung. Das PDF
+spiegelt jede eingebettete Bitmap bei der Anzeige vertikal. Die PNGs enthalten
+diese Korrektur bereits. Ländernamen und Anordnung stehen in
+[Kapitel 6.7](docs/userhb_6_7.adoc).

@@ -146,8 +146,33 @@ Die Landeskoordinatensysteme verwenden typischerweise Geoidhöhen. Darum bezieht
 Dagegen werden die Koordinaten bei GPS-Messungen rein geometrisch aus Satellitenpositionen bestimmt, ohne dass das Schwerefeld der Erde eine Rolle spielen würde.
 WGS84-Höhen sind also Ellipsoidhöhen.
 
-.Die Schwerehöhe kann bis zu einigen Metern von der Ellipsoidhöhe abweichen. Gezeigt sind die Abweichungen zum jeweils üblichen Ellipsoid der Schweiz, von Frankreich und dem ehemaligen West-Deutschland.
-[#fig36]
-image::userhb_fig36.png[Höhenabweichungen in der Schweiz und in Frankreich sowie im ehemaligen Westdeutschland.]
+ifdef::backend-html5[]
+++++
+<style>
+#fig36 > .content { align-items: flex-start; gap: 1.5rem 1rem; }
+#fig36 > .content > .karte { flex: 3 1 21rem; }
+#fig36 > .content > .karte:first-child { flex-basis: 100%; }
+#fig36 > .content > .karte:last-child { flex: 2 1 16rem; }
+#fig36 .karte p { margin: 0; text-align: center; color: #20364b; font: bold 17px/1.3 Arial, sans-serif; }
+#fig36 .karte img { display: block; max-width: 100%; height: auto; margin: .6rem auto 0; clip-path: inset(0 2px 0 0); }
+</style>
+++++
+endif::[]
+
+.{figure-caption} {counter:figure-number}. Die Schwerehöhe kann bis zu einigen Metern von der Ellipsoidhöhe abweichen. Gezeigt sind die Abweichungen zum jeweils üblichen Ellipsoid der Schweiz, von Frankreich und dem ehemaligen West-Deutschland.
+[#fig36.figure]
+--
+[.karte]
+Schweiz +
+image:userhb_fig36_ch.png[Isolinien der Höhenabweichung in der Schweiz,460]
+
+[.karte]
+Frankreich +
+image:userhb_fig36_fr.png[Isolinien der Höhenabweichung in Frankreich,480]
+
+[.karte]
+Ehemaliges Westdeutschland +
+image:userhb_fig36_de.png[Isolinien der Höhenabweichung im ehemaligen Westdeutschland,350]
+--
 
 Die Umrechnung zwischen Schwerehöhen und Ellipsoidhöhen kann vor allem dort ein Problem sein, wo der Bereich der zulässigen Koordinaten ein Gebiet abdeckt, dessen Schwerefeld nicht mehr homogen ist. Zum Glück sind diese Fragen bei der Modellierung nur von geringer Bedeutung. Einen kleinen Gedanken sind sie aber dennoch wert.
