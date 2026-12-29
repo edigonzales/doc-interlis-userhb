@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="669" height="562" viewBox="0 0 669 562" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+  <title>Alle Kombinationen von Bergbahn und Tarifbereich</title>
+  <desc>Für den linken Tarifbereich ergeben sich von links nach rechts ja, ja, nein. Für den rechten ergeben sich nein, ja, ja. Vier der sechs Paare erfüllen die Bedingung.</desc>
+  <!-- Geometrien aus Abb. 62. Zeilenfolge je Tarifbereich von links nach rechts. -->
+  <defs>
+  <path d="M24 144C41 97 165 149 290 101S478 106 453 183C432 235 245 317 168 317C64 317 -6 223 24 144Z" stroke="#275682" stroke-width="6" fill="#DCEEFF" stroke-dasharray="19 14" id="zone0" fill-opacity=".52"/>
+  <path d="M257 36C308 18 431 44 543 20S664 45 650 176S627 306 557 298C456 279 267 356 290 269C326 183 174 56 257 36Z" stroke="#137777" stroke-width="6" fill="#DEF4F1" stroke-dasharray="19 14" id="zone1" fill-opacity=".52"/>
+  <g id="bahn0">
+  <path d="M61 197L123 245L221 255" stroke="#20364B" stroke-width="3.4" fill="none"/>
+  <circle cx="61.00" cy="197.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  <circle cx="221.00" cy="255.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g id="bahn1">
+  <path d="M326 221Q395 177 367 117" stroke="#20364B" stroke-width="3.4" fill="none"/>
+  <circle cx="326.00" cy="221.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  <circle cx="367.00" cy="117.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g id="bahn2">
+  <path d="M535 57C616 74 465 206 600 167" stroke="#20364B" stroke-width="3.4" fill="none"/>
+  <circle cx="535.00" cy="57.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  <circle cx="600.00" cy="167.00" r="6" fill="#20364B" stroke="none" stroke-width="1.6"/>
+  </g>
+  </defs>
+  <rect x="3" y="3" width="663" height="554" rx="0" fill="white" stroke="#275682" stroke-width="1.6"/>
+  <rect x="3" y="3" width="663" height="68" rx="0" fill="#F3F8FF" stroke="#275682" stroke-width="1.6"/>
+  <text x="98" y="43" font-size="18" font-weight="bold">Bergbahn Bb</text>
+  <text x="288" y="43" font-size="18" font-weight="bold">Tarifbereich T</text>
+  <text x="528" y="31" font-size="17" font-weight="bold">Tal- und Bergstation von Bb</text>
+  <text x="528" y="54" font-size="17" font-weight="bold">in der Gegend von T?</text>
+  <path d="M193 3V557 M383 3V557 M3 314H666" stroke="#275682" stroke-width="1.6" fill="none"/>
+  <use href="#bahn0" transform="translate(98 111.5) scale(.56) translate(-141 -226)"/>
+  <use href="#zone0" transform="translate(288 111.5) scale(.22) translate(-238 -200)"/>
+  <text x="524" y="117.5" font-size="18" font-weight="bold">ja</text>
+  <path d="M3 152.0H666" stroke="#A5BDCF" stroke-width="1" fill="none"/>
+  <use href="#bahn1" transform="translate(98 192.5) scale(.56) translate(-354 -169)"/>
+  <use href="#zone0" transform="translate(288 192.5) scale(.22) translate(-238 -200)"/>
+  <text x="524" y="198.5" font-size="18" font-weight="bold">ja</text>
+  <path d="M3 233.0H666" stroke="#A5BDCF" stroke-width="1" fill="none"/>
+  <use href="#bahn2" transform="translate(98 273.5) scale(.56) translate(-566 -118)"/>
+  <use href="#zone0" transform="translate(288 273.5) scale(.22) translate(-238 -200)"/>
+  <text x="524" y="279.5" font-size="18" font-weight="bold">nein</text>
+  <use href="#bahn0" transform="translate(98 354.5) scale(.56) translate(-141 -226)"/>
+  <use href="#zone1" transform="translate(288 354.5) scale(.22) translate(-442 -162)"/>
+  <text x="524" y="360.5" font-size="18" font-weight="bold">nein</text>
+  <path d="M3 395.0H666" stroke="#A5BDCF" stroke-width="1" fill="none"/>
+  <use href="#bahn1" transform="translate(98 435.5) scale(.56) translate(-354 -169)"/>
+  <use href="#zone1" transform="translate(288 435.5) scale(.22) translate(-442 -162)"/>
+  <text x="524" y="441.5" font-size="18" font-weight="bold">ja</text>
+  <path d="M3 476.0H666" stroke="#A5BDCF" stroke-width="1" fill="none"/>
+  <use href="#bahn2" transform="translate(98 516.5) scale(.56) translate(-566 -118)"/>
+  <use href="#zone1" transform="translate(288 516.5) scale(.22) translate(-442 -162)"/>
+  <text x="524" y="522.5" font-size="18" font-weight="bold">ja</text>
+</svg>

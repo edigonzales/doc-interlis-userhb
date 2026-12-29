@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="551" height="252" viewBox="0 0 551 252" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+  <title>Enklave in der Piste</title>
+  <desc>Die Piste bleibt eine zusammenhängende Fläche. Eine innere Begrenzung spart den Baum aus.</desc>
+  <path d="M9 146Q91 95 157 90C228 104 236 149 372 154Q455 155 542 186Q425 196 359 243Q260 218 180 214Q115 209 9 146Z" stroke="#275682" stroke-width="2" fill="#DCEEFF"/>
+  <ellipse cx="289" cy="187" rx="31" ry="10" fill="white" stroke="#275682" stroke-width="1.8"/>
+  <path d="M281 70Q275 126 288 186L300 188Q288 126 292 70Z" stroke="#20364B" stroke-width="2" fill="#20364B"/>
+  <path d="M287 91C237 91 278 49 262 35Q265 3 287 15Q300 33 311 22C344 17 327 85 307 95Z" stroke="#137777" stroke-width="2" fill="#DEF4F1"/>
+</svg>

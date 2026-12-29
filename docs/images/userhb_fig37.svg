@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="283" viewBox="0 0 716 283" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+  <title>Sicht vom Ilishorn zum Krummhorn</title>
+  <desc>Die gestrichelte Sichtlinie verbindet die Gipfel. Ohne Bezugsachse und Drehsinn ist die Richtung nicht als Winkel bestimmt.</desc>
+  <path d="M9 270L187 49H704L526 270Z" stroke="#275682" stroke-width="1.6" fill="#F3F8FF"/>
+  <path d="M9 270H526L704 49" stroke="#20364B" stroke-width="4" fill="none"/>
+  <path d="M111 219Q130 213 144 174L160 173L177 151Q218 155 250 119C289 140 292 210 349 239L305 251L228 233L202 214L163 221Z" stroke="#275682" stroke-width="2" fill="white"/>
+  <path d="M250 119Q250 195 305 251L349 239Q322 232 286 164Q264 124 250 119 M177 151L202 214L163 221Z" stroke="#275682" stroke-width="1.6" fill="#DCEEFF"/>
+  <path d="M228 233L250 119Q227 172 177 151 M144 174L163 221 M202 214L220 174" stroke="#275682" stroke-width="1.6" fill="none"/>
+  <path d="M392 112Q406 84 425 76Q442 67 429 34Q485 42 478 71L489 105L445 128Z" stroke="#275682" stroke-width="2" fill="white"/>
+  <path d="M429 34Q464 65 449 85L445 128L489 105L478 71Q483 40 429 34" stroke="#275682" stroke-width="1.6" fill="#DCEEFF"/>
+  <path d="M250 119L429 34" stroke="#0366D6" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+  <circle cx="250.00" cy="119.00" r="4.5" fill="#0366D6" stroke="none" stroke-width="1.6"/>
+  <circle cx="429.00" cy="34.00" r="4.5" fill="#0366D6" stroke="none" stroke-width="1.6"/>
+  <text x="196" y="105" font-size="18" font-weight="bold">Ilishorn</text>
+  <text x="459" y="21" font-size="18" font-weight="bold">Krummhorn</text>
+</svg>

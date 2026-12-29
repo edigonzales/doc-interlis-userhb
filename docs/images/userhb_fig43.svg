@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="367" viewBox="0 0 720 367" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+  <title>Lineare Höheninterpolation auf dem Kreisbogen</title>
+  <desc>A liegt auf 0 m, B auf 50 m, C auf 20 m und D auf 100 m. Nach einem Viertel, der Hälfte und drei Vierteln des Weges von C nach D beträgt die Höhe 40, 60 und 80 m.</desc>
+  <!-- C–D im Grundriss: Viertelkreis in Schrägansicht. Winkel t · 90°, Höhe 20 + 80 · t Meter, 1,38 px pro Meter. -->
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
+  <path d="M8 349L148 139H711L571 349Z" stroke="#275682" stroke-width="1.5" fill="#F3F8FF"/>
+  <path d="M8 349H571L711 139" stroke="#20364B" stroke-width="3.5" fill="none"/>
+  <path d="M104 289Q148 251 215 249H337A165 88 0 0 0 502 161" stroke="#275682" stroke-width="2" fill="none"/>
+  <path d="M104 289Q147 221 215 180L337 221.4" stroke="#0366D6" stroke-width="3.3" fill="none"/>
+  <path d="M337 221.40 L341.32 219.53 L345.64 217.60 L349.95 215.61 L354.25 213.56 L358.54 211.45 L362.81 209.28 L367.07 207.05 L371.31 204.76 L375.52 202.41 L379.71 200 L383.86 197.54 L387.99 195.01 L392.08 192.43 L396.13 189.80 L400.14 187.10 L404.11 184.35 L408.03 181.55 L411.91 178.69 L415.73 175.78 L419.50 172.81 L423.21 169.79 L426.87 166.72 L430.46 163.60 L433.98 160.43 L437.45 157.22 L440.84 153.95 L444.16 150.64 L447.41 147.28 L450.58 143.87 L453.67 140.43 L456.69 136.94 L459.62 133.40 L462.47 129.83 L465.23 126.22 L467.90 122.57 L470.49 118.89 L472.98 115.16 L475.38 111.41 L477.69 107.62 L479.89 103.80 L482 99.95 L484.02 96.07 L485.93 92.16 L487.74 88.23 L489.44 84.28 L491.04 80.30 L492.54 76.30 L493.92 72.27 L495.21 68.23 L496.38 64.18 L497.44 60.10 L498.39 56.02 L499.24 51.92 L499.97 47.81 L500.59 43.69 L501.10 39.56 L501.49 35.42 L501.77 31.29 L501.94 27.14 L502 23" stroke="#0366D6" stroke-width="3.3" fill="none"/>
+  <path d="M104 289 L104 289" stroke="#275682" stroke-width="1.6" fill="none"/>
+  <circle cx="104.00" cy="289.00" r="5" fill="white" stroke="#275682" stroke-width="2"/>
+  <text x="104" y="312" font-size="16" font-weight="bold">A</text>
+  <text x="104" y="333" font-size="15">h = 0 m</text>
+  <path d="M215 249 L215 180" stroke="#275682" stroke-width="1.6" fill="none"/>
+  <circle cx="215.00" cy="249.00" r="5" fill="white" stroke="#275682" stroke-width="2"/>
+  <text x="215" y="272" font-size="16" font-weight="bold">B</text>
+  <text x="215" y="293" font-size="15">h = 50 m</text>
+  <path d="M337 249 L337 221.40" stroke="#275682" stroke-width="1.6" fill="none"/>
+  <circle cx="337.00" cy="249.00" r="5" fill="white" stroke="#275682" stroke-width="2"/>
+  <text x="337" y="272" font-size="16" font-weight="bold">C</text>
+  <text x="337" y="293" font-size="15">h = 20 m</text>
+  <path d="M502 161 L502 23" stroke="#275682" stroke-width="1.6" fill="none"/>
+  <circle cx="502.00" cy="161.00" r="5" fill="white" stroke="#275682" stroke-width="2"/>
+  <text x="592" y="170" font-size="16" font-weight="bold">D</text>
+  <text x="592" y="191" font-size="15">h = 100 m</text>
+  <path d="M400.14 242.30 L400.14 187.10" stroke="#59748A" stroke-width="1.6" fill="none" stroke-dasharray="4 3"/>
+  <circle cx="400.14" cy="242.30" r="3" fill="#275682" stroke="none" stroke-width="1.6"/>
+  <circle cx="400.14" cy="187.10" r="4" fill="#0366D6" stroke="none" stroke-width="1.6"/>
+  <path d="M404 284L403.14 247.30" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <text x="414" y="302" font-size="15" font-weight="bold">¼ C–D</text>
+  <text x="414" y="321" font-size="15">h = 40 m</text>
+  <path d="M453.67 223.23 L453.67 140.43" stroke="#59748A" stroke-width="1.6" fill="none" stroke-dasharray="4 3"/>
+  <circle cx="453.67" cy="223.23" r="3" fill="#275682" stroke="none" stroke-width="1.6"/>
+  <circle cx="453.67" cy="140.43" r="4" fill="#0366D6" stroke="none" stroke-width="1.6"/>
+  <path d="M483 249L456.67 228.23" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <text x="493" y="267" font-size="15" font-weight="bold">½ C–D</text>
+  <text x="493" y="286" font-size="15">h = 60 m</text>
+  <path d="M489.44 194.68 L489.44 84.28" stroke="#59748A" stroke-width="1.6" fill="none" stroke-dasharray="4 3"/>
+  <circle cx="489.44" cy="194.68" r="3" fill="#275682" stroke="none" stroke-width="1.6"/>
+  <circle cx="489.44" cy="84.28" r="4" fill="#0366D6" stroke="none" stroke-width="1.6"/>
+  <path d="M547 221L492.44 199.68" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <text x="557" y="239" font-size="15" font-weight="bold">¾ C–D</text>
+  <text x="557" y="258" font-size="15">h = 80 m</text>
+</svg>

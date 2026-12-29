@@ -13,7 +13,7 @@ Wenn wir auf dem Ilishorn stehen, möchten wir vielleicht wissen, in welche Rich
 
 .Wer das Ilishorn besteigt, wird für die Mühen mit einer prächtigen Bergsicht belohnt. Aber in welchem Winkel ist das Krummhorn zu sehen? Ist nicht klar, auf welches Koordinatensystem sich die Frage bezieht, lässt sich keine Antwort geben.
 [#fig37]
-image::userhb_fig37.png[]
+image::userhb_fig37.svg[Die gestrichelte Sichtlinie verbindet die Gipfel. Ohne Bezugsachse und Drehsinn ist die Richtung nicht als Winkel bestimmt.]
 
 Es kommt eben drauf an, wo die Nullrichtung ist und wie die Richtungen drehen. Wenn von Richtungen gesprochen wird, muss darum immer auch von einem Bezugssystem gesprochen werden. Richtungen stehen darum in engem Zusammenhang mit Koordinatentypen. Es macht ja auch Sinn, die Distanz und die Richtung zwischen zwei über Koordinaten definierten Punkten zu bestimmen.
 

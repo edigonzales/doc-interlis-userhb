@@ -25,9 +25,9 @@ Schon für Ptolemäus war die Erde eine Kugel. Die Vermesser (oder die Geodäten
 
 Eine brauchbare Annäherung der Erdoberfläche ist das Ellipsoid, also jene Fläche, die entsteht, wenn sich eine Ellipse um ihre zentrale Achse dreht.
 
-.Dreht sich eine Ellipse um ihre eigene Achse, entsteht im Raum eine flachgedrückte Kugel. Mit einem solchen Ellipsoid kann die Form der Erdoberfläche angenähert werden. (Alle Abbildungen in diesem Abschnitt und in Abschnitt 6.7.5 aus: K. Christoph Graf, Verwendung geodätischer Abbildungen bei der Geocodierung von Satelliten-Bildern. Zürich, 1988. Teilweise wurden die Illustrationen vereinfacht. Ursprüngliche Bildquellen siehe dort).
+.Dreht sich eine Ellipse um ihre eigene Achse, entsteht im Raum eine flachgedrückte Kugel. Mit einem solchen Ellipsoid kann die Form der Erdoberfläche angenähert werden. (Abbildungen in diesem Abschnitt und in Abschnitt 6.7.5 nach: K. Christoph Graf, Verwendung geodätischer Abbildungen bei der Geocodierung von Satelliten-Bildern. Zürich, 1988. Teilweise wurden die Illustrationen vereinfacht. Ursprüngliche Bildquellen siehe dort).
 [#fig31]
-image::userhb_fig31.png[]
+image::userhb_fig31.svg[Das Ellipsoid dreht sich um die Nord-Süd-Achse. Im Profil weichen Meeresoberfläche und Gelände von der glatten Ellipsoidfläche ab.]
 
 
 
@@ -37,13 +37,13 @@ Als räumliche Gebilde sind Ellipsoide jedoch etwas mühselig zu handhaben. Aus 
 
 .Das Ellipsoid wird in einen Zylinder (links) oder Kegel (rechts) gewickelt. Anschliessend wird es von innen beleuchtet.
 [#fig32]
-image::userhb_fig32.png[]
+image::userhb_fig32.svg[Links umgibt ein schräger Zylinder das Ellipsoid, rechts ein Kegel. Das Gradnetz wird auf den jeweiligen Mantel projiziert.]
 
 Als nächstes wird der Zylinder oder Kegel mit einer Schere aufgeschnitten, abgerollt und flach auf den Tisch gelegt – fertig ist die Karte!
 
 .Nach erfolgter Projektion wird der Zylinder (bzw. Kegel) aufgeschnitten und abgerollt. Ein gewölbter Körper wie etwa ein Ellipsoid oder eine Kugel könnte zwar aufgeschnitten, aber nicht flach abgerollt werden.
 [#fig33]
-image::userhb_fig33.png[]
+image::userhb_fig33.svg[Links umschliesst der Zylinder die Erde. Rechts zeigt das abgerollte Gradnetz Bern auf dem Berührungskreis. Der Berner Meridian verläuft durch Bern und den Nordpol.]
 
 Zuletzt werden feine, rechtwinklig aufeinander stehende Linien über die Karte gelegt: Das **Koordinatensystem** der Karte. Bei jedem Koordinatentyp muss darum auch festgelegt werden, welches Koordinatensystem ihm zu Grunde liegt.
 
@@ -133,13 +133,13 @@ WGS84Koord = COORD -90.00000 .. 90.00000 [Angle_Degree] {WGS84[1]},
 
 Bei den Höhen stellt sich noch ein besonderes Problem. Wo ist eigentlich die Höhe 0? Wie kann man die Höhe eines Punktes gegenüber dieser Höhe 0 bestimmen? Die Geodäten unterscheiden vor allem zwischen den Höhen gemäss dem Schwerefeld der Erde (Schwereoder Geoid-Höhe; 0 ist die Höhe der gedachten Fortsetzung des Meeres unter den Kontinenten) und Höhen gemäss der geometrischen Annäherung der Erde (Ellipsoid-Höhe; 0 ist die Oberfläche des Ellipsoids).
 
-.Das Schwerefeld der Erde: Beim Geoid wird die Meeresoberfläche in Gedanken unter den Kontinenten fortgesetzt. Gebirgsmassive, Meeresgräben etc. beeinflussen das Schwerefeld und verformen so die gedachte Wasseroberfläche. Diese Zeichnung ist sehr stark überhöht.
+.Das Schwerefeld der Erde: Beim Geoid wird die Meeresoberfläche in Gedanken unter den Kontinenten fortgesetzt. Gebirgsmassive, Meeresgräben etc. beeinflussen das Schwerefeld und verformen so die gedachte Wasseroberfläche. Diese schematische Zeichnung ist sehr stark überhöht.
 [#fig34]
-image::userhb_fig34.png[]
+image::userhb_fig34.svg[Schematische Darstellung des Geoids mit stark überhöhten Ausbuchtungen und Vertiefungen. Die Linien des Gradnetzes folgen der unregelmässigen Oberfläche.]
 
 .Je nach gewähltem Bezugssystem besitzt Punkt Q eine andere Höhe.
 [#fig35]
-image::userhb_fig35.png[]
+image::userhb_fig35.svg[Auf derselben Messlinie liegen der Geländepunkt Q, der Geoidpunkt Q₀ und die Punkte P_A und P_B der beiden Ellipsoide. Alle drei Höhen unterscheiden sich.]
 
 Die Landeskoordinatensysteme verwenden typischerweise Geoidhöhen. Darum bezieht sich die dritte Dimension der Landeskoordinaten auch nicht einfach auf die dritte Achse des Landessystems, sondern auf die erste Achse eines speziellen Höhensystems.
 

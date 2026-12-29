@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="686" height="130" viewBox="0 0 686 130" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+  <title>Startpunkt, Kreisbogen, Gerade und Kreisbogen</title>
+  <desc>Die Strecke A–B und die Strecke C–D sind Kreisbögen mit je einem schwarzen Hilfspunkt. B–C ist gerade.</desc>
+  <!-- Radien A–B und C–D in SVG-Einheiten: 408 und 255. Der schwarze Punkt liegt jeweils auf halber Bogenlänge. -->
+  <path d="M24 99A408 408 0 0 1 309 40L475 69A255 255 0 0 0 658 33" stroke="#0366D6" stroke-width="3" fill="none"/>
+  <circle cx="24.00" cy="99.00" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <text x="24" y="104" font-size="15" font-weight="bold">A</text>
+  <circle cx="309.00" cy="40.00" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <text x="309" y="45" font-size="15" font-weight="bold">B</text>
+  <circle cx="475.00" cy="69.00" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <text x="475" y="74" font-size="15" font-weight="bold">C</text>
+  <circle cx="658.00" cy="33.00" r="12" fill="white" stroke="#20364B" stroke-width="1.8"/>
+  <text x="658" y="38" font-size="15" font-weight="bold">D</text>
+  <circle cx="161.06" cy="43.22" r="6" fill="black" stroke="none" stroke-width="1.6"/>
+  <circle cx="569.91" cy="68.33" r="6" fill="black" stroke="none" stroke-width="1.6"/>
+</svg>

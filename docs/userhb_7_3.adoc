@@ -8,7 +8,7 @@ Wiederum muss eine solche Definition mit den Herstellern vereinbart werden. Schl
 
 .INTERLIS-Linien sind aus einzelnen Segmenten zusammengesetzt. Bereits vordefiniert sind Geraden- und Kreisbogenstücke. Die abstrakte Struktur für Liniensegmente kann aber um zusätzliche Formen erweitert werden.
 [#fig64]
-image::userhb_fig64.png[]
+image::userhb_fig64.svg[Polyline enthält geordnete LineSegment-Strukturen. StartSegment, StraightSegment, ArcSegment und die beispielhaften Erweiterungen ClothoidSegment und SplineSegment erben den Endpunkt. Beim Kreisbogen ist der Hilfspunkt obligatorisch.]
 
 Der Endpunkt eines jeden Segments ist gleichzeitig auch der Anfangspunkt des nächsten.
 Der Anfangspunkt gehört daher nicht zum Liniensegment. Ein spezielles Startsegment legt fest, wo das erste Linienstück beginnt.
@@ -17,7 +17,7 @@ Ein Kreisbogen wäre mit dem Endpunkt noch nicht genügend bestimmt. Daher besit
 
 .Diese Linie besteht aus vier Segmenten: Dem Startsegment mit Endpunkt A, einem Kreisbogen-Segment mit Endpunkt B, einem geraden Segment mit Endpunkt C, und einem weiteren Kreisbogen-Segment mit Endpunkt D. Die Hilfspunkte der beiden Kreisbögen liegen auf der Kurve und sind schwarz gezeichnet.
 [#fig65]
-image::userhb_fig65.png[]
+image::userhb_fig65.svg[Die Strecke A–B und die Strecke C–D sind Kreisbögen mit je einem schwarzen Hilfspunkt. B–C ist gerade.]
 
 Der Radius eines Kreisbogens kann selbstverständlich immer aus den Koordinaten der Stützpunkte berechnet werden. Allerdings können rechnerische Ungenauigkeiten dazu führen, dass der errechnete Wert vom beabsichtigten abweicht. Wenn der Radius für die Anwendung eine konzeptuelle Bedeutung besitzt, ist dies nicht akzeptabel. Daher können Kreisbogen-Segmente optional mit einem Wert für den Radius versehen werden.
 
@@ -26,4 +26,4 @@ Der Hilfspunkt dient in diesem Fall nur noch dazu, eine der vier möglichen Verb
 
 .Wenn der Radius r angegeben ist, dient der Hilfspunkt H nur noch dazu, einen unter den vier möglichen Kreisbögen auszuwählen, welche die Punkte A und B verbinden.
 [#fig66]
-image::userhb_fig66.png[]
+image::userhb_fig66.svg[Zwei Kreise mit Radius r schneiden sich in A und B. Der Hilfspunkt H wählt jeweils den kurzen oder langen Bogen eines der beiden Kreise aus.]

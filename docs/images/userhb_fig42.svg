@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="302" viewBox="0 0 720 302" font-family="Arial, sans-serif" fill="#20364B" text-anchor="middle" stroke-linejoin="round">
+  <title>SURFACE und AREA</title>
+  <desc>Links überlappen sich zwei Flächen mit einer Enklave in der oberen Fläche. Rechts sind elf Gebiete überschneidungsfrei abgegrenzt. Die schwarze Restfläche umfasst auch die Enklave.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#20364B"/></marker></defs>
+  <text x="172" y="24" font-size="19" font-weight="bold">SURFACE</text>
+  <text x="543" y="24" font-size="19" font-weight="bold">AREA</text>
+  <path d="M20 101Q19 67 99 73C192 78 236 32 299 62Q314 72 325 147Q286 126 222 143Q84 157 32 181Z" stroke="#275682" stroke-width="1.7" fill="#DCEEFF"/>
+  <path d="M52 106Q58 96 93 99L87 118Q49 127 52 106Z" stroke="#275682" stroke-width="1.5" fill="white"/>
+  <path d="M57 197Q67 181 91 194Q115 202 119 221Q135 255 105 251Q51 234 57 197Z" stroke="#137777" stroke-width="1.7" fill="#DEF4F1"/>
+  <path d="M159 151Q147 109 177 107Q231 113 275 99Q305 94 318 145C316 193 317 185 338 219C325 253 269 229 206 249Q136 269 159 224Q173 189 159 151Z" stroke="#137777" stroke-width="2" fill="#137777" fill-opacity=".25"/>
+  <path d="M66 57L71 107" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <text x="61" y="47" font-size="15" font-weight="bold">Enklave</text>
+  <path d="M218 56L227 123" stroke="#20364B" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+  <text x="219" y="47" font-size="15" font-weight="bold">Überlappung</text>
+  <g transform="translate(367 0)">
+  <rect x="0" y="36" width="350" height="238" rx="0" fill="black" stroke="none" stroke-width="1.6"/>
+  <!-- Gemeinsame Grenzen der Teilflächen nur einmal zeichnen. -->
+  <defs>
+    <clipPath id="land">
+      <path d="M20 101Q19 67 99 73C192 78 236 32 299 62Q314 72 325 147L318 145Q312 187 338 219C325 253 269 229 206 249Q136 269 159 224Q173 189 159 151Q84 157 32 181Z"/>
+      <path d="M57 197Q67 181 91 194Q115 202 119 221Q135 255 105 251Q51 234 57 197Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#land)">
+    <rect width="350" height="274" fill="white"/>
+    <path d="M52 106Q58 96 93 99L87 118Q49 127 52 106Z" fill="black"/>
+    <path d="M108 60Q106 121 131 162 M159 151Q147 109 177 107L207 108L231 108Q252 106 275 99Q305 94 318 145
+             M159 151Q194 145 224 140L269 136Q302 132 318 145 M164 64L206 82L207 108 M273 45L231 108L224 140
+             M159 195Q219 190 244 248 M269 136Q281 176 264 250 M87 188Q96 218 65 232"
+          stroke="black" stroke-width="1.4" fill="none"/>
+  </g>
+  <text x="75" y="146" font-size="15" font-weight="bold">1</text>
+  <text x="148" y="98" font-size="15" font-weight="bold">2</text>
+  <text x="229" y="83" font-size="15" font-weight="bold">3</text>
+  <text x="281" y="84" font-size="15" font-weight="bold">4</text>
+  <text x="192" y="134" font-size="15" font-weight="bold">5</text>
+  <text x="280" y="125" font-size="15" font-weight="bold">6</text>
+  <text x="218" y="179" font-size="15" font-weight="bold">7</text>
+  <text x="191" y="230" font-size="15" font-weight="bold">8</text>
+  <text x="297" y="209" font-size="15" font-weight="bold">9</text>
+  <text x="72" y="215" font-size="15" font-weight="bold">10</text>
+  <text x="103" y="232" font-size="15" font-weight="bold">11</text>
+  <text x="62" y="58" font-size="15" font-weight="bold" fill="white">Restfläche</text>
+  </g>
+</svg>

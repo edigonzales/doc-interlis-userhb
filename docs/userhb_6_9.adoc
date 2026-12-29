@@ -27,9 +27,9 @@ Es ist offensichtlich: Die Piste vom Ilishorn zur Ilisegg ist eine komplizierte 
 
 Diesen Sachverhalt könnte man im konzeptuellen Modell auch darstellen. Das wäre aber eher eine überflüssige Belastung. Wenn man einmal weiss, dass Linien immer so aufgebaut sind, muss dies ja nicht mehr dargestellt werden.
 
-.Der Verlauf einer Piste ist eine Linie. Diese bestehen ihrerseits aus einzelnen Linienstücken, von denen es verschiedene Arten gibt: Geradenstücke, Kreisbogen- stücke, etc.
+.Der Verlauf einer Piste ist eine Linie. Diese besteht ihrerseits aus einzelnen Linienstücken, von denen es verschiedene Arten gibt: Geradenstücke, Kreisbogenstücke, etc.
 [#fig39]
-image::userhb_fig39.png[]
+image::userhb_fig39.svg[Piste hat das Attribut Verlauf vom Typ Linie. Die Linie besteht aus Linienstücken, etwa Geradenstücken oder Kreisbogenstücken.]
 
 Es macht aber durchaus Sinn anzugeben, welche Arten von Linienstücken bei einem bestimmten Linientyp vorkommen dürfen.
 
@@ -51,7 +51,7 @@ AhlandLinie = POLYLINE WITH (STRAIGHTS, ARCS) VERTEX Ahland.LandesKoord WITHOUT 
 
 .Kleine Überschneidungen sind manchmal nicht vermeidbar. Es ist Teil des Modells, wie gross die Überlappung (im Bild die Pfeilhöhe) höchstens sein darf.
 [#fig40]
-image::userhb_fig40.png[]
+image::userhb_fig40.svg[Eine geschlossene Linie kreuzt sich nahe dem linken Stützpunkt. Der Doppelpfeil im vergrösserten Ausschnitt misst den grössten senkrechten Abstand des Bogens von der Sehne.]
 
 ==== Gerichtete Linien
 
@@ -88,7 +88,7 @@ Kurz vor der Ilisegg steht mitten in der Piste ein grosser Baum – oder anders 
 
 .Mitten in der Piste steht ein grosser Baum. Für Skifahrer mag die Lage brenzlig sein, aber um das Datenmodell braucht man sich nicht zu sorgen: Trotz der Enklave ist die Piste eine einzige Fläche.
 [#fig41]
-image::userhb_fig41.png[]
+image::userhb_fig41.svg[Die Piste bleibt eine zusammenhängende Fläche. Eine innere Begrenzung spart den Baum aus.]
 
 Ist die zu präparierende Fläche noch eine einzige Fläche? Mit Flächen – mindestens im Sinne von INTERLIS – sind immer zusammenhängende Bereiche gemeint. Auch wenn sie im Innern Aussparungen (Löcher, Enklaven) haben, sind es immer noch zusammenhängende Bereiche und können damit als eine Fläche beschrieben werden.
 
@@ -116,7 +116,7 @@ Da solche überlappungsfreien Flächen recht häufig vorkommen, wurde dafür in 
 
 .Beim gewöhnlichen Flächentyp (SURFACE, links) dürfen sich die Flächen verschiedener Objekte überlappen. Beispielsweise spricht nichts dagegen, wenn dasselbe Stück Land gleichzeitig zu zwei Skipisten gehört. Dagegen wird bei einer Gebietseinteilung (AREA, rechts) gefordert, dass jeder Punkt im Land eindeutig einem Objekt zugeordnet werden kann, wenn er nicht zur Restfläche (schwarz dargestellt) gehört. Ein Beispiel sind die Abschnitte, welche der Pistendienst präpariert.
 [#fig42]
-image::userhb_fig42.png[]
+image::userhb_fig42.svg[Links überlappen sich zwei Flächen mit einer Enklave in der oberen Fläche. Rechts sind elf Gebiete überschneidungsfrei abgegrenzt. Die schwarze Restfläche umfasst auch die Enklave.]
 
 ==== Dreidimensionale Linientypen
 
@@ -131,7 +131,7 @@ Dabei wird davon ausgegangen, dass jeder Stützpunkt (Punkt zwischen zwei Linien
 
 .INTERLIS unterstützt 2.5-dimensionale Linien: Die Höhe zwischen zwei Stützpunkten wird immer linear interpoliert. An jener Stelle, wo auf dem Boden ein Viertel des Weges zwischen C und D zurückgelegt wurde, ist auch ein Viertel des Höhenunterschieds überwunden.
 [#fig43]
-image::userhb_fig43.png[]
+image::userhb_fig43.svg[A liegt auf 0 m, B auf 50 m, C auf 20 m und D auf 100 m. Nach einem Viertel, der Hälfte und drei Vierteln des Weges von C nach D beträgt die Höhe 40, 60 und 80 m.]
 
 Sollte man den Pistenverlauf nun nicht mit einem dreidimensionalen Linientyp modellieren?
 Rein technisch wäre dies offenbar kein Problem, und die Höhe spielt schliesslich beim Skifahren eine wichtige Rolle. Dagegen spricht aber, dass die Höhe des Pistenverlaufs keine unabhängige Grösse ist: Kennt man die Lage, ergibt sich die Höhe aus der Geländeform. Die Höhe des Pistenverlaufs kann damit anhand seiner Lage und einem Geländemodell berechnet werden. Aus konzeptueller Sicht ist es darum vorzuziehen, auf die Höheninformation beim Pistenverlauf zu verzichten.
