@@ -16,8 +16,8 @@ END Zustandsmeldung;
 
 ----
 
-Mit dieser Definition wäre auch eine Meldung mit einer undefinierten Windrichtung und einer Windgeschwindigkeit von 60 km/h erlaubt. Das ist aber nicht die Meinung. Eine undefinierte Windrichtung soll Windstille bedeuten. Dann aber ist die Windgeschwindigkeit natürlich 0.
-Und umgekehrt soll bei einer Windgeschwindigkeit grösser Null immer auch die Windrichtung definiert sein.
+Mit dieser Definition wäre auch eine Meldung mit einer undefinierten Windrichtung und einer Windgeschwindigkeit von 60 km/h erlaubt. Das ist aber nicht die Meinung. Eine undefinierte Windrichtung soll Windstille bedeuten. Dann aber ist die Windgeschwindigkeit natürlich 0.
+Und umgekehrt soll bei einer Windgeschwindigkeit grösser als null immer auch die Windrichtung definiert sein.
 
 [.keypoint]
 ****
@@ -38,7 +38,7 @@ CLASS Zustandsmeldung =
 END Zustandsmeldung;
 ----
 
-Genau dann wenn die Windrichtung definiert ist, muss die Windgeschwindigkeit grösser Null sein. Ist die Windrichtung nicht definiert, muss die Geschwindigkeit Null sein. Es wird also gefordert, die «Definiertheit» der Windrichtung solle gleich (==) der «Positivheit» der Windgeschwindigkeit sein.
+Genau dann, wenn die Windrichtung definiert ist, muss die Windgeschwindigkeit grösser als null sein. Ist die Windrichtung nicht definiert, muss die Geschwindigkeit null sein. Es wird also gefordert, die «Definiertheit» der Windrichtung solle gleich (`==`) der «Positivheit» der Windgeschwindigkeit sein.
 
 Häufig sind aber Konsistenzbedingungen vermeidbar, wenn das Modell anders aufgebaut wird. Packt man die Windangaben in eine Struktur und sagt, dass diese Struktur als Ganzes fakultativ ist, braucht es keine Konsistenzbedingung. Bei Windstille fehlt das Strukturelement.
 Windet es, sind zwingend Windrichtung und Windgeschwindigkeit vorhanden.
@@ -68,7 +68,7 @@ Bei Konsistenzbedingungen – insbesondere wenn sie kompliziert sind – besteht
 Die Angestellten der Ilishornbahn verdienen allesamt nicht schlecht, aber der Direktor bezieht ein doch deutlich höheres Gehalt.
 
 Konsistenzbedingungen gelten üblicherweise für alle Objekte der betreffenden Klasse. In
-INTERLIS 2 werden sie als MANDATORY CONSTRAINT bezeichnet. Man spricht gelegentlich von «harten» Bedingungen, weil sie immer erfüllt sein müssen. Nun gibt es aber auch
+INTERLIS 2 werden sie als `MANDATORY CONSTRAINT` bezeichnet. Man spricht gelegentlich von «harten» Bedingungen, weil sie immer erfüllt sein müssen. Nun gibt es aber auch
 Bedingungen, die in aller Regel, aber eben nicht immer erfüllt sind.
 
 Bei Attributen wie Monatssalär oder Körpergrösse muss der grundsätzlich zulässige Bereich relativ gross gewählt werden. Die Werte der meisten Objekte liegen aber unterhalb einer wesentlich tieferen Grenze. Ausnahmen sind dennoch möglich, wie zum Beispiel für den Lohn des Bahndirektors.
@@ -83,11 +83,11 @@ ASSOCIATION Anstellung =
 END Anstellung;
 ----
 
-Es wird geschätzt, dass das Monatssalär in mindestens (>=) 95% aller Fälle unter 10000 Talern liegt. Umfasst ein Modell solche «weichen» Bedingungen, wird es möglich, Daten bei der Eingabe auf ihre Plausibilität zu prüfen und statistisch zu kontrollieren.
+Es wird geschätzt, dass das Monatssalär in mindestens 95 % aller Fälle unter 10 000 Talern liegt. Für «mindestens» steht im Modell der Operator `>=`. Umfasst ein Modell solche «weichen» Bedingungen, wird es möglich, Daten bei der Eingabe auf ihre Plausibilität zu prüfen und statistisch zu kontrollieren.
 
 ==== Eindeutigkeitsbedingungen
 
-Wie werden die Personen identifiziert, die bei Bergbahngesellschaften arbeiten oder an ihnen beteiligt sind? Nahe liegend, aber ungeeignet wäre es, hierzu Name und Vorname zu
+Wie werden die Personen identifiziert, die bei Bergbahngesellschaften arbeiten oder an ihnen beteiligt sind? Naheliegend, aber ungeeignet wäre es, hierzu Name und Vorname zu
 verwenden:
 
 [source, interlis]
@@ -105,17 +105,17 @@ Was wäre eine bessere Eindeutigkeitsbedingung? Warum überhaupt Eindeutigkeitsb
 
 [.keypoint]
 ****
-Eine **Eindeutigkeitsbedingung** dient nicht der Identifikation eines Objektes innerhalb eines Programmpakets. Stattdessen beschreibt es, welche Kombinationen von Attributen sachlich eindeutig sein müssen.
+Eine **Eindeutigkeitsbedingung** dient nicht der Identifikation eines Objektes innerhalb eines Programmpakets. Stattdessen beschreibt sie, welche Kombinationen von Attributen sachlich eindeutig sein müssen.
 ****
 
 [.keypoint]
 ****
-Programm-intern und beim Datenaustausch ist ein Objekt durch eine technische **Objektidentifikation** gekennzeichnet. Diese hat keinerlei Bedeutung für die Anwendung.
+Programmintern und beim Datenaustausch ist ein Objekt durch eine technische **Objektidentifikation** gekennzeichnet. Diese hat keinerlei Bedeutung für die Anwendung.
 ****
 
 Es braucht also nicht für jede Objektklasse eine Eindeutigkeitsbedingung, nur damit ein Objekt identifizierbar ist. Es reicht, wenn das Datenobjekt, welches der effektiven Person entspricht, bei der Eingabe gefunden werden kann. Hierfür können auch Attribute, Beziehungen usw. herangezogen werden, ohne dass eine Kombination eindeutig sein muss.
 
-Will man jedoch eine system-externe Identifikation, die zum Beispiel für Menschen verständlich ist, braucht es ein Attribut oder eine Kombination von Attributen, deren Werte über alle Objekte eindeutig sind. Häufig werden dafür künstliche Attribute geschaffen (Versicherungsnummer, Kundennummer, Artikelnummer, usw.)
+Will man jedoch eine systemexterne Identifikation, die zum Beispiel für Menschen verständlich ist, braucht es ein Attribut oder eine Kombination von Attributen, deren Werte über alle Objekte eindeutig sind. Häufig werden dafür künstliche Attribute geschaffen (Versicherungsnummer, Kundennummer, Artikelnummer usw.).
 
 [NOTE]
 ====
@@ -134,7 +134,7 @@ CLASS Person =
 END Person;
 ----
 
-Heikler würde die Sache, wenn die Klasse, durch die Personen beschrieben sind, nicht durch die Ilishornbahnen, sondern durch den nationalen Verband definiert wäre. Die Personalnummern aller Personen im Rahmen des Verbandes müssten dann eindeutig sein – auch wenn sie dezentral erfasst werden. Gäbe es zwei gleiche Nummern (z.B. eine bei den Ilishornbahnen, eine bei den Blaubergbahnen), wäre die Bedingung verletzt.
+Heikler würde die Sache, wenn die Klasse, durch die Personen beschrieben sind, nicht durch die Ilishornbahnen, sondern durch den nationalen Verband definiert wäre. Die Personalnummern aller Personen im Rahmen des Verbandes müssten dann eindeutig sein – auch wenn sie dezentral erfasst werden. Gäbe es zwei gleiche Nummern (z. B. eine bei den Ilishornbahnen, eine bei den Blaubergbahnen), wäre die Bedingung verletzt.
 
 [.keypoint]
 ====
@@ -174,7 +174,7 @@ Im Gegensatz zu Zahnrad- und Standseilbahnen ist der Trasseeverlauf von Luftseil
 
 Diesen Zusammenhang möchte man ausdrücken. Die Linien von INTERLIS 2 verbinden jedoch Stützpunkte, die primär Koordinaten sind und keinen Bezug zu Modellobjekten wie etwa Masten aufweisen. Der Zusammenhang zwischen dem Trasseeverlauf und anderen Objekten kann aber als Konsistenzbedingung formuliert werden.
 
-Mit der folgenden Definition muss sich jeder Punkt des Trasseeverlaufs auf die Lage eines Masts (Mast:Lage), die Lage der Talstation einer Bergbahn (Bergbahn:LageTalstation) oder (OR) die Lage der Bergstation einer Bergbahn (Bergbahn:LageBergstation) abstützen.
+Mit der folgenden Definition muss sich jeder Punkt des Trasseeverlaufs auf die Lage eines Masts (`Mast:Lage`), die Lage der Talstation einer Bergbahn (`Bergbahn:LageTalstation`) oder (`OR`) die Lage der Bergstation einer Bergbahn (`Bergbahn:LageBergstation`) abstützen.
 
 [source, interlis]
 ----
@@ -191,10 +191,10 @@ Solche Existenzbedingungen sind nicht nur im Zusammenhang mit Linien, sondern au
 
 ==== Vererbung von Konsistenzbedingungen
 
-Bereits bei der Bergbahn selbst wurde eine Konsistenzbedingung formuliert: Der Trasseeverlauf muss bei der Talstation beginnen und bei der Bergstation enden. Oder anders gesagt, der erste Punkt des Trasseeverlaufs (Trassee -> Segments[FIRST] -> SegmentEndPoint) muss gleich der Lage der Talstation sein, und (AND) der letzte Punkt des Trasseeverlaufs (Trassee -> Segments[LAST] -> SegmentEndPoint) muss mit der Lage der Bergstation zusammenfallen.
+Bereits bei der Bergbahn selbst wurde eine Konsistenzbedingung formuliert: Der Trasseeverlauf muss bei der Talstation beginnen und bei der Bergstation enden. Oder anders gesagt, der erste Punkt des Trasseeverlaufs (`+Trassee -> Segments[FIRST] -> SegmentEndPoint+`) muss gleich der Lage der Talstation sein, und (`AND`) der letzte Punkt des Trasseeverlaufs (`+Trassee -> Segments[LAST] -> SegmentEndPoint+`) muss mit der Lage der Bergstation zusammenfallen.
 
 [.small]
-xref:_auf_krummen_wegen_linienformen[xrefstyle=short] erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut SegmentEndPoint besprochen, das für den Endpunkt eines Liniensegments steht.
+xref:_auf_krummen_wegen_linienformen[xrefstyle=short] erläutert, wie Linien aufgebaut sind. Dort wird auch das Attribut `SegmentEndPoint` besprochen, das für den Endpunkt eines Liniensegments steht.
 
 [source, interlis]
 ----
