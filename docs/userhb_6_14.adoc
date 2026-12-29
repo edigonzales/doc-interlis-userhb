@@ -156,7 +156,7 @@ STRUCTURE Bezeichnung =
   Sprache: TEXT*2;
 END Bezeichnung;
 
-STRUCTURE Bahnbezeichung EXTENDS Bezeichnung =
+STRUCTURE Bahnbezeichnung EXTENDS Bezeichnung =
   Kurzbezeichnung: TEXT*10;
 END Bahnbezeichnung;
 

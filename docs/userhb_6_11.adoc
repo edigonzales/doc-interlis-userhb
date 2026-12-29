@@ -23,7 +23,7 @@ Besser ist es daher, wenn die konkrete Sprache gar nicht im Datenmodell vorkommt
 
 [source, interlis]
 ----
-STRUCTURE Bezeichung =
+STRUCTURE Bezeichnung =
   Name: TEXT;
   Sprache: TEXT*2;
 END Bezeichnung;

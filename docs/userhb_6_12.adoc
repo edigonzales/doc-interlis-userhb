@@ -73,7 +73,7 @@ END ZeitdauerInMinuten;
 
 STRUCTURE ZeitdauerInTagen EXTENDS ZeitdauerExplizit =
   Dauer (EXTENDED): MANDATORY 0 .. 1000 [d];
-END inTagen;
+END ZeitdauerInTagen;
 ----
 
 
