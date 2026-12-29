@@ -1,9 +1,11 @@
 === Wichtige Informationsquellen
 
-Weitere Informationen können unter anderem von folgenden Quellen bezogen werden:
+Wer sich eingehender mit der Beschreibung und dem Austausch von Daten befassen möchte, findet unter anderem bei folgenden Stellen weiterführende Informationen:
 
-* **www.interlis.ch** – Das Internet-Portal zu INTERLIS verweist auf Unterlagen, Kurse usw. im Zusammenhang mit INTERLIS. Von dieser Adresse können auch die Spezifikation des Standards und der vorliegende Text elektronisch bezogen werden. Schliesslich sind auf dieser Webseite auch Werkzeuge verfügbar. Zur Zeit sind dies ein Computerprogramm, mit dem INTERLIS-Modelle in der grafischen UML-Notation editiert werden können («UML-Editor»), und eine Softwarebibliothek zum Einlesen, Prüfen, Verändern und Ausgeben von INTERLIS-Modellen («INTERLIS-Compiler»).
+* https://www.interlis.ch/[**INTERLIS**] – Auf dem Schweizer INTERLIS-Portal findet man unter anderem das https://www.interlis.ch/dokumentation/interlis-2[Referenzhandbuch], weitere Dokumentationen und Hinweise auf Veranstaltungen. Zudem stehen verschiedene https://www.interlis.ch/downloads[Werkzeuge] zur Verfügung, beispielsweise der UML/INTERLIS-Editor zum grafischen Modellieren, der INTERLIS-Compiler ili2c zum Prüfen von Datenmodellen, ilivalidator zum Prüfen von Transferdaten und ili2db zum Überführen von Daten in Datenbanken und umgekehrt.
 
-* **www.omg.org** – Von der Webseite der Object Management Group kann die Definition der Unified Modeling Language bezogen werden. Ausserdem sind dort allgemeine Unterlagen (wie Schulungsmaterial oder Pressetexte) zum Modellbasierten Ansatz zu finden.
+* https://interlis.discourse.group/[**INTERLIS-Forum**] – Wer bei der Modellierung auf Schwierigkeiten stösst oder eine Frage zur Anwendung von INTERLIS hat, kann sich hier mit anderen Anwenderinnen und Anwendern austauschen.
 
-* **www.w3.org** – Das _World Wide Web Consortium_ verwaltet unter anderem auch die Spezifikation von XML.
+* https://www.omg.org/spec/UML/[**Object Management Group (OMG)**] – Die OMG veröffentlicht die Spezifikation der _Unified Modeling Language_ (UML).
+
+* https://www.w3.org/TR/xml/[**World Wide Web Consortium (W3C)**] – Das W3C veröffentlicht unter anderem die Spezifikation der _Extensible Markup Language_ (XML).
