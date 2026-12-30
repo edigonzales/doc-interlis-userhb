@@ -37,7 +37,7 @@ def format_diagram(path):
         # Java font measurements stretch letters in other renderers.
         label.attrib.pop('textLength', None)
         label.attrib.pop('lengthAdjust', None)
-        label.set('font-family', 'Source Sans 3, sans-serif')
+        label.set('font-family', "'Source Sans 3', Arial, sans-serif")
 
     for group in drawing.findall('{*}g[@class="entity"]'):
         box = group.find('{*}rect')

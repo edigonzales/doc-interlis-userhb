@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="577.6px" height="291.2px" viewBox="0 0 722 364" font-family="Source Sans 3, sans-serif" fill="black" text-anchor="middle" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="577.6px" height="291.2px" viewBox="0 0 722 364" font-family="'Source Sans 3', Arial, sans-serif" fill="black" text-anchor="middle" stroke-linejoin="round">
   <title>Erweiterbare Segmenttypen</title>
   <desc>Polyline enthält geordnete LineSegment-Strukturen. StartSegment, StraightSegment, ArcSegment und die beispielhaften Erweiterungen ClothoidSegment und SplineSegment erben den Endpunkt. Beim Kreisbogen ist der Hilfspunkt obligatorisch.</desc>
   <rect x="55" y="23" width="116" height="36" fill="white" stroke="black" stroke-width="1.2"/>

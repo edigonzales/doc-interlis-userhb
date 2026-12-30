@@ -3,8 +3,8 @@
   <g>
     <g class="link" data-entity-1="Bahngesellschaft" data-entity-2="Bergbahn" data-uid="lnk6" id="link_Bahngesellschaft_Bergbahn">
       <path d="M153.5682,42.0451 C132.7268,52.7159 104.1934,67.325 83.3678,77.9877" fill="none" style="stroke:#000000;stroke-width:1.2;" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="16" x="75.3678" y="74.4564">*</text>
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="16" x="107.5682" y="58.5138">1       </text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" x="75.3678" y="74.4564">*</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" x="107.5682" y="58.5138">1       </text>
     </g>
     <g class="link" data-entity-1="Bergbahn" data-entity-2="Tarifbereich" data-uid="lnk7" id="link_Bergbahn_Tarifbereich">
       <path d="M106.293,93 C112.324,93 118.355,93 124.3861,93" fill="none" style="stroke:#000000;stroke-width:1.2;" />
@@ -17,19 +17,19 @@
     </g>
     <g class="entity" data-entity="Bahngesellschaft" data-source-line="2" data-uid="ent0002" id="entity_Bahngesellschaft">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="156" x="103" y="9" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="181" y="33" text-anchor="middle">Bahngesellschaft</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="181" y="33" text-anchor="middle">Bahngesellschaft</text>
     </g>
     <g class="entity" data-entity="Bergbahn" data-source-line="3" data-uid="ent0003" id="entity_Bergbahn">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="100" x="6" y="75" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="56" y="99" text-anchor="middle">Bergbahn</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="56" y="99" text-anchor="middle">Bergbahn</text>
     </g>
     <g class="entity" data-entity="Tarifbereich" data-source-line="4" data-uid="ent0004" id="entity_Tarifbereich">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="114" x="124" y="75" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="181" y="99" text-anchor="middle">Tarifbereich</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="181" y="99" text-anchor="middle">Tarifbereich</text>
     </g>
     <g class="entity" data-entity="Billettart" data-source-line="5" data-uid="ent0005" id="entity_Billettart">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="100" x="256" y="75" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="306" y="99" text-anchor="middle">Billettart</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="306" y="99" text-anchor="middle">Billettart</text>
     </g>
   </g>
 </svg>

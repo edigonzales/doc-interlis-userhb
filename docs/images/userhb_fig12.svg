@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="528px" height="468.8px" viewBox="0 0 660 586" font-family="Source Sans 3, sans-serif" font-size="18" fill="black" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="528px" height="468.8px" viewBox="0 0 660 586" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" fill="black" text-anchor="middle">
   <title>Abhängigkeiten der Tourismusmodelle</title>
   <desc>IlisTour verwendet NatTour, die nationalen Grundlagen von Ahland und die allgemeinen Grundlagen. NatTour verwendet alle vier Grundlagen. Amtliche Vermessung und Gebäudeadressen verwenden die nationalen und die allgemeinen Grundlagen. Ahland verwendet die allgemeinen Grundlagen.</desc>
   <defs>

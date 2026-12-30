@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="574.4px" height="535.2px" viewBox="0 0 718 669" font-family="Source Sans 3, sans-serif" font-size="17" fill="black" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="574.4px" height="535.2px" viewBox="0 0 718 669" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" fill="black" text-anchor="middle">
   <title>Erweiterung von NatTour durch IlisTour</title>
   <desc>IlisTour.IhBBergbahnen erweitert NatTour.Bergbahnen. Die Klasse IhBBergbahn spezialisiert Bergbahn und verbindet Betriebszeit, Betriebsentscheid und Zustandsmeldung mit der Bahn.</desc>
   <path d="M5 35v-30h114v30Z" fill="white" stroke="black" stroke-width="1.2"/>

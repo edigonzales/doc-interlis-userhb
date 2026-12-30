@@ -9,15 +9,15 @@
     </g>
     <g class="entity" data-entity="Bahngesellschaft" data-source-line="2" data-uid="ent0002" id="entity_Bahngesellschaft">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="156" x="37" y="9" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="115" y="33" text-anchor="middle">Bahngesellschaft</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="115" y="33" text-anchor="middle">Bahngesellschaft</text>
     </g>
     <g class="entity" data-entity="Bergbahn" data-source-line="3" data-uid="ent0003" id="entity_Bergbahn">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="100" x="6" y="75" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="56" y="99" text-anchor="middle">Bergbahn</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="56" y="99" text-anchor="middle">Bergbahn</text>
     </g>
     <g class="entity" data-entity="Billettart" data-source-line="4" data-uid="ent0004" id="entity_Billettart">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="100" x="124" y="75" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="174" y="99" text-anchor="middle">Billettart</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="174" y="99" text-anchor="middle">Billettart</text>
     </g>
   </g>
 </svg>

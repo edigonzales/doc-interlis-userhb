@@ -6,11 +6,11 @@
     </g>
     <g class="entity" data-entity="IhBBergbahn" data-source-line="2" data-uid="ent0002" id="entity_IhBBergbahn">
       <rect fill="#FFFFFF" height="36" style="stroke:#000000;stroke-width:1.2;" width="118" x="5" y="31" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="64" y="55" text-anchor="middle">IhBBergbahn</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="64" y="55" text-anchor="middle">IhBBergbahn</text>
     </g>
     <g class="entity" data-entity="Betriebsentscheid" data-source-line="3" data-uid="ent0003" id="entity_Betriebsentscheid">
       <rect fill="#FFFFFF" height="92" style="stroke:#000000;stroke-width:1.2;" width="216" x="138" y="2" />
-      <text fill="#000000" font-family="Source Sans 3, sans-serif" font-size="17" font-weight="bold" x="246" y="26" text-anchor="middle">Betriebsentscheid</text>
+      <text fill="#000000" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="bold" x="246" y="26" text-anchor="middle">Betriebsentscheid</text>
       <line style="stroke:#000000;stroke-width:1.2;" x1="138" x2="354" y1="38" y2="38" />
       <text fill="#000000" font-family="JetBrains Mono, monospace" font-size="15" x="147" y="60">+Datum: ZeitpunktMEZ</text>
       <text fill="#000000" font-family="JetBrains Mono, monospace" font-size="15" x="147" y="82">+Entscheid: (ja, nein)</text>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="523.2px" height="161.6px" viewBox="0 0 654 202" font-family="Source Sans 3, sans-serif" fill="black" text-anchor="middle" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="523.2px" height="161.6px" viewBox="0 0 654 202" font-family="'Source Sans 3', Arial, sans-serif" fill="black" text-anchor="middle" stroke-linejoin="round">
   <title>Die Linie als Folge von Linienstücken</title>
   <desc>Piste hat das Attribut Verlauf vom Typ Linie. Die Linie besteht aus Linienstücken, etwa Geradenstücken oder Kreisbogenstücken.</desc>
   <rect x="4" y="60" width="179" height="70" rx="0" fill="white" stroke="black" stroke-width="1.2"/>

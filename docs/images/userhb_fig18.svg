@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="526.4px" height="604px" viewBox="0 0 658 755" font-family="Source Sans 3, sans-serif" font-size="18" fill="black" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="526.4px" height="604px" viewBox="0 0 658 755" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" fill="black" text-anchor="middle">
   <title>Vom Erfassen der Daten zum Austausch über INTERLIS</title>
   <desc>Aus der Realität entsteht ein gemeinsames Datenmodell. Es konfiguriert beide Programmpakete und bestimmt über die INTERLIS-Formatregeln das XML-Austauschformat. A erfasst und exportiert die Daten, B importiert sie.</desc>
   <defs>

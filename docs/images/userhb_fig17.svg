@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="463.2px" height="218.4px" viewBox="0 0 579 273" font-family="Source Sans 3, sans-serif" font-size="17" fill="black" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="463.2px" height="218.4px" viewBox="0 0 579 273" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" fill="black" text-anchor="middle">
   <title>Zusammengefasste Klassen im Programmpaket</title>
   <desc>Die Anwendung übernimmt Namen, LageTalstation und LageBergstation der Oberklasse Bergbahn zusammen mit Trasseeverlauf und WandererSchlittler in eine einzige Klasse IhBBergbahn.</desc>
   <rect x="35" y="4" width="162" height="114" fill="white" stroke="black" stroke-width="1.2"/>
